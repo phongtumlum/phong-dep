@@ -1,5 +1,141 @@
 [
  {
+  "id": 299,
+  "price": 6200000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": null,
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr2 cửa số\nTách bếp |\nFull nội thất\nCó máy giặt sấy\nLê Quang Định",
+  "images": [
+   "data/img/hd_5e2d61a14439bec9.jpg",
+   "data/img/hd_8914357528a91c24.jpg",
+   "data/img/hd_3e71484bd4f2d8ea.jpg",
+   "data/img/hd_63251b7aa4132a12.jpg",
+   "data/img/hd_c24020ec618bb5d8.jpg",
+   "data/img/hd_7bdbb2436b850844.jpg"
+  ],
+  "videos": [],
+  "updated": 1795880802
+ },
+ {
+  "id": 298,
+  "price": 6300000,
+  "price_max": 7300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "7tr3 trệt\n6tr3 trệt\n1PN tách bếp\nFull nội thất\nMáy giặt sấy riêng\nĐiện Biên Phủ",
+  "images": [
+   "data/img/hd_8698e5aafaf71e2b.jpg",
+   "data/img/hd_ba3139a278d43a7b.jpg",
+   "data/img/hd_c16fa5c362d3589b.jpg",
+   "data/img/hd_6dab271af53643df.jpg",
+   "data/img/hd_9d094c0a76c2558b.jpg",
+   "data/img/hd_a34892826adf8c09.jpg",
+   "data/img/hd_15edab44ff0df374.jpg",
+   "data/img/hd_3d7bcf9427316c31.jpg",
+   "data/img/dd4ae55aad7c001c.jpg",
+   "data/img/28dca2937de7ad07.jpg",
+   "data/img/ccbb8b0c50ea71f6.jpg",
+   "data/img/856c836cf9359a63.jpg",
+   "data/img/63db4e643cbc7cc2.jpg",
+   "data/img/aa04dd4e7c7a1b55.jpg",
+   "data/img/4f39f58d1cd189e3.jpg",
+   "data/img/ad2831af6ec8c226.jpg",
+   "data/img/30ebbd0fdceea4ae.jpg",
+   "data/img/5e9d5d60f9a0ac40.jpg",
+   "data/img/c04a1eaa5dc59256.jpg",
+   "data/img/5d04c946b2cf9697.jpg",
+   "data/img/15211f3e039cad46.jpg",
+   "data/img/5b69ade12171a841.jpg",
+   "data/img/ea531d4564fa9797.jpg",
+   "data/img/e92bd4c9ff5e75ad.jpg",
+   "data/img/5d5a5f708d8ebf48.jpg"
+  ],
+  "videos": [],
+  "updated": 1795880732
+ },
+ {
+  "id": 297,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Tin nhắn chưa đọc\nKhánh - Apex Saigon Living\n8tr5 cửa sổ\n1PN tách bếp\nFull nội thất\nBạch Đằng",
+  "images": [
+   "data/img/hd_c1f892c4060a66e9.jpg",
+   "data/img/hd_d87a7456d97c7ce6.jpg",
+   "data/img/hd_de065699d3ce74c1.jpg",
+   "data/img/hd_b0e1e69d0fdd52cb.jpg",
+   "data/img/hd_404739024130e06b.jpg",
+   "data/img/hd_217b165028b64e64.jpg",
+   "data/img/hd_f2e984745c8347a5.jpg",
+   "data/img/hd_e7ce69686be5c991.jpg",
+   "data/img/073400633b01d607.jpg",
+   "data/img/438d0c986a1f9a45.jpg",
+   "data/img/2ee601c94a5ff86a.jpg",
+   "data/img/9a608c44706289ec.jpg",
+   "data/img/0f94483a3d939782.jpg",
+   "data/img/aacc4c29417575c7.jpg",
+   "data/img/bdd9eee3f0716f58.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_57b376dc96e080a3.mp4",
+    "poster": "data/vid/v_57b376dc96e080a3.jpg"
+   }
+  ],
+  "updated": 1795880648
+ },
+ {
   "id": 295,
   "price": 8500000,
   "price_max": 8500000,
