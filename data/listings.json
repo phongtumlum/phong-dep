@@ -1,5 +1,80 @@
 [
  {
+  "id": 309,
+  "price": 17000000,
+  "price_max": 25000000,
+  "price_deal": null,
+  "area": 78.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Tô Hiến Thành",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 5/1",
+  "available_date": "2027-01-05",
+  "amenities": [
+   "full nội thất",
+   "nuôi thú cưng"
+  ],
+  "description": "Cho thuê 2 phòng ngủ Full nội thất cao cấp\nCăn hộ trống: 05/01/27\nKingdom 101, Tô Hiến Thành, Quận 10\nGiá thuê 25.000.000\n78m2 căn góc 2PN 2WC\nview Q1 - Đông nam\nCó suất đậu Ô tô dưới hầm.\nCăn hộ không hỗ trợ nuôi pet và không cho thuê người nước ngoài.",
+  "images": [
+   "data/img/3ebd6bcb003c2b6f.jpg",
+   "data/img/a621e6f492d0ce8a.jpg",
+   "data/img/8cb02e648fda36b5.jpg",
+   "data/img/a2de60c811d299d6.jpg",
+   "data/img/c33b3cfc9d8bfccf.jpg",
+   "data/img/232f24ee46f611a2.jpg",
+   "data/img/b3467903bb654104.jpg",
+   "data/img/99d0989fd4a7ed03.jpg",
+   "data/img/a06453e8e9425cc8.jpg",
+   "data/img/0ff3f58949ae4b70.jpg",
+   "data/img/c62e1fec7148175e.jpg",
+   "data/img/e871e8c9926a759f.jpg"
+  ],
+  "videos": [],
+  "updated": 1795881897
+ },
+ {
+  "id": 308,
+  "price": 13500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lý Chính",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "CẬP NHẬT PHÒNG TRỐNG THÁNG T1\nLý Chính thắng Q3\n201: 13tr5 sẵn\n401: 13tr5 sẵn\nDién : 4.000d\nNước : 150.000đ/ người\nPhí QL : 200.000đ/ phòng\nXe : 150.000đ/ chiếc\nó~ Chính sách\nHợp đồng 6 - 12 tháng\n6 tháng cọc †1 - 12 tháng cọc 1.5",
+  "images": [
+   "data/img/hd_6a6076b3d525dd4e.jpg",
+   "data/img/hd_cf2dc7c48252096f.jpg",
+   "data/img/hd_7574a6b2995ca79f.jpg",
+   "data/img/hd_ee238519c3f19f5e.jpg",
+   "data/img/hd_bada1cf6fa06a791.jpg",
+   "data/img/hd_c10f8251fb5390df.jpg",
+   "data/img/hd_0dcc1a1feade18a4.jpg",
+   "data/img/hd_b3085bf10f298f37.jpg",
+   "data/img/419adc37ea61ccbb.jpg"
+  ],
+  "videos": [],
+  "updated": 1795881827
+ },
+ {
   "id": 307,
   "price": 9000000,
   "price_max": 9000000,
