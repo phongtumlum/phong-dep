@@ -1,5 +1,197 @@
 [
  {
+  "id": 307,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Cầu Kho",
+  "street": "Trần Hưng Đạo",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bảo vệ"
+  ],
+  "description": "1 Phòng ngủ mặt trước @À À\nTrần Hưng Đạo ngay trung tâm Quận 1, khu vực an ninh, cách chợ Bến Thành chỉ vài trăm mét.\nD Dién: 4000d/kw\nNước: 150,000đ/người\nsý Phí dịch vụ (thang máy, wifi, rác, giặt - sấy chung, vệ sinh hành lang, phí bảo trì,..): 150,000đ/người.\nĐịa chỉ: Trần Hưng Đạo, P. Cầu Kho Q.1\nMã phòng: 302, 402,502 - 9.000.000đ\nmã hình phòng: 361-302, 361-402, 361-502",
+  "images": [
+   "data/img/hd_bb09bcdff15c594f.jpg",
+   "data/img/hd_b1cb31b5b928ea79.jpg",
+   "data/img/hd_988abaa8985dc39f.jpg",
+   "data/img/hd_10bccdded4a6f0c5.jpg",
+   "data/img/hd_72769db7382549b1.jpg",
+   "data/img/hd_7523acaae86f7c0b.jpg",
+   "data/img/hd_c3a1011ac50599cd.jpg",
+   "data/img/hd_b3de4199ac3ef5a2.jpg",
+   "data/img/004db4ab2188c20e.jpg"
+  ],
+  "videos": [],
+  "updated": 1795881613
+ },
+ {
+  "id": 306,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": 6500000,
+  "area": 20.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 28/11",
+  "available_date": "2026-11-28",
+  "amenities": [
+   "máy giặt chung",
+   "cửa sổ"
+  ],
+  "description": "Cập Nhật phòng trống 28/11\ncách mạng tháng Tám, F.13,Q10.\nCửa sổ 1C giá 7 tr thang bộ lầu 1, (20 m vuông) hợp đồng 1 năm giảm còn 6,5 tr,\nĐiện 4000, nước 100k / người\nphí dịch vụ : 200,000 k / phòng\nmáy giặt chung",
+  "images": [
+   "data/img/hd_df4fc2dadcfd8fd3.jpg",
+   "data/img/hd_07a355fccd2e6d31.jpg",
+   "data/img/hd_ef717b1004aa494c.jpg",
+   "data/img/hd_f19364a7f41eda83.jpg",
+   "data/img/hd_aeaddef4dfd61b86.jpg",
+   "data/img/hd_2b17a00b5dab70d9.jpg",
+   "data/img/hd_354eda2e882273a4.jpg",
+   "data/img/hd_9606fdd25f26087a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_72e63d5739515be2.mp4",
+    "poster": "data/vid/v_72e63d5739515be2.jpg"
+   }
+  ],
+  "updated": 1795881528
+ },
+ {
+  "id": 305,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "08 đào duy anh trống Quận Phú Nhuận sẵn phòng dạng 1PN cửa sổ trời siêu thoáng lầu 1\nGiá 8tr5\nDién 4.000d\nNước 100k/ng\nPhí dv 200k/p\nCọc 1-1.5tháng\nThưởng nóng 500-†1tr\nTin nhắn chưa đọc",
+  "images": [
+   "data/img/hd_78f96cb55bf017ef.jpg",
+   "data/img/hd_0f8f45a4176af36b.jpg",
+   "data/img/hd_cd57245fad8a2e4b.jpg",
+   "data/img/hd_3783f36595fcf150.jpg",
+   "data/img/hd_c7a5cc9ca9a270a2.jpg",
+   "data/img/hd_46fd042b9b022bc4.jpg",
+   "data/img/hd_1b4a7f81137b9503.jpg",
+   "data/img/hd_3e6d5b5c4c828e54.jpg",
+   "data/img/d538b0240a12b797.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d1ad501fd3472b9f.mp4",
+    "poster": "data/vid/v_d1ad501fd3472b9f.jpg"
+   }
+  ],
+  "updated": 1795881439
+ },
+ {
+  "id": 304,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nguyễn Công Hoan",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Công Hoan Phú Nhuận\nHẻm Oto\nĐiện 4k/kwh\nNước : 100.000/ người\nQL : 200.000/ phòng\nfree 2 xe/ phòng\nNhà không có thang máy\n201 - 8.000.000",
+  "images": [
+   "data/img/hd_de151aaf3a42b040.jpg",
+   "data/img/hd_d8b849b55fac62e1.jpg",
+   "data/img/hd_4db95f43ef28372f.jpg",
+   "data/img/hd_cb884febdbe74ed2.jpg",
+   "data/img/hd_447aded963c2a698.jpg",
+   "data/img/hd_213ca930f34a663d.jpg",
+   "data/img/hd_123d46a795de75e1.jpg",
+   "data/img/hd_6e99c2c78b176ba3.jpg"
+  ],
+  "videos": [],
+  "updated": 1795881366
+ },
+ {
+  "id": 303,
+  "price": 6600000,
+  "price_max": 6600000,
+  "price_deal": 6400000,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường 9",
+  "street": "Đỗ Tấn Phong",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/12",
+  "available_date": "2026-12-01",
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "ĐỖ TẤN PHONG, P9, PHÚ NHUẬN\nGiá: 6TR6 ( giảm còn 6tr4 cho 6th đầu )\nCST, Full NT, Máy giặt riêng\\\nTRỐNG: 301\n3Ý THƯỞNG NÓNG 700K",
+  "images": [
+   "data/img/hd_3092af6ebac670a3.jpg",
+   "data/img/hd_b4a0ce48c49b2eb5.jpg",
+   "data/img/hd_15a9e21e610064cb.jpg",
+   "data/img/hd_13177c963af74fc8.jpg",
+   "data/img/hd_c01aba554149cc68.jpg",
+   "data/img/hd_b5a53dae3ce29fea.jpg",
+   "data/img/hd_b4838a51177c3ac3.jpg",
+   "data/img/a50e4cff266b0a27.jpg"
+  ],
+  "videos": [],
+  "updated": 1795881292
+ },
+ {
   "id": 301,
   "price": 4800000,
   "price_max": 4800000,
