@@ -1,5 +1,133 @@
 [
  {
+  "id": 313,
+  "price": 10200000,
+  "price_max": 10200000,
+  "price_deal": null,
+  "area": 68.9,
+  "district": "Tân Bình",
+  "ward": "Phường 5",
+  "street": "Nguyễn Thái",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Hình ảnh penhouse Mã P05 rộng 68,9m2 Full nội thất ban Col cửa sổ máy giặt riêng giá 10tr2\nđ/c nguyễn thái bình p4 tân bình\nLầu 3 thang bộ",
+  "images": [
+   "data/img/hd_055aea3e0bc5d687.jpg",
+   "data/img/hd_e3c6611d29da9d26.jpg",
+   "data/img/hd_f44db83743672c58.jpg",
+   "data/img/hd_327e80495eaa837e.jpg",
+   "data/img/hd_d1c3ea7d723f6f55.jpg",
+   "data/img/hd_ae1e0f815c0ebca4.jpg",
+   "data/img/hd_6f705193f48ca769.jpg",
+   "data/img/hd_55cdddf376fbdc5e.jpg",
+   "data/img/c6d24187ce571351.jpg",
+   "data/img/1b2b3ffc38341cc0.jpg",
+   "data/img/0654fa1ad7ce021b.jpg",
+   "data/img/8cd3d270c8d69480.jpg",
+   "data/img/1fe0ce7580e1af06.jpg",
+   "data/img/4f636e7496dfde3a.jpg",
+   "data/img/926f0e817bf73fd6.jpg",
+   "data/img/383ec5ce732f1a0c.jpg"
+  ],
+  "videos": [],
+  "updated": 1795882581
+ },
+ {
+  "id": 312,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Nguyễn Minh Hoàng",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Minh Hoàng Tân Bình trống sẵn 1PN cửa số trời lầu 1 giá 7tr2\nDién 4.000d\nNước 100k/ng\nPhí dv 200k/p\nCọc 1-1.5tháng\nThưởng nóng 500-†1tr\nTin nhắn chưa đọc",
+  "images": [
+   "data/img/e202fb157de00ba8.jpg",
+   "data/img/hd_8bffbbef78362808.jpg",
+   "data/img/hd_51482a61464e31cd.jpg",
+   "data/img/hd_0f886604a5e524f7.jpg",
+   "data/img/hd_45f1d6881a14a122.jpg",
+   "data/img/hd_c419551242415d50.jpg",
+   "data/img/hd_c2eff5358de981e2.jpg",
+   "data/img/hd_657f34f92cc5db3b.jpg",
+   "data/img/a4fde6f99aa66e12.jpg",
+   "data/img/11efb932f8f99ada.jpg",
+   "data/img/6fbc045da66f70f6.jpg",
+   "data/img/8ba4b048e562f27c.jpg"
+  ],
+  "videos": [],
+  "updated": 1795882520
+ },
+ {
+  "id": 310,
+  "price": 2000000,
+  "price_max": 2000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "817 lạc Long quân Tân Bình trống sẵn dạng 2PN bancol full nội thất máy giặt riêng\nGiá Titr2\nDién 4.000d\nNước 100k/ng\nPhí dv 200k/p\nCọc 1-1.5tháng\nThưởng nóng 1-2tr",
+  "images": [
+   "data/img/hd_a77459b843828ff0.jpg",
+   "data/img/hd_0c4ff8818a495892.jpg",
+   "data/img/hd_eaf991915eacbcfa.jpg",
+   "data/img/hd_80307769b387d0bd.jpg",
+   "data/img/hd_d9cb48fb29686e1d.jpg",
+   "data/img/hd_00957da015807dd7.jpg",
+   "data/img/hd_dd4e050c7c35b795.jpg",
+   "data/img/hd_e0efd0cbde2f8256.jpg",
+   "data/img/131c4b5beaf4df4f.jpg",
+   "data/img/cea140705262c4d0.jpg",
+   "data/img/6abadb29be42578c.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_ba829d88371ef81b.mp4",
+    "poster": "data/vid/v_ba829d88371ef81b.jpg"
+   }
+  ],
+  "updated": 1795882405
+ },
+ {
   "id": 309,
   "price": 17000000,
   "price_max": 25000000,
