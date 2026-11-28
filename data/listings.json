@@ -1,5 +1,66 @@
 [
  {
+  "id": 301,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường Vườn Lài",
+  "street": "Ngô Gia Tự",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "đầ. Ngô Gia Tự, Phường Vườn Lài, TP. Hồ Chí Minh ( Quận 10 cũ )\n83 Phòng 301 - Tầng 03\nĐiện: 4.000/ Kwh\nNước: 100.000/người\nPhí dịch vụ: 200.000/ tháng\nGiá thuê Giảm: 4.800.000/ tháng\nHĐ 6 -12 Tháng\nso -sox $\nKết Bạn Nhắn Tin",
+  "images": [
+   "data/img/hd_fda1b66b31e1cd1b.jpg",
+   "data/img/hd_1c89d12190b55c3c.jpg",
+   "data/img/hd_cee2758e469c6ec8.jpg",
+   "data/img/hd_52873e9a892bbeaf.jpg",
+   "data/img/hd_67d148fd15300775.jpg"
+  ],
+  "videos": [],
+  "updated": 1795880957
+ },
+ {
+  "id": 300,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lê Hồng Phong",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "All phòng cuối tháng T1 trống\nLê Hồng Phong Quận 10\n4tr5, lầu 3 thang bộ cửa số trời\nNhờ ae hỗ trợ\nTks all",
+  "images": [
+   "data/img/hd_6651f53fef55b34e.jpg",
+   "data/img/hd_acf33d66394bd257.jpg",
+   "data/img/hd_7272179d50aeb1a1.jpg",
+   "data/img/hd_972b398bf25435db.jpg"
+  ],
+  "videos": [],
+  "updated": 1795880925
+ },
+ {
   "id": 299,
   "price": 6200000,
   "price_max": 6200000,
