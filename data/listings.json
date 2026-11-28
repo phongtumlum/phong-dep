@@ -1,5 +1,77 @@
 [
  {
+  "id": 315,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": 5500000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Xô Viết Nghệ Tĩnh Bình Thạnh\nLầu 3 6tr\nKhách thiện chí chốt 5tr5",
+  "images": [
+   "data/img/hd_b640667a551eb83f.jpg",
+   "data/img/hd_e1786965c4ea8d0c.jpg",
+   "data/img/hd_4bc10051d7dc65f1.jpg",
+   "data/img/hd_74222dc5bcff5907.jpg",
+   "data/img/hd_61e63aa2dbbb6df7.jpg",
+   "data/img/hd_ce72f728efa1cf62.jpg"
+  ],
+  "videos": [],
+  "updated": 1795907496
+ },
+ {
+  "id": 314,
+  "price": 4600000,
+  "price_max": 4600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": "Gần Đh Văn Lang CS3",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp",
+   "giờ giấc tự do",
+   "nuôi thú cưng",
+   "vân tay"
+  ],
+  "description": "4 Đc Phạm Văn Đồng, P13, Bình Thạnh\nP203 giá 4tr6\nĐiện 4K, nước 100k/ng, dịch vu 200k/phòng, xe free 1 chiếc. Giặt chung. Nội thất như hình\nCó thang máy\nKo nuôi pet, ko sử dụng bếp gas, ko nhận xe điện.\nNhận tối đa 2ng, 1 xe\nCửa vân tay, giờ giấc tự do, Pccc đầy đủ\nVị trí gần ĐH Văn Lang CS3",
+  "images": [
+   "data/img/a68da223d940ef3e.jpg",
+   "data/img/7684030564e0542a.jpg",
+   "data/img/hd_298904b40f19aa4c.jpg",
+   "data/img/hd_ec31ecff2de6887c.jpg",
+   "data/img/hd_0dc8e06672af9e0b.jpg",
+   "data/img/hd_79d21a7a933a3a82.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_6adddd753af9be00.mp4",
+    "poster": "data/vid/v_6adddd753af9be00.jpg"
+   }
+  ],
+  "updated": 1795907382
+ },
+ {
   "id": 313,
   "price": 10200000,
   "price_max": 10200000,
