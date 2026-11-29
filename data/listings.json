@@ -1,5 +1,167 @@
 [
  {
+  "id": 337,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Cao Thắng",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp"
+  ],
+  "description": "W WUPDATE 7 ý#\nP102 - 8tr5\nĐịa Chỉ: Cao Thắng, Q10(cũ)\nTòa nhà thang bộ\nQuy mô: Tổng 6 phòng\nDạng phòng: 1PN tách bếp\nNội Thất: đầy đủ như hình.\nChính sách dịch vụ và quy định của tòa nhà\nĐiện: 4k / kw\nNước: 100k / người\nDịch vụ: 200k / phòng\nGửi xe: free 2 xe\nSố người ở và số xe: 2 người - 2 xe\nThú Cưng: thương lượng\nNhận khách nước ngoài: có\nCó nhận khách ngắn hạn\nChính sách cọc và thanh toán tiền nhà\nCọc 1 tháng\nCọc tối thiểu 2tr phòng giữ 3 ngày. Sau 03 ngày bổ sung cọc đủ\nThời gian giữ phòng tối đa là 7 ngày kể từ ngày phát sinh cọc.\nKhách hàng vào thanh toán đủ tiền cọc và tiền phòng từ ngày ở đến cuối tháng\nKHÔNG THANH TOÁN TRỰC TIẾP CHO SALE\nUu tiên: Thanh toán online xong giao dịch nào thanh toán giao dịch đó ( gửi sao kê lên group chung sau khi\nthanh toán xác nhận 2 chiều)",
+  "images": [
+   "data/img/hd_e20830b07d1d16a0.jpg",
+   "data/img/hd_6b6ebe8096455967.jpg",
+   "data/img/hd_ee04b7ed75c07548.jpg",
+   "data/img/hd_9bc909de63057a55.jpg",
+   "data/img/hd_5d437944fef3415a.jpg",
+   "data/img/hd_8476608ee4eaa828.jpg",
+   "data/img/hd_0678d49c6b162383.jpg"
+  ],
+  "videos": [],
+  "updated": 1795966474
+ },
+ {
+  "id": 336,
+  "price": 8200000,
+  "price_max": 8200000,
+  "price_deal": null,
+  "area": 100.0,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "212B/D95 Nguyễn Trãi",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "Địa chỉ: 212B/D95 Nguyễn Trãi Q1 ( Đối Diện NYNA COFFE ) - nhà có thang máy\n201 202 đồng giá 8tr2\nđiện: 4k/kwh\nnước: 100k/người\nxe: Free 1 xe, xe T2 gửi bãi ngoài 100m - Phí dịch vụ: 200k/phòng\nPet: cho nuôi PET ( kèm cam kết )",
+  "images": [
+   "data/img/hd_2af71e0290c8ffb4.jpg",
+   "data/img/hd_b511a0148e5c561a.jpg",
+   "data/img/hd_da9a3d4ae6717a39.jpg",
+   "data/img/hd_e1252bcdbe6a89f0.jpg",
+   "data/img/hd_172065e93f5525fe.jpg",
+   "data/img/hd_ae9d3fd751677ca6.jpg",
+   "data/img/hd_c000cc53eb2dcd37.jpg",
+   "data/img/hd_d3a8d94317433848.jpg",
+   "data/img/9b2647329cb8ce05.jpg",
+   "data/img/f2202eabad206ad8.jpg",
+   "data/img/5a79db9d63928215.jpg"
+  ],
+  "videos": [],
+  "updated": 1795966407
+ },
+ {
+  "id": 335,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Nguyễn Cư",
+  "street": "Cập Nhật Danh Sách",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 29/11",
+  "available_date": "2026-11-29",
+  "amenities": [],
+  "description": "CẬP NHẬT DANH SÁCH PHÒNG TRỐNG 214/B16 NGUYÊN TRÃI, P. NGUYỄN CƯ TRINH, QUẬN 1 NGÀY 29/11\nPhòng 105: 8.500.000 ( thời gian linh hoạt với thể deal với khách đang ở )",
+  "images": [
+   "data/img/hd_e82db6dcd17019d0.jpg",
+   "data/img/hd_fbfa3c01e3aa87ae.jpg",
+   "data/img/hd_eaf6f88bed3c90b0.jpg",
+   "data/img/hd_153d24bbcfed3cab.jpg",
+   "data/img/hd_76f1edcbe7e0c1ad.jpg",
+   "data/img/hd_86db3c54cfacd1f1.jpg",
+   "data/img/hd_b93980baeaab1077.jpg",
+   "data/img/533570c88c89cbcc.jpg",
+   "data/img/8002b8028176768c.jpg",
+   "data/img/b26c4b8509e4b076.jpg",
+   "data/img/51c0ae03797e047f.jpg",
+   "data/img/8dc8547aea0a15d8.jpg"
+  ],
+  "videos": [],
+  "updated": 1795966338
+ },
+ {
+  "id": 334,
+  "price": 7500000,
+  "price_max": 7900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Tân Định",
+  "street": "Hai Bà Trưng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "chỗ để xe",
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "ọ Hai Bà Trưng, P. Tân Định, Quận 1\nFull Nội Thất Như Hình\ns Nhà Mặt tiền\nHầm Xe - Thang Máy\ns PCCC Tốt , Camera An Ninh\nGiờ Giấc Tự Do , Ko Chung Chủ\nĐiện: 3k5 , nước 100k , Dịch Vụ 200k\nXe free 1 xe thêm xe +100k\nTrống thêm 204 có ban công nha mn\n7tr900 nha mn\n403-7tr5",
+  "images": [
+   "data/img/hd_e8a8e639c3b003de.jpg",
+   "data/img/hd_2ed79a67a842551d.jpg",
+   "data/img/hd_b5763feeb0883302.jpg",
+   "data/img/hd_b99071d8127b9865.jpg",
+   "data/img/hd_0b202cfce853e7e1.jpg",
+   "data/img/hd_b94f16cf6c87b637.jpg",
+   "data/img/hd_2638636264b7e7e6.jpg",
+   "data/img/hd_147fadf9497dc9bb.jpg",
+   "data/img/730b72f068945c60.jpg",
+   "data/img/746a75e0debf66c1.jpg",
+   "data/img/9317dcffa16c7ef5.jpg",
+   "data/img/ffd0a2c1dede7978.jpg",
+   "data/img/95b356a65ea2e6e1.jpg",
+   "data/img/d9e363f1503c0d59.jpg",
+   "data/img/a0ff8a40e50fe050.jpg",
+   "data/img/2e1fadec159b4904.jpg",
+   "data/img/1f174526cc475e47.jpg",
+   "data/img/a8aaf37cc1bd58fb.jpg"
+  ],
+  "videos": [],
+  "updated": 1795966265
+ },
+ {
   "id": 333,
   "price": 5000000,
   "price_max": 5500000,
