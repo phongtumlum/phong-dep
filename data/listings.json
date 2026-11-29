@@ -1,5 +1,84 @@
 [
  {
+  "id": 333,
+  "price": 5000000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Cách Mạng Tháng 8",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp"
+  ],
+  "description": "CMT8 Q10\nPhòng: 501 1PN tách bếp (lầu5 thang bộ)\nGiá: 5tr5 6th đầu - 6th sau 5tr\nDvu: 150k/phòng - Điện 4k - Nước 100k/ng\nMiễn phí xe",
+  "images": [
+   "data/img/hd_66ec0320eddf5084.jpg",
+   "data/img/hd_b5e4fb6246a87110.jpg",
+   "data/img/hd_5de4d1ed3b38c2f9.jpg",
+   "data/img/hd_80f7bb5eb3aa853d.jpg",
+   "data/img/hd_f098972a4ae0733f.jpg",
+   "data/img/hd_b82b2e493526c933.jpg",
+   "data/img/hd_5bd3cca8ab7215c7.jpg",
+   "data/img/hd_cd69290f00ba8cf1.jpg"
+  ],
+  "videos": [],
+  "updated": 1795966029
+ },
+ {
+  "id": 332,
+  "price": 5600000,
+  "price_max": 5600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Mặt Tiền Nhà 43 Phan Văn Trị Quận 5. Giá",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Vị trí: mặt tiền nhà 43 phan văn trị quận 5. Giáp quận 1.\nGiá 5.6tr .\nChi phí: Điện 4k, nước 120k/ người, dịch vụ 200k/phòng, xe 100k xe. Mã phòng 102. Full nội thất máy giặt\nriêng. Ưu tiên không xe. Chỉ nhận tối đa 1 xe.",
+  "images": [
+   "data/img/hd_8b1a1c5e93fb5b6c.jpg",
+   "data/img/hd_34710c2882c9a3cf.jpg",
+   "data/img/hd_a2331f67c2af63c2.jpg",
+   "data/img/hd_a9dea4f4d8024385.jpg",
+   "data/img/hd_2afd7d4aaf1b90f2.jpg",
+   "data/img/hd_c0142bd5edde4e85.jpg",
+   "data/img/hd_e70a4d1d43500eb6.jpg",
+   "data/img/hd_2c90dbacb71cae04.jpg",
+   "data/img/b51205d124c87185.jpg",
+   "data/img/c49638fc31565c62.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_3dec5764bba2a5e5.mp4",
+    "poster": "data/vid/v_3dec5764bba2a5e5.jpg"
+   }
+  ],
+  "updated": 1795965948
+ },
+ {
   "id": 330,
   "price": 5000000,
   "price_max": 5000000,
