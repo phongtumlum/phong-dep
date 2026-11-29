@@ -1,5 +1,172 @@
 [
  {
+  "id": 323,
+  "price": 5600000,
+  "price_max": 5600000,
+  "price_deal": 5300000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "5tr6 chốt 5tr3\nThang máy\nFull nội thất\nNhà xe rộng\nNơ Trang Long Bình Thạnh",
+  "images": [
+   "data/img/hd_bae4b0c95a3b7121.jpg",
+   "data/img/hd_49380cde78f3cc34.jpg",
+   "data/img/hd_e2c520fb92735736.jpg",
+   "data/img/hd_11fca06e5efc36ab.jpg",
+   "data/img/hd_1fce5052042440d3.jpg",
+   "data/img/hd_b3994ee41e76f31b.jpg",
+   "data/img/hd_baa6191eefeabe17.jpg",
+   "data/img/hd_76f0e6ee7cc583d4.jpg",
+   "data/img/fbd25384a5e0522d.jpg",
+   "data/img/f36644e3290fec32.jpg"
+  ],
+  "videos": [],
+  "updated": 1795965072
+ },
+ {
+  "id": 322,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Thạnh",
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống đầu tháng 12",
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "nuôi thú cưng"
+  ],
+  "description": "271 định bộ lĩnh, phường bình thạnh\nBên mình trống mã\n202: 4tr8 ( đầu tháng 12 trống ) có TL\nNội thất : giường, nệm, tủ quần áo tủ lạnh, máy lạnh, có máy nước nóng\nCho nuôi pet\nChính sách\nĐiện: 3.800/kWh\nNước: 100k/ng\nđề Dịch vụ: 200k/phòng\nXe : free 2 chiếc, đề dưới trệt",
+  "images": [
+   "data/img/hd_d166fadd94650b1a.jpg",
+   "data/img/hd_cefddc185b9c53fc.jpg",
+   "data/img/hd_f790dbbb7969baf3.jpg",
+   "data/img/hd_a9d1784dc7b65dff.jpg",
+   "data/img/hd_96adbdea627edf4d.jpg"
+  ],
+  "videos": [],
+  "updated": 1795965030
+ },
+ {
+  "id": 321,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Định Bộ Lĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "bảo vệ"
+  ],
+  "description": "5tr cửa sổ\nThang máy, bảo vệ\nFull nội thất\nĐịnh Bộ Lĩnh",
+  "images": [
+   "data/img/hd_ebe47143834c69b6.jpg",
+   "data/img/hd_e15999c7ad874abb.jpg",
+   "data/img/hd_3e915420951ce3da.jpg",
+   "data/img/hd_2c16b1137f76df0a.jpg"
+  ],
+  "videos": [],
+  "updated": 1795964997
+ },
+ {
+  "id": 320,
+  "price": 5100000,
+  "price_max": 5100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Chu Văn An Bình Thạnh\n5tr1\nœnØGn nGn.nGn nØG@n n@nnö@a",
+  "images": [
+   "data/img/hd_b64945bb8f11dc46.jpg",
+   "data/img/hd_36f6514e3742efee.jpg",
+   "data/img/hd_ecbe2d1d4e5fdde2.jpg",
+   "data/img/hd_711fb9854bba76a4.jpg",
+   "data/img/hd_c79e731765624174.jpg",
+   "data/img/hd_ecf6fc18b8c98efc.jpg",
+   "data/img/hd_e8f93fa332aba265.jpg",
+   "data/img/hd_fa6d41d47abca550.jpg"
+  ],
+  "videos": [],
+  "updated": 1795964931
+ },
+ {
+  "id": 319,
+  "price": 4600000,
+  "price_max": 4600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Phòng lầu 3 giá 4tr6\nPhan Văn Trị Bình Thạnh\ntrống sẵn\nĐiện 4k\nNước 120.000đ/người\nDịch vụ 180.000đ/phòng\nXe free",
+  "images": [
+   "data/img/hd_d4f2ad97f3e28d2e.jpg",
+   "data/img/hd_d25016333c8a2e2e.jpg",
+   "data/img/hd_64f9a39b00e27638.jpg",
+   "data/img/hd_5950ac2bb5d133ed.jpg",
+   "data/img/hd_f78b39cf12be54e2.jpg"
+  ],
+  "videos": [],
+  "updated": 1795964884
+ },
+ {
   "id": 315,
   "price": 6000000,
   "price_max": 6000000,
