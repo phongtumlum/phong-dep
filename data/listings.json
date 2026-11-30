@@ -1,5 +1,43 @@
 [
  {
+  "id": 368,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": 25.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Hẻm Lớn Xe Hơi 194 Bùi Đình Tuý Q.",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "wc riêng",
+   "giờ giấc tự do"
+  ],
+  "description": "Địa chỉ:Hẻm Lớn Xe Hơi Bùi Đình Tuý Q. Bình Thạnh\nPhòng Rộng 25m2 Lầu 1, đầy đủ nội thất : nệm, máy lạnh, tủ lạnh, toilet riêng ,tủ đồ , kệ bếp,tủ bếp, cửa sổ\nngay bếp thoáng mát giờ giấc tự do.\nFree 2 xe.\nGiá : 4tr5 cọc 1 thanh toán 1.\nĐiện : 4k,nước 100k/ người\nDv: 200k",
+  "images": [
+   "data/img/hd_3777acc00cf19673.jpg",
+   "data/img/hd_6229fc32f7779ea9.jpg",
+   "data/img/hd_0ee772c10fc007ee.jpg",
+   "data/img/hd_5fbe060e3619bbe1.jpg",
+   "data/img/hd_3c8cd6e463f410b0.jpg"
+  ],
+  "videos": [],
+  "updated": 1796053261
+ },
+ {
   "id": 367,
   "price": 5600000,
   "price_max": 5600000,
