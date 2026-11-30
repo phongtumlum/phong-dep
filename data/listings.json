@@ -1,5 +1,203 @@
 [
  {
+  "id": 354,
+  "price": 3800000,
+  "price_max": 3800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "801 XVNT BÌNH THẠNH\n3tr8",
+  "images": [
+   "data/img/0ef2044c2a287d77.jpg",
+   "data/img/a86c01e0a927bf5d.jpg",
+   "data/img/f1fb56f21c4792f1.jpg",
+   "data/img/99de7c7dd2e06786.jpg",
+   "data/img/c42af4e065c8911a.jpg",
+   "data/img/b91b9b83ea59dad6.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051329
+ },
+ {
+  "id": 353,
+  "price": 3800000,
+  "price_max": 3900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "3tr8 trệt\nMáy lạnh, kệ bếp\nFree xe\nBạch Đằng Bình Thạnh\n341 xô viết nghệ tĩnh . Bình Thạnh.\n1/11 xem phòng được\nMã 202 lầu 2 thang bộ\nGiá :3tr9\nNội thất : Máy lạnh , Tủ quần áo.\nKhu bếp riêng.\nĐiện :4000/kw\nNước :120k/người\nDịch vụ :200.000/ phòng\nKhông giới hạn người ở\nXe : Free ( chỉ nhận 2 xe . KHÔNG nhận xe điện + SH)\nGiặt + Sấy :free",
+  "images": [
+   "data/img/hd_f0417af744c4f39a.jpg",
+   "data/img/hd_e1009cd67411e7cb.jpg",
+   "data/img/hd_0aec0aaf33844b5e.jpg",
+   "data/img/hd_51901a76b2f7f19b.jpg",
+   "data/img/hd_25700297ccddd441.jpg",
+   "data/img/hd_da0a632d9c9f8446.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051261
+ },
+ {
+  "id": 352,
+  "price": 3700000,
+  "price_max": 3700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Hữu Cảnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Hữu Cảnh\n3tr7\nK nội thất\nFree xe",
+  "images": [
+   "data/img/hd_2f7d5f480669d79f.jpg",
+   "data/img/hd_f6191699d57fc5d0.jpg",
+   "data/img/hd_c7fc3f71be98d8dc.jpg",
+   "data/img/hd_303013c28d85e24d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051226
+ },
+ {
+  "id": 351,
+  "price": 3800000,
+  "price_max": 3800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Văn Đậu\n3tr8 trệt\nK nội thất\nFree xe",
+  "images": [
+   "data/img/hd_d947b52dc46f9f47.jpg",
+   "data/img/hd_8fc9a888651b588c.jpg",
+   "data/img/hd_85c6877f4994a482.jpg",
+   "data/img/hd_3b3345543dc93626.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051191
+ },
+ {
+  "id": 350,
+  "price": 3200000,
+  "price_max": 3200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Định Bộ Lĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Định Bộ Lĩnh - Bình Thạnh\n3tr2 trệt\nK nội thất\nFree xe",
+  "images": [
+   "data/img/hd_b008b4555d512545.jpg",
+   "data/img/hd_a0cf8723b705246f.jpg",
+   "data/img/hd_6365aac1d6531281.jpg",
+   "data/img/hd_a97dcd630df3d6af.jpg",
+   "data/img/hd_d449e8e066c5466d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051148
+ },
+ {
+  "id": 349,
+  "price": 3800000,
+  "price_max": 4400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 26",
+  "street": "Chu Văn An",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "cửa sổ",
+   "gác",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "wc riêng",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Mã Phòng: 201 TRỐNG SẴN\nĐịa chỉ: Chu văn an p26 Bình Thạnh\nGiá: 4tr4 /tháng.\nTình trạng phòng: Máy lạnh cửa số trời\nVừa khai trương\nKệ bếp\nToilet riêng\nPhòng thoáng\nGác cao\ns5 khnuoi thú cưng\nChi phí\nĐiện 3.8k/Kwh; Nuớc: 120k /người; Dịch vụ: 200k/phòng\nXÍ{Ở tối đa 3 người 2 xe\nGiờ giấc tự do, ra vào vân tay , không chung chủ, máy giặt chung\nNhà 217 BÙI ĐÌNH TUÝ phòng G02 giá 4tr2. Trống sẵn ( máy lạnh kệ bếp , tủ lạnh , tủ aq, nệm. Phòng 2 cửa sổ )\nĐiện 4k\nNước 100k/ng\nXe 100k/c\nDv 200k/p\n3tr8 lầu 1\nK nội thất\nFree xe",
+  "images": [
+   "data/img/0fc26b5d5070bb86.jpg",
+   "data/img/c3cd5abfc6690f28.jpg",
+   "data/img/hd_9196f3587883af50.jpg",
+   "data/img/hd_3611e5318cec8a05.jpg",
+   "data/img/hd_0a2a9bfe65638c5a.jpg",
+   "data/img/hd_400c366885010337.jpg",
+   "data/img/hd_084443541154ea91.jpg",
+   "data/img/hd_3e97db8eeaee0c51.jpg",
+   "data/img/46322afeff0cd770.jpg",
+   "data/img/5cf7a043ae167667.jpg"
+  ],
+  "videos": [],
+  "updated": 1796050997
+ },
+ {
   "id": 348,
   "price": 8100000,
   "price_max": 8100000,
