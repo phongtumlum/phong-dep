@@ -1,5 +1,39 @@
 [
  {
+  "id": 388,
+  "price": 3000000,
+  "price_max": 8600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lô",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "P.302- Nhà Lô B Trường Sơn, Q10\n8.600.000\nĐiện: 4 000k\nXước: 120 .000gười\nĐịch vụ: 150 000/ người\nEee xe máy đầu tiên, xe thứ 2: 200 0000\nĐặy cọc † - 1,3 tháng cho HD 6 - 12 tháng\nCho muôi thú cùng dưới S*kg, có cam kết (cọc thêm 0 3 tháng)\nKhách cọc giữ chế tôi thiểu 3.000.000, trong 3 ngày cọc đủ, giữ phòng TRÓNG SỀN rối đa Š ngàn\nXhâm khách mước ngoài tật cả các toà + Ì09ẽ giá thuế. Ä hông áp cụmg LƯU ĐÃI HỖ TRỢ GIÁ. Tỏi đa 2 người\nKhông nhận xe điện ^",
+  "images": [
+   "data/img/hd_be77bd4bc448c722.jpg",
+   "data/img/hd_bfdc830b33f803cf.jpg",
+   "data/img/hd_f4181078de2b373c.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_73d52027d1cce2c3.mp4",
+    "poster": "data/vid/v_73d52027d1cce2c3.jpg"
+   }
+  ],
+  "updated": 1796055266
+ },
+ {
   "id": 386,
   "price": 4600000,
   "price_max": 4600000,
