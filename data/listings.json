@@ -1,5 +1,347 @@
 [
  {
+  "id": 377,
+  "price": 9300000,
+  "price_max": 9300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "2 phòng ngủ + 1 phòng khách. Giá 9tr3.\nĐc: 98 ung Văn Khiêm, lầu 2, mã phòng 04 ( điện 3k8k, nước người, äv 200k. Nhận 3 xe)",
+  "images": [
+   "data/img/hd_0aeb551b1ce66427.jpg",
+   "data/img/hd_8e80842f947da7d0.jpg",
+   "data/img/hd_33c11602fa956001.jpg",
+   "data/img/hd_18aee6bde9a500d7.jpg",
+   "data/img/hd_f3e097e123ca1bae.jpg",
+   "data/img/hd_303950a77871ca55.jpg",
+   "data/img/hd_ab29dac6c5a580ea.jpg",
+   "data/img/hd_25785122709d3c9b.jpg",
+   "data/img/43bd603551161303.jpg",
+   "data/img/4cad55cda07bfdfa.jpg",
+   "data/img/9ac1607869ceae70.jpg",
+   "data/img/27c82465a4ce374e.jpg",
+   "data/img/089207ddbf30ed3e.jpg",
+   "data/img/e9b1add6b4e707f8.jpg",
+   "data/img/68ba6a43fae2504e.jpg",
+   "data/img/a202d00f38d2a5d8.jpg",
+   "data/img/da6c6aff6289bf93.jpg",
+   "data/img/9669e157f6b6d5c4.jpg",
+   "data/img/bec12ae8f6d4cba4.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_05faeb3a22823812.mp4",
+    "poster": "data/vid/v_05faeb3a22823812.jpg"
+   }
+  ],
+  "updated": 1796054230
+ },
+ {
+  "id": 376,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "cửa sổ",
+   "full nội thất",
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "30/12 trống\n2 phòng ngủ 1 phòng\nkhách+bếp\n9.200 full nội thất\nGiảm giá 8tr500 chốt\nnhanh lẹ\nPhòng ngủ 1 cửa số trời\nPhòng ngủ 2 cửa sổ trời\nban công\n2 máy lạnh mới\n2 gường + tủ quần áo\nmáy giặt riêng\nXô viết nghệ tĩnh bình\nthạnh",
+  "images": [
+   "data/img/hd_618a0d347283b8c9.jpg",
+   "data/img/hd_f1aa67a2f9ab4f52.jpg",
+   "data/img/hd_69156dcbacae1c4f.jpg",
+   "data/img/hd_dde7f526133ae242.jpg",
+   "data/img/hd_af0fe65c6ceda6b9.jpg",
+   "data/img/hd_dd2d1bc4df10248b.jpg",
+   "data/img/hd_1e7851825fffba26.jpg",
+   "data/img/hd_b9b8809f972184f3.jpg",
+   "data/img/3f07019226168cd1.jpg",
+   "data/img/2d5b65f8dc9d7480.jpg",
+   "data/img/a856ae64baa7b725.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_028d06d6ae9fe221.mp4",
+    "poster": "data/vid/v_028d06d6ae9fe221.jpg"
+   }
+  ],
+  "updated": 1796054147
+ },
+ {
+  "id": 375,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": "Phường 5",
+  "street": "Đường Dương Quảng Hàm",
+  "type": "chung cư",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Chung cư",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Đường Dương Quảng Hàm, P5, Gò Vấp ( Mặt tiền Dương Quảng Hàm - Chung cư K26)\nPhòng trệt (001), 2 phòng ngủ tách bếp, full nội thất\nGiá: 6tr5\nĐiện: 4k\nNước: 120k/người\nDV: 200k\nXe free (tối đa 3 chiếc - K xe điện)\nĐANG TRỐNG",
+  "images": [
+   "data/img/hd_57f4be09bdac213d.jpg",
+   "data/img/hd_3240ba9885c27d53.jpg",
+   "data/img/hd_24c86c1b1bcc80d6.jpg",
+   "data/img/hd_fccd47672ae6e19d.jpg",
+   "data/img/hd_4621191f16591cbf.jpg",
+   "data/img/hd_61f9a391ffe63859.jpg",
+   "data/img/hd_b2e9e414e832f0f3.jpg",
+   "data/img/hd_ab17bd911dc6d0e3.jpg",
+   "data/img/7db01bdaf89cba2a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_6471aa7195c0fc33.mp4",
+    "poster": "data/vid/v_6471aa7195c0fc33.jpg"
+   }
+  ],
+  "updated": 1796054061
+ },
+ {
+  "id": 374,
+  "price": 8400000,
+  "price_max": 8400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Ế› 2PN FULL NỘI THẤT - 8tr4\nọ Xô Viết Nghệ Tĩnh - (hoặc 31 Ủng Văn Khiêm)\nFull nội thất Máy giặt riêng\nFull nội thất | Máy giặt riêng\n8tr4\nPhòng trống sẵn - khách vào ở ngay.",
+  "images": [
+   "data/img/hd_4bd77138912ead28.jpg",
+   "data/img/hd_60c6629d4ad8236b.jpg",
+   "data/img/hd_1ba015b39d67fdb8.jpg",
+   "data/img/hd_ff7bc9c2ace878e1.jpg",
+   "data/img/hd_c6fe39d2e5b6b2fe.jpg",
+   "data/img/hd_cf4ba0ba0bddd4d9.jpg",
+   "data/img/hd_64d4a4d256bb3ed5.jpg",
+   "data/img/hd_d22a60582e0758be.jpg",
+   "data/img/6f395aafb730a83a.jpg",
+   "data/img/6a7898360bc112a3.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_286d75997e024014.mp4",
+    "poster": "data/vid/v_286d75997e024014.jpg"
+   }
+  ],
+  "updated": 1796053977
+ },
+ {
+  "id": 373,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Dự án Nguyễn Xí\n202 - 8tr: 2pn full nội thất, lầu 2 - 15/12 trống",
+  "images": [
+   "data/img/hd_22574bebe0b019a4.jpg",
+   "data/img/hd_d1b5cbc70c0e7860.jpg",
+   "data/img/hd_114a92cde22746b9.jpg",
+   "data/img/hd_2b886a5ddefa6e61.jpg",
+   "data/img/hd_231aa1b9fbc2f1be.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_291a202cc083ee76.mp4",
+    "poster": "data/vid/v_291a202cc083ee76.jpg"
+   }
+  ],
+  "updated": 1796053920
+ },
+ {
+  "id": 372,
+  "price": 8500000,
+  "price_max": 16000000,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "nhà nguyên căn",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "CHO THUÊ NHÀ NGUYÊN CĂN NGUYỄN LÂM ( KHU VẠN KIẾP BÌNH THẠNH )\n(Ê CĂN GÓC - Ô TÔ ĐỖ CỬA NGÀY ĐÊM - PHỐ ẨM THỰC PHAN XÍCH LONG\n1B 3 tang\nta 2PN| Ý 3WC\nÑ Full nội thất cao cấp\nđủ Ô tô đỗ cửa 24/24, lô góc, ngõ 4m\nsý Sân chung rộng, thoải mái để xe\nk Gần Quận †, khu dân trí cao, tiện ích sầm uất\nÊ Giá thuê 16tr TL ( cọc 2 tt 1)\n8tr5 căn 2PN1WC nội thất cơ bản rộng 40m2 + Ban công riêng + Xe hơi tận cửa gần ĐH Văn Lang Cs3 Phường 13\nBình Thạnh\nNgày 31/12 trống mã P301\nỞ tối đa 4 người 4 xe",
+  "images": [
+   "data/img/hd_5613ed02fab9c3a3.jpg",
+   "data/img/hd_57cc7f3514e59ab2.jpg",
+   "data/img/hd_54d42d70a8d865be.jpg",
+   "data/img/hd_bd35f0303be92fe4.jpg",
+   "data/img/61d2310397d3632f.jpg",
+   "data/img/68febcf6b3330bb3.jpg",
+   "data/img/67659c6e0312a897.jpg",
+   "data/img/hd_72cedda9ea6eac12.jpg",
+   "data/img/aee73741cd531550.jpg",
+   "data/img/3eae73564de28e87.jpg"
+  ],
+  "videos": [],
+  "updated": 1796053699
+ },
+ {
+  "id": 371,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 1",
+  "street": "Vạn Kiếp",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Vạn Kiếp P.1 Q.Bình Thạnh\nDt: 3.5x8.5 trệt lầu st 1pn 2wc\nGiá: 10triệu",
+  "images": [
+   "data/img/hd_c241018479d0ee2d.jpg",
+   "data/img/hd_734379e524f64ffe.jpg",
+   "data/img/hd_8e54941d9ec85ed4.jpg",
+   "data/img/hd_a5751baf4182ec8b.jpg",
+   "data/img/hd_df405fcaa0a5d429.jpg",
+   "data/img/hd_5417e352eac1c0cb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796053637
+ },
+ {
+  "id": 370,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": "Đặng Thùy Trâm",
+  "type": null,
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 1/12",
+  "available_date": "2026-12-01",
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe"
+  ],
+  "description": "Tin nhắn chưa đọc\n8tr5 căn 2PN1WC có sân sau đón nắng rộng 40m2 + Nội thất cơ bản + Nhà mới xây có hầm xe, thang máy +\nHẻm xe hơi tận cửa + Ngay Trường ĐH Văn Lang CS3 Bình Thạnh\nNgày 1/12 trống mã G0I - thang máy\nỞ được 4 người 4 xe\nĐịa chỉ: Đặng Thùy Trâm, P13, Bình Thạnh\nNội thất: 2 Máy lạnh, tủ lạnh, kệ bếp, nước nóng NLMIT.\nĐiện: 4k\nNước: 100k/người\nDịch vụ: 200k/phòng\nGiặt: 50k/người (nếu đăng ký)\nXe free 2 chiếc (hơn xe phụ thu 200k/chiếc)",
+  "images": [
+   "data/img/hd_644fa7580383f2a8.jpg",
+   "data/img/hd_6dc67c759949d8d0.jpg",
+   "data/img/hd_31c2d878756e0189.jpg",
+   "data/img/hd_0fa1df676730fc10.jpg",
+   "data/img/hd_74af9384105ce8d6.jpg",
+   "data/img/hd_72d5126c4a97bb32.jpg",
+   "data/img/hd_d43de8cac3277806.jpg",
+   "data/img/hd_43026866f0c8aafa.jpg",
+   "data/img/bce99fa8de7e38ad.jpg",
+   "data/img/7004a9f1b7e26662.jpg",
+   "data/img/b899c927b5a2267a.jpg",
+   "data/img/0cce7f494db29f18.jpg",
+   "data/img/77e6b51549b0091c.jpg",
+   "data/img/ca682523f450aec0.jpg",
+   "data/img/3b95636db20d6306.jpg",
+   "data/img/dd68384833fe585b.jpg",
+   "data/img/069ab8e888124864.jpg",
+   "data/img/e7be1aa6e1cd9cd2.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d510e14a15287f57.mp4",
+    "poster": "data/vid/v_d510e14a15287f57.jpg"
+   }
+  ],
+  "updated": 1796053546
+ },
+ {
   "id": 368,
   "price": 4500000,
   "price_max": 4500000,
