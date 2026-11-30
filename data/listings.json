@@ -1,5 +1,242 @@
 [
  {
+  "id": 360,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 19",
+  "street": "14nNgô Tất Tố",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Địa chỉ : 14nNgô Tất Tố Phường Quận Bình Thạnh\nPhòng 102 : 6tr5 trống sẵn\nNhà xe, vân tay, giờ tự do\nFull nội thất\nĐiện 4k\nNước 100k/người\nXe free\nDvu 200k/phòng",
+  "images": [
+   "data/img/hd_a82ad266815b0dd4.jpg",
+   "data/img/hd_30cdedbfa07e74e4.jpg",
+   "data/img/hd_77a9541864fb57ae.jpg",
+   "data/img/hd_e9584274619812fe.jpg",
+   "data/img/hd_2c78f902a248bf22.jpg",
+   "data/img/hd_07b89e34a57ace5e.jpg",
+   "data/img/hd_6bbfc9dce953395d.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_32044081cef27daf.mp4",
+    "poster": "data/vid/v_32044081cef27daf.jpg"
+   }
+  ],
+  "updated": 1796052159
+ },
+ {
+  "id": 359,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "294 XVNT BÌNH THẠNH\n1/1ởäc\nBan công 6tr5\nThang máy",
+  "images": [
+   "data/img/hd_2d7e5c70ea3615b7.jpg",
+   "data/img/hd_08754d83a74b2cf7.jpg",
+   "data/img/hd_782f3be5f712721a.jpg",
+   "data/img/hd_43804ae85302e0ca.jpg",
+   "data/img/hd_f367bf5cb4ae801b.jpg",
+   "data/img/hd_70d1252084eb24c3.jpg",
+   "data/img/hd_923af55d1d7bba3e.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d99065e41c6105fc.mp4"
+   }
+  ],
+  "updated": 1796052068
+ },
+ {
+  "id": 358,
+  "price": 5200000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ung Văn Khiêm",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh"
+  ],
+  "description": "Địa chỉ : Ung Văn Khiêm Bình Thạnh\nP.302 lầu 2 giá 5tr2\nĐiện 4k\nNước 100k/ng\nDịch vụ : 200k/p\nNội thất : máy lạnh, tủ đồ, giường nệm\nXe free 2xe, đề được 4xe thêm xe 100k/chiếc",
+  "images": [
+   "data/img/hd_1af9db82c1488ddf.jpg",
+   "data/img/hd_3338ea63e7894e3c.jpg",
+   "data/img/hd_77d1e999987136ea.jpg",
+   "data/img/hd_60b922b024a37f28.jpg",
+   "data/img/hd_55b5bf48c1d78363.jpg",
+   "data/img/hd_37827e9190a51b2d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796052014
+ },
+ {
+  "id": 357,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công"
+  ],
+  "description": "Bình Lợi Bình Thạnh\nTrống lại 105 ban công máy giặt riêng\nđiện : 4k\nnước 100k\npdv 200k\nxe 100k\ngiá 7tr2\nThang máy",
+  "images": [
+   "data/img/hd_08f2b8039aef2024.jpg",
+   "data/img/hd_9be95db72623cf48.jpg",
+   "data/img/hd_b13f0cbe31fb74cd.jpg",
+   "data/img/hd_6b32709921ada66b.jpg",
+   "data/img/hd_e682e8be845baeee.jpg",
+   "data/img/hd_21df9db3cf92c527.jpg",
+   "data/img/hd_44b5cb22450302e5.jpg",
+   "data/img/hd_5b9f91266cbc4e09.jpg",
+   "data/img/3bf2e26f2c323723.jpg",
+   "data/img/b953a6d35271f210.jpg",
+   "data/img/ef361f102d4b52e1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051948
+ },
+ {
+  "id": 356,
+  "price": 5200000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": 20.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Tăng Bạt Hổ",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "chỗ để xe",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Ngay phan xich long\nGiá: 9tr5\nFree điện nước (số điện giới hạn 300 số)\nNgay phan xich long\nGiá: 9tr5\nFree điện nước (số điện giới hạn 300 số)\nTăng Bạt Hổ Bình Thạnh\nGiá 5tr2 ban công\nĐiện 4.200/kw, nước 120k/người, phí dv 200k/người. P ở 2 người. Dt 20m2, có ban công riêng, thang máy, chỗ\nđể xe, giặt sấy trên sân thượng. Cửa vân tay, giờ tự do",
+  "images": [
+   "data/img/hd_031aa0af2f9d51e9.jpg",
+   "data/img/hd_acab17cf8b249289.jpg",
+   "data/img/hd_6fc5d7c09b6d68cb.jpg",
+   "data/img/hd_c0a5e9921e213a3d.jpg",
+   "data/img/hd_45639ded2e5519a1.jpg",
+   "data/img/hd_5c62416bf9f8e348.jpg",
+   "data/img/hd_f8d6ff17fa0bdd6d.jpg",
+   "data/img/hd_fcd98886fab6fba9.jpg",
+   "data/img/c33a09a7a28252e8.jpg",
+   "data/img/2544e8dbf1cba23a.jpg",
+   "data/img/1aa86bbee02280c6.jpg",
+   "data/img/ee7a44a222e9aadc.jpg",
+   "data/img/9f6c1be64a0acbec.jpg",
+   "data/img/73caca708126b000.jpg",
+   "data/img/9b233f280d51379d.jpg",
+   "data/img/b144ef2805dbf047.jpg",
+   "data/img/5fd4927f7071ffd5.jpg",
+   "data/img/a23e4c1edc0571d7.jpg",
+   "data/img/87ce8abb305b7dd6.jpg",
+   "data/img/5615b9ed6e3275f0.jpg",
+   "data/img/e184883bb82aa56b.jpg",
+   "data/img/5d155bff5c212c88.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051876
+ },
+ {
+  "id": 355,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nơ Trang Long Bình Thạnh\n6tr5\nThang máy",
+  "images": [
+   "data/img/hd_2a0f31a7c8e89aff.jpg",
+   "data/img/hd_9819e4a3049f8f6d.jpg",
+   "data/img/hd_3d5a79f2c445cc6b.jpg",
+   "data/img/hd_16bbfc2e88ebc96e.jpg",
+   "data/img/hd_7c89ce25819e5c08.jpg",
+   "data/img/hd_8771493488ddf843.jpg",
+   "data/img/hd_e5a8b2f56b1e74ca.jpg",
+   "data/img/hd_9fdadad8bfae5ba3.jpg",
+   "data/img/542ac498a4a665f9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796051802
+ },
+ {
   "id": 354,
   "price": 3800000,
   "price_max": 3800000,
