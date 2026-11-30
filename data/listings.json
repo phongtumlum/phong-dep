@@ -1,5 +1,99 @@
 [
  {
+  "id": 412,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": 110.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đường 2a",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 10/12",
+  "available_date": "2026-12-10",
+  "amenities": [
+   "full nội thất",
+   "bếp",
+   "giờ giấc tự do"
+  ],
+  "description": "Đ/c : đường 2a, Hiệp bình, Thủ Đức\nCạnh Bình Thạnh\nFull Nội thất , Giờ giấc tự do , Không chung chủ\nĐầy đủ nội thất .\nĐiện 4k , nước 100k/ng,, dvu 150k/phòng ( Free xe )\ntrống 3pn 110m2, sân\nthượng (Trống )\n3pn - 1p bếp + sân thượng\nmáy giặc riêng , chốt\nnhanh 10tr nha m.n.\nGiá : 10tr",
+  "images": [
+   "data/img/hd_b13cc78d2ef90188.jpg",
+   "data/img/hd_4984f356b63d7c36.jpg",
+   "data/img/hd_98472fdd2a74f687.jpg",
+   "data/img/hd_4f2cd11e23eb5afe.jpg",
+   "data/img/hd_6e952fc3459baab9.jpg",
+   "data/img/hd_3a8172021e7951af.jpg",
+   "data/img/hd_669712e0d31c38af.jpg",
+   "data/img/hd_4cf0ac881247d4be.jpg",
+   "data/img/dbb3dd12032df15e.jpg",
+   "data/img/565ccf6e64ea0130.jpg",
+   "data/img/08ccfba61e5fbcb9.jpg",
+   "data/img/f10f49c7acd968e2.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_9e4b3652c857af96.mp4",
+    "poster": "data/vid/v_9e4b3652c857af96.jpg"
+   }
+  ],
+  "updated": 1796081256
+ },
+ {
+  "id": 411,
+  "price": 9000000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": 100.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đường Số 27",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do"
+  ],
+  "description": "2PN - 1p khachd bếp - ban công cửa số\nGiá : 10tr5\nĐ/c : Đường số 27 , Hiệp bình , thủ đức\nNội thất bao gồm : bếp điện , máy hút mùi, tủ lạnh , máy lạnh , giường tủ nệm\nGiờ giấc tự do , Không chung chủ\nĐiện 4k , nước 25k/khối, dvu 200k/phòng ( Free xe )\nCho thuê 1pn - 100m2 __, lầu 1 cửa sổ,\nGiá : 9tr ( còn fix cho khách thiện chí",
+  "images": [
+   "data/img/hd_9be78f12a331a100.jpg",
+   "data/img/hd_61a52cfccef34e6e.jpg",
+   "data/img/hd_e82f37e4560795ec.jpg",
+   "data/img/hd_6d79da24fa8997b9.jpg",
+   "data/img/hd_86a2ae26bac1d077.jpg",
+   "data/img/hd_ff5237ca14c50dac.jpg",
+   "data/img/hd_8959753d29fdb3d3.jpg",
+   "data/img/hd_5bd11b04521f140a.jpg",
+   "data/img/acd1dc420c4712f4.jpg",
+   "data/img/7c0fb6a00fb15c75.jpg",
+   "data/img/a7aeecd405c1ce6a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_981a750ba4411747.mp4",
+    "poster": "data/vid/v_981a750ba4411747.jpg"
+   }
+  ],
+  "updated": 1796081182
+ },
+ {
   "id": 410,
   "price": 4700000,
   "price_max": 5200000,
