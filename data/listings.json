@@ -92,7 +92,13 @@
   ],
   "description": "6tr9 - 7tr9 2PN Ni Sư Huỳnh Liên gần Lý Thường Kiệt Q10\nmáy giặt riêng\nLưu ý: Lầu 4 thang bộ\nMã căn hộ: T21700401",
   "images": [
-   "data/img/49fdcaf540ebea13.jpg"
+   "data/img/49fdcaf540ebea13.jpg",
+   "data/img/hd_d1ab5e57b6c9801b.jpg",
+   "data/img/hd_8fe8bbeb6d10e467.jpg",
+   "data/img/hd_104e4a84689cdcd2.jpg",
+   "data/img/hd_c6bd2c925f53378b.jpg",
+   "data/img/hd_d0b65870f2b09f8b.jpg",
+   "data/img/hd_1c74b8a809eaeb88.jpg"
   ],
   "videos": [],
   "updated": 1796138741
@@ -117,7 +123,16 @@
   "available_date": null,
   "amenities": [],
   "description": "15tr 2PN KDC Him Lam gần cầu Nguyễn Văn Cừ Q5, Q4, Q1\nMã căn hộ: T20076B",
-  "images": [],
+  "images": [
+   "data/img/hd_bfb32630ef5f3dc8.jpg",
+   "data/img/hd_f4ea50a20b62515d.jpg",
+   "data/img/hd_0104e6e3dab267f8.jpg",
+   "data/img/hd_ce3aeee2d7ce92cb.jpg",
+   "data/img/hd_efb00ffcbb0eb697.jpg",
+   "data/img/hd_5ea08adc1f09cbba.jpg",
+   "data/img/hd_db94905df8533078.jpg",
+   "data/img/hd_d8910559ead56a91.jpg"
+  ],
   "videos": [],
   "updated": 1796138702
  },
