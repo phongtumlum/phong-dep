@@ -1,5 +1,65 @@
 [
  {
+  "id": 419,
+  "price": 3500000,
+  "price_max": 3500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Túy",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "3tr5 lầu 1\nMáy lạnh, kệ bếp\nFree xe\nBùi Đình Túy",
+  "images": [
+   "data/img/7b804a794e0ebec3.jpg",
+   "data/img/f621c36a0e159613.jpg",
+   "data/img/hd_f1d41867674f0001.jpg"
+  ],
+  "videos": [],
+  "updated": 1796138036
+ },
+ {
+  "id": 418,
+  "price": 3800000,
+  "price_max": 3800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Cập Nhật Phòng Trống Nguyễn Văn Đậu @AIl\nœnØGn nGn.nGn nØG@n n@nnö@a",
+  "images": [
+   "data/img/97c7c058955ab98e.jpg",
+   "data/img/e95a9a3a17bd3cb4.jpg",
+   "data/img/688ae0b948d595ba.jpg",
+   "data/img/25c347afb7b71c0c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796137942
+ },
+ {
   "id": 417,
   "price": 9650000,
   "price_max": 15000000,
@@ -5209,7 +5269,11 @@
    "nuôi thú cưng"
   ],
   "description": "Nhà ngay mặt tiền\n2 người, 1 xe (2 xe thương lượng)\nĐiện 4k, nước 100k/người, còn lại free\nPhòng đã trang bị đầy đủ như ảnh và video\nChỉ nhận tối đa 2 người\nKhông nuôi pet\nKhông xe điện\nKhông bếp gas\nXem phòng liên hệ trước 1 tiếng",
-  "images": [],
+  "images": [
+   "data/img/kv_622ff2edcad008ec.jpg",
+   "data/img/kv_2a0f1959aa6b0a4b.jpg",
+   "data/img/kv_aacaa0fbb906e257.jpg"
+  ],
   "videos": [],
   "updated": 1795839600,
   "src": "kho"
@@ -12925,7 +12989,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4.000đ\nNước 100k/ng\nPhí dv 200k/p\nFree 2xe\nCọc 1-1.5",
-  "images": [],
+  "images": [
+   "data/img/kv_892ca4e60433760b.jpg",
+   "data/img/kv_31385836e0e2347b.jpg",
+   "data/img/kv_9694b335b456d3f7.jpg"
+  ],
   "videos": [],
   "updated": 1795593300,
   "src": "kho"
@@ -13065,7 +13133,11 @@
    "full nội thất"
   ],
   "description": "Ban công view cây xanh\nLầu 5, thang máy\nFull nội thất\nKhu ngắm cảnh sông sắp hoàn thiện\nDọn phòng 1 tuần/lần\nKhông nhận pet",
-  "images": [],
+  "images": [
+   "data/img/kv_3b409eb655c8cf50.jpg",
+   "data/img/kv_3bc9af47e6903c52.jpg",
+   "data/img/kv_8c10c8d7579d8b3b.jpg"
+  ],
   "videos": [],
   "updated": 1795592760,
   "src": "kho"
@@ -15971,7 +16043,11 @@
    "cửa sổ"
   ],
   "description": "Phòng lầu 2 (P202), rộng 15m2, có cửa sổ trời thoáng mát, nội thất cơ bản\nTối đa 1 xe\nĐiện 4000\nNước 120k\nDịch vụ 200k",
-  "images": [],
+  "images": [
+   "data/img/kv_97639485844a0901.jpg",
+   "data/img/kv_5e6d223c5f1f0076.jpg",
+   "data/img/kv_12b7a1a3226113f2.jpg"
+  ],
   "videos": [],
   "updated": 1795422000,
   "src": "kho"
@@ -16032,7 +16108,11 @@
    "nuôi thú cưng"
   ],
   "description": "Mã phòng: 101 - ban công\nNgày trống: 1/12\nKhông nhận nuôi chó\nGiới hạn 2 xe 2 người\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nXe free\nGiặt sấy free, thêm máy giặt riêng +200k/tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_37bb49e1d543c014.jpg",
+   "data/img/kv_84cfa4b7305420ff.jpg",
+   "data/img/kv_4a559c0bcde751ec.jpg"
+  ],
   "videos": [],
   "updated": 1795421820,
   "src": "kho"
@@ -16089,7 +16169,10 @@
    "ban công"
   ],
   "description": "Xem kỹ chính sách\nban công",
-  "images": [],
+  "images": [
+   "data/img/kv_ff996c357e3bf0c0.jpg",
+   "data/img/kv_5ccc416fec6e55a0.jpg"
+  ],
   "videos": [],
   "updated": 1795421640,
   "src": "kho"
@@ -16426,7 +16509,11 @@
    "gác"
   ],
   "description": "Phòng ở tầng trệt có 2 gác ngủ\nTối đa 2 người",
-  "images": [],
+  "images": [
+   "data/img/kv_2227bbbad1aa20d8.jpg",
+   "data/img/kv_29ea336d41a1c1c1.jpg",
+   "data/img/kv_dcb3984b08bcd349.jpg"
+  ],
   "videos": [],
   "updated": 1795339800,
   "src": "kho"
@@ -16599,7 +16686,11 @@
    "ban công"
   ],
   "description": "Ban công\nĐiện 4k\nNước 150k/người\nDịch vụ 200k/phòng\nXe free",
-  "images": [],
+  "images": [
+   "data/img/kv_6bbdfa68ad18030b.jpg",
+   "data/img/kv_55987e8fc71aecb3.jpg",
+   "data/img/kv_9889ada7e0ef2058.jpg"
+  ],
   "videos": [],
   "updated": 1795339260,
   "src": "kho"
@@ -16627,7 +16718,11 @@
    "vân tay"
   ],
   "description": "Điện 4k\nNước 100k/ng\nDịch vụ 200k/ph\nCuối tháng trống\nBan công\nCửa vân tay\nĐang hoàn thiện mới mã P04\nLầu 2\n1PK\nView Mặt Tiền Siêu Chill",
-  "images": [],
+  "images": [
+   "data/img/kv_c5d24b3dfc26b7d3.jpg",
+   "data/img/kv_c1bc8e262782f275.jpg",
+   "data/img/kv_d908052c7fda13e1.jpg"
+  ],
   "videos": [],
   "updated": 1795339200,
   "src": "kho"
@@ -16778,7 +16873,11 @@
    "bếp"
   ],
   "description": "Tách bếp\nThang máy lock tầng\nĐiện 4.192k\nNước 100k/1ng\nFree xe (1 xe)\nPhí dịch vụ 200k/1ph\nMáy giặt riêng\nHợp đồng 6 tháng cọc 1 tháng\nHợp đồng 12 tháng cọc 1,5 tháng\nỞ ngay",
-  "images": [],
+  "images": [
+   "data/img/kv_98c3642a54cac6a4.jpg",
+   "data/img/kv_1afaa61955f0a491.jpg",
+   "data/img/kv_e3204ff6629f54e5.jpg"
+  ],
   "videos": [],
   "updated": 1795338780,
   "src": "kho"
@@ -16833,7 +16932,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Khách nhượng phòng 203\nỞ được ngay từ 1/12",
-  "images": [],
+  "images": [
+   "data/img/kv_079618a2514181b7.jpg",
+   "data/img/kv_504e4e998bd31488.jpg",
+   "data/img/kv_4a1139ba0342d140.jpg"
+  ],
   "videos": [],
   "updated": 1795338600,
   "src": "kho"
@@ -17085,7 +17188,11 @@
   "available_date": "2026-11-30",
   "amenities": [],
   "description": "Điện: 4k/Kwh\nNước: 100k/người\nDịch vụ chung: 150k/phòng\nTình trạng: 30/11 trống",
-  "images": [],
+  "images": [
+   "data/img/kv_d61cbeee1825ac31.jpg",
+   "data/img/kv_b2dce1904bdcf73b.jpg",
+   "data/img/kv_2c3dace3a0787881.jpg"
+  ],
   "videos": [],
   "updated": 1795337580,
   "src": "kho"
@@ -17942,7 +18049,11 @@
    "ban công"
   ],
   "description": "2PN ban công có 4 căn với giá 8,5-9,5-9,6-9,9tr\nMẫu p04 giá 9,9triệu",
-  "images": [],
+  "images": [
+   "data/img/kv_eb09dd7d89c6d698.jpg",
+   "data/img/kv_ed5d2c9aa7799ce8.jpg",
+   "data/img/kv_f0a072ebd0d24bb6.jpg"
+  ],
   "videos": [],
   "updated": 1795229280,
   "src": "kho"
@@ -18034,7 +18145,11 @@
    "bếp"
   ],
   "description": "Điện: 4.000đ/kWh\nNước: 100.000đ/người\nDịch vụ: 200.000đ/phòng\nXe: Free 2 xe\nMáy giặt riêng: +300k/phòng (áp dụng phòng 101 – 201 – 102)\nFull nội thất: máy lạnh, tủ lạnh, kệ bếp, tủ đồ, giường nệm\nNước nóng lạnh NLMT\nKhu giặt phơi: lầu 3\nTối đa 2 người / 2 xe (1 người 1 xe có thể thương lượng)\nPet: thương lượng\nKhông xe điện – không bếp gas\nCọc: 1 tháng\nCọc tối thiểu: 2 triệu, bổ sung đủ trong 3 ngày\nGiữ phòng tối đa 7 ngày",
-  "images": [],
+  "images": [
+   "data/img/kv_e509e3b56ec5ed35.jpg",
+   "data/img/kv_385daaecfbe28fc8.jpg",
+   "data/img/kv_36afe648f2737098.jpg"
+  ],
   "videos": [],
   "updated": 1795229100,
   "src": "kho"
@@ -18270,7 +18385,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Mã 401\nTầng 04\nThang máy\nTình trạng: 01/12",
-  "images": [],
+  "images": [
+   "data/img/kv_eee8d296df0d28c9.jpg",
+   "data/img/kv_472b4a197ff87129.jpg",
+   "data/img/kv_d6c5ffc4cdc91f89.jpg"
+  ],
   "videos": [],
   "updated": 1795148820,
   "src": "kho"
@@ -18357,7 +18476,11 @@
    "chỗ để xe"
   ],
   "description": "có hầm xe\nthang máy\ndịch vụ dọn vệ sinh 2 lần /tuần, thay drap 1 lần/tuần\nĐiện 4k/kw\nNước 100k/người\nPDv 200k/phòng\nFull nt: giường, nệm, tủ quần áo, tủ lạnh, máy lạnh, tivi, bàn ghế, bếp từ, lò vi sóng, máy hút mùi, nồi cơm điện, máy giặt riêng từng phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_461b8167b255f690.jpg",
+   "data/img/kv_fa71222f674904a7.jpg",
+   "data/img/kv_ca032d0b67ffffcd.jpg"
+  ],
   "videos": [],
   "updated": 1795148280,
   "src": "kho"
@@ -18419,7 +18542,11 @@
    "bếp"
   ],
   "description": "Tòa nhà trệt + 4 lầu, thang bộ\nĐiện 4.100/kWh\nNước 30k/khối\nDịch vụ 200.000/phòng/tháng (tối đa 3 người)\nXe gửi bãi ngoài cách nhà 80m, phí 300k/tháng\nChủ hỗ trợ free 1 xe chốt đúng giá\nChính sách cọc: HĐ 6 tháng cọc 1 tháng, HĐ 12 tháng cọc 1 tháng\nNội thất bàn giao: máy lạnh, kệ bếp; thêm nội thất +200k/món\nGiá thuê các phòng cụ thể\n201, 301: 6.000.000\n401: 5.500.000\n203, 303, 403 cửa sổ trời: 5.000.000\n402 cửa sổ hành lang: 4.500.000\n202, 302 Studio hoặc Gác: 4.500.000 - 4.800.000\n103, 102: 5.000.000",
-  "images": [],
+  "images": [
+   "data/img/kv_1d135fa7a63df1a4.jpg",
+   "data/img/kv_0f399c459dd41466.jpg",
+   "data/img/kv_078d0d8ff370d1e3.jpg"
+  ],
   "videos": [],
   "updated": 1795148160,
   "src": "kho"
@@ -18550,7 +18677,11 @@
    "cửa sổ"
   ],
   "description": "cửa sổ\nthang máy\nĐiện: 4,5k/kw\nNước: 150k/người\nPhí dịch vụ: 150k/người",
-  "images": [],
+  "images": [
+   "data/img/kv_88b3163a6a6731a3.jpg",
+   "data/img/kv_1f68e223c66a0cf2.jpg",
+   "data/img/kv_38b33cfccff7f911.jpg"
+  ],
   "videos": [],
   "updated": 1795147680,
   "src": "kho"
@@ -19243,7 +19374,11 @@
    "chỗ để xe"
   ],
   "description": "Phòng 4 lầu 3\n2 giường đôi lớn\nỞ được 2-6 bạn\nCó máy giặt riêng\nBan công, cửa sổ thoáng\nFree 1 xe\nCác xe khác gửi ở bãi xe kế nhà 30m",
-  "images": [],
+  "images": [
+   "data/img/kv_13bd6f0497f7b960.jpg",
+   "data/img/kv_be92e0d5f04af3e0.jpg",
+   "data/img/kv_d4083d3b60d1ac70.jpg"
+  ],
   "videos": [],
   "updated": 1795145760,
   "src": "kho"
@@ -19329,7 +19464,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất\nĐiện 4k\nNước 150k/ng\nDịch vụ 200k/phòng\nFree 2 xe\nCọc 1-1,5 tháng\nKý hợp đồng 12 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_db008db8c5ca7206.jpg",
+   "data/img/kv_ffec4e21f536e899.jpg",
+   "data/img/kv_9bc6055edad3de09.jpg"
+  ],
   "videos": [],
   "updated": 1795145580,
   "src": "kho"
@@ -19589,7 +19728,11 @@
    "bếp"
   ],
   "description": "Căn hộ ban công, mã phòng A202\nToà nhà thang bộ, máy giặt riêng từng phòng\nFull nội thất: Máy giặt, máy lạnh, tủ lạnh, máy nước nóng, máy hút mùi, máy lọc nước, giường nệm, tủ quần áo, bàn ghế, kệ bếp\nCọc 50-80, 1-1,5 tháng\nChi phí: Điện 4k/kwh, nước 100k/người, dịch vụ 200k/phòng\nXe miễn phí 2 xe, xe thứ 3 150k\nKhông nhận khách nước ngoài\nPet chỉ nhận mèo (có cam kết)",
-  "images": [],
+  "images": [
+   "data/img/kv_087d0341c883e530.jpg",
+   "data/img/kv_e15fab889c68803c.jpg",
+   "data/img/kv_f8e8988c87a5fefb.jpg"
+  ],
   "videos": [],
   "updated": 1794984420,
   "src": "kho"
@@ -20127,7 +20270,11 @@
    "bếp"
   ],
   "description": "Full Nội Thất Mới chưa bóc seal\nMáy Giặt Riêng\nTách bếp\nGần sân bay",
-  "images": [],
+  "images": [
+   "data/img/kv_8c04ea2700277fc0.jpg",
+   "data/img/kv_ac3180d5263ac4d5.jpg",
+   "data/img/kv_c05d689ad89f2d26.jpg"
+  ],
   "videos": [],
   "updated": 1794982560,
   "src": "kho"
@@ -20275,7 +20422,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Mã 404, giá 5,5 triệu, tầng 04, thang máy\nTình trạng: TRỐNG SẴN",
-  "images": [],
+  "images": [
+   "data/img/kv_8da45e14c8c276fb.jpg",
+   "data/img/kv_ff0ec5aa99188ec0.jpg",
+   "data/img/kv_013d02e36bf7aaea.jpg"
+  ],
   "videos": [],
   "updated": 1794891960,
   "src": "kho"
@@ -20384,7 +20535,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Hiện trống 2 mã 203 và 403\nChủ nhà: Thiên Thiên",
-  "images": [],
+  "images": [
+   "data/img/kv_0c189074251435b1.jpg",
+   "data/img/kv_89d49daaa93a6f21.jpg",
+   "data/img/kv_826b3a998af8d825.jpg"
+  ],
   "videos": [],
   "updated": 1794891480,
   "src": "kho"
@@ -20951,7 +21106,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Hiện chỉ còn 1 phòng đẹp\nTrống duy nhất 1 phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_e73836b2eae34bb4.jpg",
+   "data/img/kv_bbc6d65aab9edaa8.jpg",
+   "data/img/kv_6c5a16e0fc01b394.jpg"
+  ],
   "videos": [],
   "updated": 1794889800,
   "src": "kho"
@@ -21103,7 +21262,11 @@
    "bếp"
   ],
   "description": "Phòng đã dọn vệ sinh sạch sẽ\nPhòng dạng studio full nội thất bằng gỗ loại xịn\nNội thất: Máy Lạnh, Tủ Đồ, Giường + Nệm, Kệ bếp, bàn gỗ, ghế, có nước nóng lạnh\nCó máy giặt chung\nNhà vệ sinh rộng rãi, sạch sẽ\nDạng Studio cọc 1 tháng\nCác chi phí liên quan: Điện 4k/ký, Nước 100k/người, Dịch vụ 150k/phòng\nFree xe máy",
-  "images": [],
+  "images": [
+   "data/img/kv_e4ef5d65970bf53f.jpg",
+   "data/img/kv_fd7b363f5ee73877.jpg",
+   "data/img/kv_44fc65de71729189.jpg"
+  ],
   "videos": [],
   "updated": 1794889440,
   "src": "kho"
@@ -21154,7 +21317,11 @@
   "available_date": null,
   "amenities": [],
   "description": "",
-  "images": [],
+  "images": [
+   "data/img/kv_83e185d6fdcf5f32.jpg",
+   "data/img/kv_86ab8fe339cae4d8.jpg",
+   "data/img/kv_7ef0cb0381bca4d5.jpg"
+  ],
   "videos": [],
   "updated": 1794889380,
   "src": "kho"
@@ -21532,7 +21699,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện: 3.8k/Kwh\nNước: 100k/người\nDịch vụ: 150k/phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_9b60abd723c2621e.jpg",
+   "data/img/kv_ed5a125196c3d75c.jpg",
+   "data/img/kv_dc8180d759c9c37c.jpg"
+  ],
   "videos": [],
   "updated": 1794727440,
   "src": "kho"
@@ -21560,7 +21731,11 @@
    "cửa sổ"
   ],
   "description": "Cửa sổ trời\nCó máy giặt riêng\nPhí dịch vụ: 200.000\nNước: 120.000/người\nĐiện: 4.000/kw\nNhận 1-2 xe free",
-  "images": [],
+  "images": [
+   "data/img/kv_d19e472059175d88.jpg",
+   "data/img/kv_0e4d051e84f1a789.jpg",
+   "data/img/kv_73f4901c4cf4ede1.jpg"
+  ],
   "videos": [],
   "updated": 1794727380,
   "src": "kho"
@@ -21589,7 +21764,11 @@
    "vân tay"
   ],
   "description": "Tòa nhà thang bộ, xe để trệt, ra vào vân tay, giờ giấc tự do.\nKhách thiện chí giảm 200k/phòng.\nNội thất như hình.\nĐiện: 4.000đ/kwh.\nNước: 200k/người.\nPhí dịch vụ: 200k/phòng.\nGửi xe: Free chiếc đầu tiên.\nPet: không.\nSố người ở: 2.\nSố xe: 1 xe.\nCó máy giặt riêng.\nChính sách cọc: 1 tháng đến 1,5 tháng, cọc tối thiểu 2.000.000đ giữ 3 ngày, cọc đủ giữ 7 ngày.\nThanh toán tiền nhà: đủ tiền cọc và tiền nhà ngay khi ký hợp đồng đến cuối tháng, các tháng sau thanh toán từ 01-03 hàng tháng.",
-  "images": [],
+  "images": [
+   "data/img/kv_7f9907c0159df99a.jpg",
+   "data/img/kv_ac6be7e762bdacbc.jpg",
+   "data/img/kv_a2d7303f6f6f329e.jpg"
+  ],
   "videos": [],
   "updated": 1794727260,
   "src": "kho"
@@ -21669,7 +21848,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Có nhận khách nước ngoài (hợp đồng từ 6 tháng, giấy tờ cư trú hợp pháp)\nĐiện: 4.000\nNước: 150k/người\nPhí quản lý: 200k/tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_bcd08c40240125c6.jpg",
+   "data/img/kv_0209017d67510b13.jpg",
+   "data/img/kv_c8cc65c992addf1e.jpg"
+  ],
   "videos": [],
   "updated": 1794727020,
   "src": "kho"
@@ -21748,7 +21931,11 @@
    "máy giặt riêng"
   ],
   "description": "Toà nhà 1 lầu thang bộ\nĐiện 4k\nNước 30k/m3\nFree 2 xe\nDịch vụ 150k/người\nMáy giặt riêng + 200k\nMáy nước nóng + 100k\nHĐ 12 tháng cọc 1 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_00aece3efae7dc2d.jpg",
+   "data/img/kv_31e9d178adb89969.jpg",
+   "data/img/kv_2aa9d4963658d1c8.jpg"
+  ],
   "videos": [],
   "updated": 1794726780,
   "src": "kho"
@@ -22050,7 +22237,11 @@
    "ban công"
   ],
   "description": "Phòng ban công giếng trời\nĐiện 4k\nNước 150k/người\nDịch vụ 200k: giặt, wifi, rác, vệ sinh công cộng\nXe 100k/chiếc, tối đa 2 chiếc\nỞ tối đa 2 người, ưu tiên 1 xe",
-  "images": [],
+  "images": [
+   "data/img/kv_ba65dff86951080d.jpg",
+   "data/img/kv_cb7c3adc708e320e.jpg",
+   "data/img/kv_6e34499250eddd4c.jpg"
+  ],
   "videos": [],
   "updated": 1794725880,
   "src": "kho"
@@ -22315,7 +22506,11 @@
    "ban công"
   ],
   "description": "Ban công\nXe hơi đậu trước nhà\nDiện tích 28m2\n4 người - 4 xe\nThang bộ",
-  "images": [],
+  "images": [
+   "data/img/kv_f5e10fdbbae951b4.jpg",
+   "data/img/kv_f6533fc1029dd3be.jpg",
+   "data/img/kv_19bfca9072d9cac3.jpg"
+  ],
   "videos": [],
   "updated": 1794725040,
   "src": "kho"
@@ -22343,7 +22538,11 @@
    "tủ lạnh"
   ],
   "description": "Phòng ban công lớn trống sẵn\nCọc 1.5 tháng: 8.300k/tháng\nCọc 2 tháng: 8.100k/tháng\nĐiện: 4k/kWh\nNước: 100k/người\nXe: 100k/chiếc\nDịch vụ: 200k/phòng\nTủ lạnh: +200k/tháng (nếu dùng)\nHợp đồng 10 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_7d7d4e7ac0a95ad1.jpg",
+   "data/img/kv_6b672154118958ed.jpg",
+   "data/img/kv_76a8849196af8473.jpg"
+  ],
   "videos": [],
   "updated": 1794724860,
   "src": "kho"
@@ -23891,7 +24090,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Xem từ 20h - 22h\nĐiện 4.200/kwh\nNước 200k/người\nPhí dịch vụ 200k/phòng\nXe máy free\nDọn phòng 2 lần tuần free (không thay drap)",
-  "images": [],
+  "images": [
+   "data/img/kv_6f0d5329b6c6e322.jpg",
+   "data/img/kv_0400bcf5ec364a90.jpg",
+   "data/img/kv_467b27bb843417cf.jpg"
+  ],
   "videos": [],
   "updated": 1794368940,
   "src": "kho"
@@ -24274,7 +24477,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Phòng 302 lầu 3 thang bộ, toilet trong riêng\nĐiện 4000 vnd/kWh\nNước 100k/người\nPhí dịch vụ 150k",
-  "images": [],
+  "images": [
+   "data/img/kv_5228b6bc75ae1b9d.jpg",
+   "data/img/kv_873974aa8de236a1.jpg",
+   "data/img/kv_10a7d7c86117bd6e.jpg"
+  ],
   "videos": [],
   "updated": 1794282060,
   "src": "kho"
@@ -24364,7 +24571,11 @@
    "full nội thất"
   ],
   "description": "Ban công\nFull nội thất\nLầu 2\nThang máy\nTrống vào ngày 09/12/2026\nXem phòng ngay",
-  "images": [],
+  "images": [
+   "data/img/kv_cc3dc56037a7bb14.jpg",
+   "data/img/kv_02b35f1bdf6a4c78.jpg",
+   "data/img/kv_8df6771b911a24e8.jpg"
+  ],
   "videos": [],
   "updated": 1794281700,
   "src": "kho"
@@ -24849,7 +25060,11 @@
    "full nội thất"
   ],
   "description": "Mã lầu 1\nFull nội thất (máy giặt riêng)\nĐiện 4k\nNước 100k 1 người\nDịch vụ 200k /phòng\nXe free\nLiên hệ mở cửa",
-  "images": [],
+  "images": [
+   "data/img/kv_d63e0ba36ea6d66b.jpg",
+   "data/img/kv_e043201a54664143.jpg",
+   "data/img/kv_a73b98533fc45c2e.jpg"
+  ],
   "videos": [],
   "updated": 1794279960,
   "src": "kho"
@@ -24901,7 +25116,11 @@
    "bếp"
   ],
   "description": "Tách bếp, bếp bự\nCó nhận ngắn hạn 1,2 tháng\nNgay sát Hoàng Sa, Phú Nhuận, Q3",
-  "images": [],
+  "images": [
+   "data/img/kv_09ccc913c3cec244.jpg",
+   "data/img/kv_4d1eed010dd122e4.jpg",
+   "data/img/kv_8f49e10daecfcc71.jpg"
+  ],
   "videos": [],
   "updated": 1794279660,
   "src": "kho"
@@ -25036,7 +25255,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Phòng 402\nTrống sẵn\nThang bộ",
-  "images": [],
+  "images": [
+   "data/img/kv_09fb35cb75bb6da7.jpg",
+   "data/img/kv_7473b829dfbf086f.jpg",
+   "data/img/kv_1c7cd818b9db9b59.jpg"
+  ],
   "videos": [],
   "updated": 1794279120,
   "src": "kho"
@@ -25435,7 +25658,11 @@
    "vân tay"
   ],
   "description": "Mã 601 (trống sẵn)\nXe 100k/chiếc\nĐiện 4.200k\nNước 150k/người\nDịch vụ 200k (dọn vệ sinh 1 tháng 2 lần, rác, lau dọn hành lang, wifi, thang máy...)\nThang máy, nhà xe, không giới hạn\nĐược nuôi pet\nRa vào bằng vân tay\nCọc 1 tháng, thanh toán 1 tháng\nPhòng nuôi pet cọc 1 tháng rưỡi",
-  "images": [],
+  "images": [
+   "data/img/kv_62461f87cad06857.jpg",
+   "data/img/kv_d81741eb899b29a8.jpg",
+   "data/img/kv_b3462967e684baf4.jpg"
+  ],
   "videos": [],
   "updated": 1794277140,
   "src": "kho"
@@ -25713,7 +25940,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4k\nNước và dịch vụ 200k/người\nXe 100k/c",
-  "images": [],
+  "images": [
+   "data/img/kv_c39b1efbd50f3995.jpg",
+   "data/img/kv_fdd16e16efdc71c0.jpg",
+   "data/img/kv_360ac6d53c56c134.jpg"
+  ],
   "videos": [],
   "updated": 1794275520,
   "src": "kho"
@@ -25934,7 +26165,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Toà nhà: Trệt + 4 lầu, Thang Bộ\nĐiện: 4.500/KWH\nNước: free\nDịch vụ: free\nXe: Free\nCó dọn phòng 1 lần / tuần\nChính sách cọc: HĐ 6 tháng cọc 1 tháng, HĐ 12 tháng cọc 1,5 tháng\nThú cưng: Không\nNgười nước ngoài: Có\nXe điện: Không",
-  "images": [],
+  "images": [
+   "data/img/kv_51473bcef7882a62.jpg",
+   "data/img/kv_17fa39ffcf124687.jpg",
+   "data/img/kv_4e7f8ef466573a7a.jpg"
+  ],
   "videos": [],
   "updated": 1794273000,
   "src": "kho"
@@ -26121,7 +26356,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất, máy giặt riêng\nPhòng G01 (01/12 trống)\nNước: 100k/người\nĐiện: 4k\nDịch vụ: 200k/phòng\nCọc 1.5 tháng\nHợp đồng 12 tháng\nLiên hệ xem phòng trước 30 phút",
-  "images": [],
+  "images": [
+   "data/img/kv_d63f7adc19d3c92c.jpg",
+   "data/img/kv_625ce66d7378d594.jpg",
+   "data/img/kv_486533bf2039e604.jpg"
+  ],
   "videos": [],
   "updated": 1794206340,
   "src": "kho"
@@ -26299,7 +26538,11 @@
    "cửa sổ"
   ],
   "description": "Phòng cửa sổ lớn 24m2\nỞ 2-3 người thoải mái\nFree 1-2 xe trong nhà\nĐiện 4k\nNước 100k/người\nDịch vụ 200k/phòng (máy giặt, rác, wifi)\nHợp đồng 1 năm\nCọc 1.5 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_885627116244cb40.jpg",
+   "data/img/kv_9f5d742afd435da3.jpg",
+   "data/img/kv_35ceddd61c2d53cd.jpg"
+  ],
   "videos": [],
   "updated": 1794205500,
   "src": "kho"
@@ -26381,7 +26624,11 @@
    "full nội thất"
   ],
   "description": "thang máy\nnội thất đầy đủ\ntolet chung\nXe gửi ngoài khách tự kiếm bãi\nưu tiên khách ko xe\nưu tiên khách nữ\nWC chung",
-  "images": [],
+  "images": [
+   "data/img/kv_c4901d6a3c29a370.jpg",
+   "data/img/kv_68ffea605e45e7bd.jpg",
+   "data/img/kv_6e214e1fdb56fa7d.jpg"
+  ],
   "videos": [],
   "updated": 1794205020,
   "src": "kho"
@@ -26494,7 +26741,11 @@
    "nuôi thú cưng"
   ],
   "description": "Free phí dịch vụ\nĐiện 4.200/kW\nNước 100k/người\nDịch vụ 200k/phòng\nPhí xe: Free 2 xe/phòng\nƯu tiên 1 xe, không nuôi thú cưng\nHợp đồng ký từ 12 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_bc0ff5650bafe0f5.jpg",
+   "data/img/kv_9ca74a547bee25b7.jpg",
+   "data/img/kv_cf8019289359e0a3.jpg"
+  ],
   "videos": [],
   "updated": 1794204660,
   "src": "kho"
@@ -26582,7 +26833,11 @@
    "chỗ để xe"
   ],
   "description": "Áp dụng hợp đồng từ 6 tháng\nMã phòng: 402 (Lầu 4, thang máy)\nFull nội thất bóc seal\nPhòng có ban công nhỏ\nTrống từ 01/08/2026\nĐiện 4.500/KWH\nNước 100k/người\nPhí dịch vụ 250k/phòng\nXe gửi ngoài (bãi xe cách 100m)",
-  "images": [],
+  "images": [
+   "data/img/kv_25b1271aa42e3324.jpg",
+   "data/img/kv_ce58846451978ef6.jpg",
+   "data/img/kv_bd3edac9a0e617bd.jpg"
+  ],
   "videos": [],
   "updated": 1794204180,
   "src": "kho"
@@ -26720,7 +26975,11 @@
    "máy lạnh"
   ],
   "description": "Phòng G01 không máy lạnh\nPhòng 202 máy lạnh\nĐiện 4000\nNước 100k/người\nDịch vụ 150k/phòng\nNước nóng năng lượng mặt trời",
-  "images": [],
+  "images": [
+   "data/img/kv_5c7d603f111ac33a.jpg",
+   "data/img/kv_5d4b3ec678075be1.jpg",
+   "data/img/kv_eb36af6ef9593f28.jpg"
+  ],
   "videos": [],
   "updated": 1794203640,
   "src": "kho"
@@ -27651,7 +27910,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Toà nhà: Hầm + trệt + 6 lầu, Thang Máy\nPhí dịch vụ: 4k/kwh, 100/người, dịch vụ 200k/tháng\nXe FREE\nChính sách cọc: Hợp đồng 6 tháng cọc 1,5 tháng, hợp đồng 12 tháng cọc 1,5 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_3d25c9f18cdc5067.jpg",
+   "data/img/kv_22690feab98326e3.jpg",
+   "data/img/kv_a3d750d4190908a9.jpg"
+  ],
   "videos": [],
   "updated": 1794200100,
   "src": "kho"
@@ -28228,7 +28491,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất\nỞ được 2-3 người\nđiện 3.8k/1KW\nNước người\ndịch vụ 220k/1p\nnhà có nước năng lượng mặt trời\ncửa sổ trời lớn",
-  "images": [],
+  "images": [
+   "data/img/kv_15e53fbafd8ee25e.jpg",
+   "data/img/kv_695d23d4ea6b2d33.jpg",
+   "data/img/kv_d82210280ef96e74.jpg"
+  ],
   "videos": [],
   "updated": 1793966280,
   "src": "kho"
@@ -28846,7 +29113,11 @@
    "full nội thất"
   ],
   "description": "BAN CÔNG\nFULL NỘI THẤT\nĐang Trống: 301",
-  "images": [],
+  "images": [
+   "data/img/kv_49383f4d5fc3c6e3.jpg",
+   "data/img/kv_81409f55d0b14720.jpg",
+   "data/img/kv_4f896975cc193a54.jpg"
+  ],
   "videos": [],
   "updated": 1793964000,
   "src": "kho"
@@ -29367,7 +29638,11 @@
    "vân tay"
   ],
   "description": "Ban công rộng\nFull nội thất\nNước nóng lạnh\nCửa vân tay\nHẻm xe hơi\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 150k\nMáy giặt chung",
-  "images": [],
+  "images": [
+   "data/img/kv_d45e7c3e074d6c9d.jpg",
+   "data/img/kv_39fd6f7e2bc43b71.jpg",
+   "data/img/kv_a5a0b3f74eca6153.jpg"
+  ],
   "videos": [],
   "updated": 1793961180,
   "src": "kho"
@@ -29680,7 +29955,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất\nGiảm 1tr5 xuyên suốt hợp đồng khi khách checkin sớm\nBan công",
-  "images": [],
+  "images": [
+   "data/img/kv_d4eae97833b51ee7.jpg",
+   "data/img/kv_3bb478297e1e035f.jpg",
+   "data/img/kv_9a97d06df3b2fd7b.jpg"
+  ],
   "videos": [],
   "updated": 1793705880,
   "src": "kho"
@@ -29974,7 +30253,10 @@
    "full nội thất"
   ],
   "description": "Phòng full nội thất giặt sấy dưới trệt\nđiện 4k\nnước 150k/ người\ndịch vụ 170 /phòng\nxe free 2xe",
-  "images": [],
+  "images": [
+   "data/img/kv_bd4da05e40c27d4c.jpg",
+   "data/img/kv_59a53a79ca173fed.jpg"
+  ],
   "videos": [],
   "updated": 1793701560,
   "src": "kho"
@@ -30433,7 +30715,10 @@
   "available_date": null,
   "amenities": [],
   "description": "Lầu 3, thang máy",
-  "images": [],
+  "images": [
+   "data/img/kv_b8741b61606eef8c.jpg",
+   "data/img/kv_26267ffeea1b6255.jpg"
+  ],
   "videos": [],
   "updated": 1793620860,
   "src": "kho"
@@ -30465,7 +30750,11 @@
    "nuôi thú cưng"
   ],
   "description": "Toà nhà thang máy\nFull nội thất: Tủ lạnh, máy lạnh, bộ bàn ghế, giường - nệm, kệ bếp, máy nóng lạnh, tủ quần áo, rèm cửa\nĐiện 4.000 đ/Kwh\nNước 100k/người\nDịch vụ 200k/phòng, nếu ở từ 2 người trở lên thì 150k/người (đã bao gồm giặt, thang máy, bảo trì, vệ sinh chung, rác, wifi,...)\nXe free 1 chiếc\nCho nuôi pet với điều kiện cọc thêm 5tr (nếu nuôi mèo, rèm hay các vật dụng trong nhà bị cào phá thì phải bồi thường)",
-  "images": [],
+  "images": [
+   "data/img/kv_b1275e63b4e486e6.jpg",
+   "data/img/kv_b9685a5b9a61bc40.jpg",
+   "data/img/kv_1a5f2588e69fbb3b.jpg"
+  ],
   "videos": [],
   "updated": 1793620260,
   "src": "kho"
@@ -30662,7 +30951,10 @@
   "available_date": null,
   "amenities": [],
   "description": "CS trời\nBS đủ cọc trong 3 ngày",
-  "images": [],
+  "images": [
+   "data/img/kv_0fbbaa771e8bdcfd.jpg",
+   "data/img/kv_154694da48dacbab.jpg"
+  ],
   "videos": [],
   "updated": 1793618460,
   "src": "kho"
@@ -30854,7 +31146,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4k\nNước 100k/người\nDịch vụ 200k/phòng (ở từ 3 người 300k)\nFree xe\nXem phòng hẹn trước",
-  "images": [],
+  "images": [
+   "data/img/kv_bbcdd2eadec639cf.jpg",
+   "data/img/kv_542acfce6d13b01d.jpg",
+   "data/img/kv_d4ea9bfc3ebf9780.jpg"
+  ],
   "videos": [],
   "updated": 1793614500,
   "src": "kho"
@@ -30879,7 +31175,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4k/kwh\nNước 100k/người\nPhí dịch vụ 150k/người\nCó thang máy\nGiặt sấy sân thượng có mái che\nTối đa 2 xe\nỞ được 2-3 bạn",
-  "images": [],
+  "images": [
+   "data/img/kv_69d57a3042ffd170.jpg",
+   "data/img/kv_92c3aa009ff0aa6f.jpg",
+   "data/img/kv_121cf09a5cb62088.jpg"
+  ],
   "videos": [],
   "updated": 1793612340,
   "src": "kho"
@@ -30906,7 +31206,11 @@
    "bếp"
   ],
   "description": "Phòng đôi\nTách bếp\nCó sân thượng",
-  "images": [],
+  "images": [
+   "data/img/kv_011345121e957f42.jpg",
+   "data/img/kv_ef6fea62a2995dea.jpg",
+   "data/img/kv_5b3a68f1851db425.jpg"
+  ],
   "videos": [],
   "updated": 1793606880,
   "src": "kho"
@@ -31452,7 +31756,11 @@
    "vân tay"
   ],
   "description": "Giá niêm yết 5TR, giảm 200k cho hợp đồng 12 tháng\nĐiện 4k/kw\nNước 100k/bạn\nDịch vụ 200/phòng\nFree 1 xe, xe thứ 2 150k/xe, tối đa 2 xe (có bãi xe gần nhà nếu khách có nhu cầu gửi thêm)\nChấp nhận thanh toán bằng thẻ tín dụng\nThanh toán 1 lần sau khi khách hàng thanh toán tiền cọc + tiền nhà tháng đầu tiên\nKhách bỏ cọc theo chính sách chia cọc",
-  "images": [],
+  "images": [
+   "data/img/kv_f7c29c2539665a79.jpg",
+   "data/img/kv_33f0c18a2559fde7.jpg",
+   "data/img/kv_5f350782df8b46a0.jpg"
+  ],
   "videos": [],
   "updated": 1793518860,
   "src": "kho"
@@ -31704,7 +32012,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Thang máy\nCho pet (cam kết)\nGiặt sấy đầy đủ\nCọc 1",
-  "images": [],
+  "images": [
+   "data/img/kv_b041a17a94e92e4b.jpg",
+   "data/img/kv_9b7508bf33b29861.jpg",
+   "data/img/kv_7c6e94f9e791d6a7.jpg"
+  ],
   "videos": [],
   "updated": 1793516880,
   "src": "kho"
@@ -31829,7 +32141,11 @@
    "gác"
   ],
   "description": "Duplex cửa sổ, ban công lớn, ở được 3 đến 4 người\nĐiện: 4k/kwh\nNước: 100k/người\nGiặt: 60k/người\nDịch vụ: 150k/phòng\nFree 2 xe máy, rác, wifi, vệ sinh",
-  "images": [],
+  "images": [
+   "data/img/kv_0199217320156272.jpg",
+   "data/img/kv_c5dfc0284bf200e0.jpg",
+   "data/img/kv_58b5d6a0f21aee22.jpg"
+  ],
   "videos": [],
   "updated": 1793512320,
   "src": "kho"
@@ -31855,7 +32171,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Trống sẵn lầu 1\nĐiện 4k\nNước 150k/người",
-  "images": [],
+  "images": [
+   "data/img/kv_630b509dcf919fd4.jpg",
+   "data/img/kv_79a25f55bfe94ccc.jpg",
+   "data/img/kv_6afe06b9ccf9233a.jpg"
+  ],
   "videos": [],
   "updated": 1793512140,
   "src": "kho"
@@ -32024,7 +32344,11 @@
    "nuôi thú cưng"
   ],
   "description": "Free xe\nTòa nhà thang máy, đầy đủ nội thất, hầm xe\nKHÔNG NUÔI PET\nNội Thất: như hình\nĐiện: 4.000₫/Kw\nNước: 100.000₫/ người\nDịch vụ: 200.000₫/ phòng (Bao gồm Điện Máy Giặt Máy Sấy, Bao Trì Thang Máy, Tiền Đổ Rác Hàng Tháng, Internet, Vệ Sinh Hành Lang Chung,...)\nXe: 150.000₫/ chiếc\nSố người ở tối đa 2ng/ phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_cd1d7a5e974989cb.jpg",
+   "data/img/kv_9fb3e7e1d7bc7961.jpg",
+   "data/img/kv_5f390d658f13c8dd.jpg"
+  ],
   "videos": [],
   "updated": 1793510820,
   "src": "kho"
@@ -32161,7 +32485,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Diện tích 30m2\nĐiện 4k\nNước 100k/người\nDịch vụ 200k/phòng\nXe free\nGiặt phơi sân thượng\nThang máy\nXem phòng báo trước 20 phút",
-  "images": [],
+  "images": [
+   "data/img/kv_7f2374152287a42a.jpg",
+   "data/img/kv_ed43b3fcc07323b8.jpg",
+   "data/img/kv_1f05cbc1c55de4b8.jpg"
+  ],
   "videos": [],
   "updated": 1793509980,
   "src": "kho"
@@ -32529,7 +32857,11 @@
    "nuôi thú cưng"
   ],
   "description": "Điện: 4k2\nNước: 100k/ng\nQuản lý: 150k/ng\nNuôi PET có phí",
-  "images": [],
+  "images": [
+   "data/img/kv_1fff0eb77824f678.jpg",
+   "data/img/kv_5052f0f599444adc.jpg",
+   "data/img/kv_e35b51b35c47f876.jpg"
+  ],
   "videos": [],
   "updated": 1793507820,
   "src": "kho"
@@ -32915,7 +33247,11 @@
    "gác"
   ],
   "description": "",
-  "images": [],
+  "images": [
+   "data/img/kv_5152316c819b693d.jpg",
+   "data/img/kv_1ec31fb618c3914d.jpg",
+   "data/img/kv_38a903104e26a4b1.jpg"
+  ],
   "videos": [],
   "updated": 1793440440,
   "src": "kho"
@@ -33060,7 +33396,11 @@
   "available_date": "2026-12-12",
   "amenities": [],
   "description": "Căn đẹp duy nhất 502\n1wc\nTầm 12/12 trống (sớm vài ngày báo em)\nGiá chưa VAT",
-  "images": [],
+  "images": [
+   "data/img/kv_4a30be69110f0f3f.jpg",
+   "data/img/kv_50eb52072673243c.jpg",
+   "data/img/kv_51c9840ee845065b.jpg"
+  ],
   "videos": [],
   "updated": 1793432940,
   "src": "kho"
@@ -33113,7 +33453,11 @@
    "full nội thất"
   ],
   "description": "Chưa bao gồm VAT\nĐiện 4k / 1kw\nNước 200k / 1 người\nXe 200k / 1 chiếc\nCăn hộ full nội thất, có ban công\nHàng tuần có người dọn phòng 2 lần\nThiết kế không gian thoải mái, đầy đủ dụng cụ, chỉ cần dọn vào ở",
-  "images": [],
+  "images": [
+   "data/img/kv_f190b20d459948c8.jpg",
+   "data/img/kv_2e323fa3645caa7c.jpg",
+   "data/img/kv_cda5f3fd6d8157bc.jpg"
+  ],
   "videos": [],
   "updated": 1793432700,
   "src": "kho"
@@ -33485,7 +33829,11 @@
    "vân tay"
   ],
   "description": "Phòng cửa sổ lớn, ban công riêng\nFull nội thất\nPhòng rộng\nCửa phòng khoá vân tay\nCọc 1/1.5\nĐiện: 4k/kw\nNước: 100k/người\nPhí Quản lý: 200k",
-  "images": [],
+  "images": [
+   "data/img/kv_4d3b3357f54e7ece.jpg",
+   "data/img/kv_478d9be208532346.jpg",
+   "data/img/kv_fde8ac8f03f2b132.jpg"
+  ],
   "videos": [],
   "updated": 1793430000,
   "src": "kho"
@@ -33765,7 +34113,11 @@
   "available_date": "2026-11-01",
   "amenities": [],
   "description": "Ngày 1/11 trống phòng 208\nĐầu tháng 11 trống phòng 201\nDịch vụ bao gồm: nước 100k/ng, dịch vụ 130k/phòng, xe 150k/xe, điện 4k\nCọc 1.5 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_533cba6c06072fe8.jpg",
+   "data/img/kv_eee6d722d61e0647.jpg",
+   "data/img/kv_d673524ec67866fa.jpg"
+  ],
   "videos": [],
   "updated": 1793428500,
   "src": "kho"
@@ -33862,7 +34214,11 @@
    "vân tay"
   ],
   "description": "Điện: 4k/kwh (đồng hồ riêng)\nNước: 100k/người\nPhí dịch vụ: 100k/người (Rác, nhà xe, wifi, máy giặt, điện nước khu vực chung, camera an ninh, vân tay, vệ sinh tuần 2 lần không gian chung)\nFree 2 xe, ko nhận xe thứ 3\nRa vào vân tay, giờ giấc tự do\nGiặt chung 2 máy giặt, có thể lắp máy giặt riêng trên sân thượng\nCọc 1 tháng, HD tối thiểu 1 năm\nChỉ nhận khách NVVP, HSSV\nSử dụng bếp từ\nThú cưng: Không\nNhận xe điện: Không",
-  "images": [],
+  "images": [
+   "data/img/kv_5fa715e9f1694a02.jpg",
+   "data/img/kv_dd6881ec5b17c482.jpg",
+   "data/img/kv_751f22a8ee2a8736.jpg"
+  ],
   "videos": [],
   "updated": 1793427960,
   "src": "kho"
@@ -34089,7 +34445,11 @@
    "vân tay"
   ],
   "description": "Nhận khách nước ngoài\nĐiện: 4000/kWh\nNước: 150k/người\nDịch vụ: 150k/người\nKhoá cửa vân tay\n2 máy lạnh\nMáy giặt riêng\nMáy sấy chung\nBan công\nThời gian trống: 09/11/2026",
-  "images": [],
+  "images": [
+   "data/img/kv_2ce6e9aae0280951.jpg",
+   "data/img/kv_1d98ba00963b3f9e.jpg",
+   "data/img/kv_42576d3cd29712d2.jpg"
+  ],
   "videos": [],
   "updated": 1793426100,
   "src": "kho"
@@ -34178,7 +34538,11 @@
    "bếp"
   ],
   "description": "Nhà mới\nPhòng 15m2, 35m2 và penthouse tách bếp 35m2\nCác phòng có mã số (101, 201, 102, 202, 301)",
-  "images": [],
+  "images": [
+   "data/img/kv_176ec4b28924d2cb.jpg",
+   "data/img/kv_fbff38c59297a2a0.jpg",
+   "data/img/kv_574b315e236e64ae.jpg"
+  ],
   "videos": [],
   "updated": 1793425380,
   "src": "kho"
@@ -34261,7 +34625,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất\nBan công lớn\nMáy giặt riêng\n01/11 trống\nKhách cũ cho xem phòng cuối tuần T7&CN",
-  "images": [],
+  "images": [
+   "data/img/kv_88476b1195c9f79c.jpg",
+   "data/img/kv_9a6aa9bdf214d85b.jpg",
+   "data/img/kv_1c8faf2277e6bd59.jpg"
+  ],
   "videos": [],
   "updated": 1793424900,
   "src": "kho"
@@ -34780,7 +35148,11 @@
    "ban công"
   ],
   "description": "Điện 4k\nNước 150k/ng\nDV 200k/phòng\nMáy giặt riêng\nFree 1-2 xe máy\nP01 - Lầu 1\nPhòng rộng sạch đẹp\nBan công",
-  "images": [],
+  "images": [
+   "data/img/kv_e3cfd34ceaf89748.jpg",
+   "data/img/kv_cb2920c569a4aef7.jpg",
+   "data/img/kv_09eb530caf31ec3b.jpg"
+  ],
   "videos": [],
   "updated": 1793419200,
   "src": "kho"
@@ -35206,7 +35578,11 @@
    "tủ lạnh"
   ],
   "description": "Mã trệt sau cửa sổ\nĐiện: 4k\nNước: 100k\nPhí dịch vụ: 200k\nXe: 100k\nCọc 1.5 tháng\nFull nội thất, máy giặt riêng, máy hút mùi, tủ lạnh v.v",
-  "images": [],
+  "images": [
+   "data/img/kv_4c0c6423122a3a6e.jpg",
+   "data/img/kv_01947895fd31e98d.jpg",
+   "data/img/kv_6af828d9438f9470.jpg"
+  ],
   "videos": [],
   "updated": 1793379600,
   "src": "kho"
@@ -35354,7 +35730,11 @@
   "available_date": null,
   "amenities": [],
   "description": "P03 - Lầu 1\nThang bộ\nĐiện 4k\nNước 150k/người\nDịch vụ 300k/phòng (dọn phòng 1 lần/tuần)",
-  "images": [],
+  "images": [
+   "data/img/kv_f74a1ed393302c1a.jpg",
+   "data/img/kv_d7e638bb8064705e.jpg",
+   "data/img/kv_88802c1417cfd27e.jpg"
+  ],
   "videos": [],
   "updated": 1793356020,
   "src": "kho"
@@ -35686,7 +36066,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4000\nNước 100.000\nPhí dv 150.000",
-  "images": [],
+  "images": [
+   "data/img/kv_1795fd53b38dd76c.jpg",
+   "data/img/kv_deaf6df4425f0cf6.jpg",
+   "data/img/kv_2d8bd42e8c98fee3.jpg"
+  ],
   "videos": [],
   "updated": 1793353320,
   "src": "kho"
@@ -36625,7 +37009,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Thang bộ lầu 3",
-  "images": [],
+  "images": [
+   "data/img/kv_021cfca9ec91c7b8.jpg",
+   "data/img/kv_9118c8383f35c7a8.jpg",
+   "data/img/kv_c9f5b330982ac26b.jpg"
+  ],
   "videos": [],
   "updated": 1793347140,
   "src": "kho"
@@ -36770,7 +37158,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Mã: 301\nGiá: 6,5triệu (thang bộ)\nLưu ý: chỉ nhận 1xe máy",
-  "images": [],
+  "images": [
+   "data/img/kv_5a70a3e95bc16b25.jpg",
+   "data/img/kv_ed20ea643dfd8b84.jpg",
+   "data/img/kv_3f4c387f5577953c.jpg"
+  ],
   "videos": [],
   "updated": 1793346060,
   "src": "kho"
@@ -36947,7 +37339,11 @@
    "vân tay"
   ],
   "description": "Cửa sổ\nFull nội thất\nRa vào vân tay, tự do\nThang máy",
-  "images": [],
+  "images": [
+   "data/img/kv_4e1c590e470e0bf7.jpg",
+   "data/img/kv_e3858e20b4823d0a.jpg",
+   "data/img/kv_b0f82d9421de52b2.jpg"
+  ],
   "videos": [],
   "updated": 1793345220,
   "src": "kho"
@@ -37324,7 +37720,11 @@
    "bảo vệ"
   ],
   "description": "Thang máy\nCamera an ninh\nRa vào tự do\nFull nội thất\nĐiện 4k/kwh\nNước 100k/người\nPhí dịch vụ 100k/phòng\nXe 150k/chiếc (có bảo vệ 24/24)\nKhách nhượng phòng, trống 1/12, hỗ trợ xem phòng từ 8h-17h hoặc sau 19h\nKhách có thể dọn sớm 1/11",
-  "images": [],
+  "images": [
+   "data/img/kv_69e03d5f23541ac3.jpg",
+   "data/img/kv_857b6a998186c99c.jpg",
+   "data/img/kv_420ac4ac080c6f3f.jpg"
+  ],
   "videos": [],
   "updated": 1793342820,
   "src": "kho"
@@ -37692,7 +38092,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện: 4k/Kwh\nNước: 100k/người\nDịch vụ chung: 200k/phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_d54768a230dd423b.jpg",
+   "data/img/kv_360eeed25b7eafaa.jpg",
+   "data/img/kv_5c131a9a2854a896.jpg"
+  ],
   "videos": [],
   "updated": 1793340060,
   "src": "kho"
@@ -38074,7 +38478,11 @@
   "available_date": null,
   "amenities": [],
   "description": "4k/ số điện\n100k/ người sử dụng nước\n150k/ phòng cho phí dịch vụ\nFree xe máy",
-  "images": [],
+  "images": [
+   "data/img/kv_1e93f944a1300d42.jpg",
+   "data/img/kv_e8d833705f233f35.jpg",
+   "data/img/kv_9e5200dc3d2bf744.jpg"
+  ],
   "videos": [],
   "updated": 1793337240,
   "src": "kho"
@@ -38158,7 +38566,11 @@
    "bảo vệ"
   ],
   "description": "Điện 4k/kí\nNước 100k/người\nDịch vụ 200k/P\nXe số: 120k\nXe ga: 150k\nThang máy\nBảo vệ",
-  "images": [],
+  "images": [
+   "data/img/kv_d299bd9a4ceb14e8.jpg",
+   "data/img/kv_c5fc1b57c649baea.jpg",
+   "data/img/kv_10c2a5c9a4c16da3.jpg"
+  ],
   "videos": [],
   "updated": 1793336700,
   "src": "kho"
@@ -38319,7 +38731,10 @@
   "available_date": null,
   "amenities": [],
   "description": "P202 ưu tiên nam ở\nGiảm giá thuê phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_09dd5ea122b5040f.jpg",
+   "data/img/kv_3b61fc2722c5ca3c.jpg"
+  ],
   "videos": [],
   "updated": 1793335080,
   "src": "kho"
@@ -38726,7 +39141,11 @@
   "available_date": null,
   "amenities": [],
   "description": "",
-  "images": [],
+  "images": [
+   "data/img/kv_d595a903a5dff0b8.jpg",
+   "data/img/kv_79fe0111eef9988a.jpg",
+   "data/img/kv_f71862340fc24acf.jpg"
+  ],
   "videos": [],
   "updated": 1793325060,
   "src": "kho"
@@ -39136,7 +39555,11 @@
    "full nội thất"
   ],
   "description": "Mã 301\nFull nội thất\nTL",
-  "images": [],
+  "images": [
+   "data/img/kv_70c69c832f4f4881.jpg",
+   "data/img/kv_5708f1f42450cbe4.jpg",
+   "data/img/kv_0ebc23d0dc43db1e.jpg"
+  ],
   "videos": [],
   "updated": 1793273760,
   "src": "kho"
@@ -39273,7 +39696,11 @@
    "full nội thất"
   ],
   "description": "Rộng 20m2, full nội thất chỉ cần xách vali vào ở\nThang máy, máy giặt, máy sấy, nước nóng năng lượng mặt trời\nĐiện 4k; nước 120k/ng; DV 250k/p; Free xe",
-  "images": [],
+  "images": [
+   "data/img/kv_8a0355cc90d8b0a1.jpg",
+   "data/img/kv_b0d062417b34cbbb.jpg",
+   "data/img/kv_c3d33bd253d8df56.jpg"
+  ],
   "videos": [],
   "updated": 1793248860,
   "src": "kho"
@@ -39491,7 +39918,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất như hình\nĐiện 4.000\nNước 100.000đ/người\nDịch vụ 200.000đ/phòng\nFree 2 xe",
-  "images": [],
+  "images": [
+   "data/img/kv_b81d2aedbdc6b6f0.jpg",
+   "data/img/kv_1224c17d707d6356.jpg",
+   "data/img/kv_189cf33aef5a1766.jpg"
+  ],
   "videos": [],
   "updated": 1793247660,
   "src": "kho"
@@ -39543,7 +39974,11 @@
   "available_date": null,
   "amenities": [],
   "description": "",
-  "images": [],
+  "images": [
+   "data/img/kv_d33f2a3a32ffb0a7.jpg",
+   "data/img/kv_6eee99252d57a332.jpg",
+   "data/img/kv_63570a9052128358.jpg"
+  ],
   "videos": [],
   "updated": 1793247420,
   "src": "kho"
@@ -40088,7 +40523,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất máy giặt riêng + Sofa\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nXe free (giới hạn 2 xe)",
-  "images": [],
+  "images": [
+   "data/img/kv_ec47bfd991e7b471.jpg",
+   "data/img/kv_ed9ecd8b1efe6db0.jpg",
+   "data/img/kv_d6235386f64bc881.jpg"
+  ],
   "videos": [],
   "updated": 1793179500,
   "src": "kho"
@@ -40313,7 +40752,11 @@
    "máy lạnh"
   ],
   "description": "Phòng 408\nTầng 4\nNhà có thang máy\nCửa sổ trời\nSẵn máy lạnh",
-  "images": [],
+  "images": [
+   "data/img/kv_dd07ec5dede31c7e.jpg",
+   "data/img/kv_ba8063987463ba0a.jpg",
+   "data/img/kv_37e2dd3058172b42.jpg"
+  ],
   "videos": [],
   "updated": 1793178180,
   "src": "kho"
@@ -40745,7 +41188,11 @@
    "full nội thất"
   ],
   "description": "Full nội thất máy giặt riêng + Sofa\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nXe free (giới hạn 2 xe)",
-  "images": [],
+  "images": [
+   "data/img/kv_a7de7448a7bb84b7.jpg",
+   "data/img/kv_eee8ba5eb8959309.jpg",
+   "data/img/kv_262c758f132a7554.jpg"
+  ],
   "videos": [],
   "updated": 1792655100,
   "src": "kho"
@@ -40854,7 +41301,11 @@
    "ban công"
   ],
   "description": "Ban công sau\nMáy giặt riêng\n6/11 trống",
-  "images": [],
+  "images": [
+   "data/img/kv_0cd9a0561f5b5e45.jpg",
+   "data/img/kv_3fafcdc8a959443b.jpg",
+   "data/img/kv_137a928578585fd0.jpg"
+  ],
   "videos": [],
   "updated": 1792654020,
   "src": "kho"
@@ -41231,7 +41682,11 @@
    "nuôi thú cưng"
   ],
   "description": "Diện tích 28m2\n1 phòng ngủ rộng tách bếp, 1 phòng bếp rộng, rất thông thoáng, có cửa sổ\nĐiện 4k\nNước 100k\nPhí dịch vụ 200k\nKhông cho xe điện\nKhông nuôi thú cưng\nỞ tối đa 3 người, 4 người giá 7,8 triệu\nƯu tiên nhân viên văn phòng, sinh viên, học viên",
-  "images": [],
+  "images": [
+   "data/img/kv_ce059e5d6675b6a9.jpg",
+   "data/img/kv_518619742b46527e.jpg",
+   "data/img/kv_e3c1914c2b4eda31.jpg"
+  ],
   "videos": [],
   "updated": 1792602480,
   "src": "kho"
@@ -41286,7 +41741,11 @@
    "full nội thất"
   ],
   "description": "điện: 4k\nnước 100k/người\ndịch vụ 180k/phòng\nxe free\nkhông nước ngoài\nFull nội thất\nmáy giặt riêng\nphòng 302 (lầu 3 thang bộ)",
-  "images": [],
+  "images": [
+   "data/img/kv_e51cc644106fb873.jpg",
+   "data/img/kv_0133a6fc8267a8e6.jpg",
+   "data/img/kv_d28a1a87ff347103.jpg"
+  ],
   "videos": [],
   "updated": 1792602120,
   "src": "kho"
@@ -41315,7 +41774,11 @@
    "full nội thất"
   ],
   "description": "Ban công chung\nCửa sổ thoáng mát\nFull nội thất\nNước nóng lạnh",
-  "images": [],
+  "images": [
+   "data/img/kv_db3dda5f473828fd.jpg",
+   "data/img/kv_d1e974265d31bb90.jpg",
+   "data/img/kv_5998ccae290a79a3.jpg"
+  ],
   "videos": [],
   "updated": 1792602060,
   "src": "kho"
@@ -41392,7 +41855,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Giá chưa bao gồm VAT 5%\nĐiện 4.5k/kwh\nXe 200k/xe\nVị trí gần Công Viên Lê Văn Tám, Chợ Tân Định",
-  "images": [],
+  "images": [
+   "data/img/kv_87941d3e17b8c1f4.jpg",
+   "data/img/kv_592e11bd76647137.jpg",
+   "data/img/kv_8bff4f27eceb188f.jpg"
+  ],
   "videos": [],
   "updated": 1792601760,
   "src": "kho"
@@ -41620,7 +42087,11 @@
    "ban công"
   ],
   "description": "Ban công\nThang máy\nĐiện 4k\nNước 150k\nXe 150k\nDịch vụ 150k\nNhận ngắn hạn",
-  "images": [],
+  "images": [
+   "data/img/kv_973404317563b758.jpg",
+   "data/img/kv_868b761eadfa8b65.jpg",
+   "data/img/kv_96bb7c7439e771d6.jpg"
+  ],
   "videos": [],
   "updated": 1792601100,
   "src": "kho"
@@ -41730,7 +42201,11 @@
    "bảo vệ"
   ],
   "description": "Phòng 502, lầu 5 thang máy (sân vườn riêng của phòng)\nNhận hợp đồng 12 tháng\nĐiện 4k\nNước 150k/1ng\nPhí dịch vụ 100k/1ph\nXe 200k/1xe (có bảo vệ, hầm xe)",
-  "images": [],
+  "images": [
+   "data/img/kv_8c654d4f57c4b567.jpg",
+   "data/img/kv_57e6fae3e7b3ecec.jpg",
+   "data/img/kv_e3597e557ed4f283.jpg"
+  ],
   "videos": [],
   "updated": 1792509660,
   "src": "kho"
@@ -42376,7 +42851,11 @@
    "full nội thất"
   ],
   "description": "Ban công lầu 2 thang bộ\nFull nội thất mới hiện đại\n2 cửa sổ bao thoáng mát\nFree 2 xe\nHợp đồng 1 năm cọc 1,5 tháng\nLiên hệ trước 1 tiếng đồng hồ",
-  "images": [],
+  "images": [
+   "data/img/kv_2d50f2b9cd35f2be.jpg",
+   "data/img/kv_21dcc2991c0e8d1c.jpg",
+   "data/img/kv_c7bb80139b2a8782.jpg"
+  ],
   "videos": [],
   "updated": 1792418400,
   "src": "kho"
@@ -42578,7 +43057,11 @@
    "full nội thất"
   ],
   "description": "Phòng gác DUPLEX hiện đại 35m2 gần sát bên công viên Lê Thị Riêng\nPhòng tiếp giáp Q10 và Tân Bình, thuận tiện di chuyển Phú Nhuận, Q3, Q1\nFull nội thất tiện nghi hiện đại, máy giặt sấy\nKhông gian phòng bancol rộng lớn, đón nắng ấm, gió mát\nĐiện 4k/kw, nước 100k/người, dịch vụ 150k/phòng\nFree 2 xe",
-  "images": [],
+  "images": [
+   "data/img/kv_cc577e8947acdd06.jpg",
+   "data/img/kv_e51f5fcfa39299b7.jpg",
+   "data/img/kv_40004c542b033c2f.jpg"
+  ],
   "videos": [],
   "updated": 1792417920,
   "src": "kho"
@@ -44290,7 +44773,11 @@
    "bảo vệ"
   ],
   "description": "Diện tích 20m²\nSmart TV, giường nệm cao cấp\nTủ gỗ quần áo đứng, bàn làm việc thông minh\nBếp riêng, toilet, nước nóng\nDịch vụ giặt sấy cao cấp\nLoa bluetooth âm tường\nHệ thống đèn điện thông minh\nĐiện: 4.000đ/kWh\nAn ninh đảm bảo – Hệ thống quản lý & vận hành chuyên nghiệp\nCọc 1 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_23693481b2ba9bd5.jpg",
+   "data/img/kv_cd2c708b53eb70b6.jpg",
+   "data/img/kv_66c7b70509a69098.jpg"
+  ],
   "videos": [],
   "updated": 1792234380,
   "src": "kho"
@@ -44952,7 +45439,10 @@
    "cửa sổ"
   ],
   "description": "Có ban công (BC) và cửa sổ (CS)\nPhòng trống sẵn",
-  "images": [],
+  "images": [
+   "data/img/kv_b89fe0cff6f4a810.jpg",
+   "data/img/kv_f18cead447d32919.jpg"
+  ],
   "videos": [],
   "updated": 1792050780,
   "src": "kho"
@@ -45279,7 +45769,11 @@
   "available_date": "2026-11-01",
   "amenities": [],
   "description": "Trống từ 1/11",
-  "images": [],
+  "images": [
+   "data/img/kv_8e03c8018b7092f0.jpg",
+   "data/img/kv_7eef49b49778f3b4.jpg",
+   "data/img/kv_a5b93d1a100a794e.jpg"
+  ],
   "videos": [],
   "updated": 1792047240,
   "src": "kho"
@@ -45976,7 +46470,11 @@
    "cửa sổ"
   ],
   "description": "Tầng 3\nDiện tích 35m2, ban công rộng, cửa sổ lớn, view đẹp\nNội thất full, mới, máy giặt riêng, máy hút mùi\nSố lượng xe: 3 xe, miễn phí\nThú cưng: chỉ nhận mèo\nKhông nhận chó, xe điện, người nước ngoài\nTình trạng: nhận phòng ngay\nChi phí: điện 4k/kw, nước 150k/người, dịch vụ 200k/phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_49e56cd619b44d3a.jpg",
+   "data/img/kv_5b8880a9cc9c8d41.jpg",
+   "data/img/kv_4d501cd36f586f7f.jpg"
+  ],
   "videos": [],
   "updated": 1792010880,
   "src": "kho"
@@ -46031,7 +46529,11 @@
    "giờ giấc tự do"
   ],
   "description": "Toà nhà thang máy 5 lầu, trệt để xe\nĐiện 4000đ/kwh\nNước sinh hoạt 25.000 đ/m3\nPhí quản lý 200.000 đ/phòng\nXe free 2 xe\nThú cưng không\nGiờ tự do, ra vào chìa khóa",
-  "images": [],
+  "images": [
+   "data/img/kv_3f2d597e4927ba31.jpg",
+   "data/img/kv_0cef5ca2d0353936.jpg",
+   "data/img/kv_69fc130c91ba7217.jpg"
+  ],
   "videos": [],
   "updated": 1792009140,
   "src": "kho"
@@ -46057,7 +46559,11 @@
   "available_date": null,
   "amenities": [],
   "description": "302 trống sẵn 100% sạch đẹp như hình\nCó thang máy\nCó tủ giày riêng cho phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_3af5cedf5ffa4575.jpg",
+   "data/img/kv_d13d3a2f817bf0c5.jpg",
+   "data/img/kv_85ae9e46f826cc76.jpg"
+  ],
   "videos": [],
   "updated": 1792006860,
   "src": "kho"
@@ -46223,7 +46729,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Nhà mới tinh 100% – hiện còn 4 phòng đẹp",
-  "images": [],
+  "images": [
+   "data/img/kv_42a91f6b31f84faf.jpg",
+   "data/img/kv_fd48ee3d110cf530.jpg",
+   "data/img/kv_fddce819fca1c033.jpg"
+  ],
   "videos": [],
   "updated": 1791910440,
   "src": "kho"
@@ -46335,7 +46845,11 @@
    "full nội thất"
   ],
   "description": "Trống sẵn g01\nFull nội thất máy giặt riêng\nMáy sấy và lọc nước uống ngoài phòng",
-  "images": [],
+  "images": [
+   "data/img/kv_fdb0a9ca6a29b261.jpg",
+   "data/img/kv_e455c283c2883f26.jpg",
+   "data/img/kv_72f2f64f6137eafd.jpg"
+  ],
   "videos": [],
   "updated": 1791910020,
   "src": "kho"
@@ -46361,7 +46875,9 @@
   "available_date": null,
   "amenities": [],
   "description": "điện 4k\nnước 100k/ng\nphí dịch vụ 200k/ tháng\ncọc 1 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_903099348f660162.jpg"
+  ],
   "videos": [],
   "updated": 1791909960,
   "src": "kho"
@@ -46532,7 +47048,11 @@
    "wc riêng"
   ],
   "description": "Toilet riêng phía ngoài\nĐiện 4k/kw\nNước 100k\nCòn lại free",
-  "images": [],
+  "images": [
+   "data/img/kv_df0cc8ec4e1f951d.jpg",
+   "data/img/kv_b613a203916665bd.jpg",
+   "data/img/kv_82b18f2ddffa9295.jpg"
+  ],
   "videos": [],
   "updated": 1791909120,
   "src": "kho"
@@ -46561,7 +47081,11 @@
    "bếp"
   ],
   "description": "Nhà thang máy\nBan công\nTách bếp\nCó máy giặt riêng\nĐiện 4k\nNước 100k/ng\nDịch vụ 200k/p",
-  "images": [],
+  "images": [
+   "data/img/kv_dcece13f409858bc.jpg",
+   "data/img/kv_c88f8e7762eb97a8.jpg",
+   "data/img/kv_2ea1d80ca7b8d764.jpg"
+  ],
   "videos": [],
   "updated": 1791909120,
   "src": "kho"
@@ -46726,7 +47250,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Full tiện ích giặt sấy nước uống",
-  "images": [],
+  "images": [
+   "data/img/kv_6910602788eeea80.jpg",
+   "data/img/kv_915c438f8b3d9c80.jpg",
+   "data/img/kv_61a1d087c91082e5.jpg"
+  ],
   "videos": [],
   "updated": 1791907320,
   "src": "kho"
@@ -46786,7 +47314,11 @@
    "vân tay"
   ],
   "description": "2 người 2 xe\nFull nội thất, máy giặt mới 100% riêng từng phòng, sấy chung, máy lạnh mới 100%\nMáy nước nóng\nRa vào vân tay, giờ giấc tự do\nDịch vụ: 200k, Điện: 4k, Nước: 100k/ người\nKhông pet, không xe điện, không người nước ngoài",
-  "images": [],
+  "images": [
+   "data/img/kv_8ca1258ada3ea5cf.jpg",
+   "data/img/kv_14f2e0b52d7d0153.jpg",
+   "data/img/kv_803bb15f998544f0.jpg"
+  ],
   "videos": [],
   "updated": 1791907140,
   "src": "kho"
@@ -46815,7 +47347,11 @@
    "bảo vệ"
   ],
   "description": "full nội thất cao cấp\nmáy giặt, máy sấy, máy lọc nước riêng từng phòng\ncó bảo vệ toà nhà\nP201 dạng 1 phòng ngủ có ban công, 45m2\nngày 21/10 trống",
-  "images": [],
+  "images": [
+   "data/img/kv_2ec9e8ca260b0574.jpg",
+   "data/img/kv_271be9363f4fbc9a.jpg",
+   "data/img/kv_4371a23618bca987.jpg"
+  ],
   "videos": [],
   "updated": 1791885720,
   "src": "kho"
@@ -46843,7 +47379,11 @@
    "vân tay"
   ],
   "description": "Điện: 4k/kw\nNước: 100k/người\nPhí dịch vụ: 150k/phòng\nFree 2 xe\nCửa vân tay\nCamera 24/7\nNgày 8/10 trống lại\nXem phòng trước 30 phút",
-  "images": [],
+  "images": [
+   "data/img/kv_e52aac7a49c5458e.jpg",
+   "data/img/kv_160c1c53c60014cf.jpg",
+   "data/img/kv_8eb9ade6beb837ca.jpg"
+  ],
   "videos": [],
   "updated": 1791885600,
   "src": "kho"
@@ -47939,7 +48479,11 @@
    "ban công"
   ],
   "description": "Ban công\nThang bộ\nlầu 03\nTrống 1/10\nĐiện 4k/kwh\nNước 150k/người\nDịch vụ 200k/phòng\nMáy giặt sấy tại tầng trệt\nMiễn phí 1 xe",
-  "images": [],
+  "images": [
+   "data/img/kv_fd21f88672ee5971.jpg",
+   "data/img/kv_bcb8c37a85bcce21.jpg",
+   "data/img/kv_48b057d5e14aedaf.jpg"
+  ],
   "videos": [],
   "updated": 1791873360,
   "src": "kho"
@@ -48026,7 +48570,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Diện tích 38m2\nLầu 1, trống sẵn, ở được liền\nCó giặt sấy riêng\nĐiện 4k\nNước 150k/người\nDịch vụ 200k/phòng\nXe free 2 chiếc\nCọc 1-1,5 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_0172de15e2afb2c0.jpg",
+   "data/img/kv_f2343fe96c01307f.jpg",
+   "data/img/kv_e2887c8d3d672a4d.jpg"
+  ],
   "videos": [],
   "updated": 1791872820,
   "src": "kho"
@@ -48081,7 +48629,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện 4k\nNước 100k/người\nDịch vụ 200k/phòng\nXe free nhận tối đa 2 chiếc",
-  "images": [],
+  "images": [
+   "data/img/kv_abf370ab50be6184.jpg",
+   "data/img/kv_04528a2c24865df5.jpg",
+   "data/img/kv_31630dd747085044.jpg"
+  ],
   "videos": [],
   "updated": 1791872280,
   "src": "kho"
@@ -48106,7 +48658,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Lầu 2 thang bộ\nView sân vườn\nĐiện: 4k\nNước: 150k/người/tháng\nDV: 200k/phòng tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_90a8c6de561ca75b.jpg",
+   "data/img/kv_fea28c9b45f102be.jpg",
+   "data/img/kv_2e3e989bce15efd1.jpg"
+  ],
   "videos": [],
   "updated": 1791872280,
   "src": "kho"
@@ -48245,7 +48801,10 @@
   "available_date": null,
   "amenities": [],
   "description": "Toà nhà: Trệt + 1 lầu, Thang bộ\nĐiện: 4.000/kWh\nNước: 100.000/người\nDịch vụ: 100.000/tháng\nXe: free\nChính sách cọc: HĐ 6 tháng cọc 1 tháng, HĐ 12 tháng cọc 1 tháng",
-  "images": [],
+  "images": [
+   "data/img/kv_909bd42cf60a1f73.jpg",
+   "data/img/kv_9f57cd5f5d13a3ad.jpg"
+  ],
   "videos": [],
   "updated": 1791869880,
   "src": "kho"
@@ -48352,7 +48911,11 @@
    "cửa sổ"
   ],
   "description": "1wc cửa sổ\nthang bộ\nĐiện: 4000/kwh\nNước: Free\nDịch vụ: Free\nCọc 1-1,5 tháng\ntrống phòng sẵn",
-  "images": [],
+  "images": [
+   "data/img/kv_7d0ae4cf72995a94.jpg",
+   "data/img/kv_b17639c500498370.jpg",
+   "data/img/kv_f109cd7ce70789f9.jpg"
+  ],
   "videos": [],
   "updated": 1791864300,
   "src": "kho"
@@ -50207,7 +50770,11 @@
   "available_date": null,
   "amenities": [],
   "description": "Điện: 4k\nNước 120k/người\nDv: 300k phòng\nXe free\nCọc 1T",
-  "images": [],
+  "images": [
+   "data/img/kv_cccdad531533f268.jpg",
+   "data/img/kv_136f04de461d5b8c.jpg",
+   "data/img/kv_705df6edfefc78cf.jpg"
+  ],
   "videos": [],
   "updated": 1791696000,
   "src": "kho"
@@ -50263,7 +50830,11 @@
    "chỗ để xe"
   ],
   "description": "Tòa nhà 3 tầng - thang bộ\nNội thất: Giường, nệm, máy lạnh, tủ lạnh, kệ tủ bếp\nĐiện: 4.000₫/kWh\nNước: 200.000₫/người (người thứ 2 100.000đ/người)\nPhí để xe: 150.000đ/1 xe\nPhí quản lý: 200.000đ/phòng\nSố người tối đa 2 người lớn\nCó nhận khách nước ngoài\nChính sách cọc: 1 tháng cọc với hợp đồng 6 tháng, 1.5 tháng cọc với hợp đồng 12 tháng\nCọc tối thiểu 3 triệu, giữ phòng 3 ngày, tối đa giữ phòng 7 ngày kể từ ngày phát sinh cọc",
-  "images": [],
+  "images": [
+   "data/img/kv_8f854671cda89a31.jpg",
+   "data/img/kv_c022a4a0b138f202.jpg",
+   "data/img/kv_37c66d054d83e64d.jpg"
+  ],
   "videos": [],
   "updated": 1791695520,
   "src": "kho"
