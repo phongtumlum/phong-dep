@@ -225,10 +225,25 @@
     return z ? 'https://zalo.me/' + z : 'https://zalo.me/';
   }
 
+  // hiện từng đợt 36 phòng (kho có hơn 1.000 căn), bấm "Xem thêm" để hiện tiếp
+  const STEP = 36;
+  let SHOWN = STEP, LAST_SIG = '';
   function renderGrid() {
     const list = filtered();
     const grid = $('#grid');
-    grid.innerHTML = list.map(cardHTML).join('');
+    const sig = list.length + '|' + list.slice(0, 5).map((l) => l.id).join(',') + '|' + JSON.stringify([S.district, S.ward, S.kind, S.layout, S.lift, S.avail, S.minPrice, S.maxPrice, S.onlySaved]);
+    if (sig !== LAST_SIG) { SHOWN = STEP; LAST_SIG = sig; }
+    grid.innerHTML = list.slice(0, SHOWN).map(cardHTML).join('');
+    let more = $('#moreBtn');
+    if (!more) {
+      more = document.createElement('button');
+      more.id = 'moreBtn'; more.type = 'button'; more.className = 'btn-dark btnk shine';
+      more.style.cssText = 'display:block;margin:22px auto 8px;padding:14px 26px;font-size:16px';
+      grid.insertAdjacentElement('afterend', more);
+      more.addEventListener('click', () => { SHOWN += STEP; renderGrid(); });
+    }
+    more.style.display = list.length <= SHOWN ? 'none' : 'block';
+    more.textContent = 'Xem thêm phòng (' + (list.length - Math.min(SHOWN, list.length)) + ' căn nữa)';
     $('#countText').textContent = LIST.length === 0 ? 'Phòng mới đang về' : list.length + ' phòng xinh cho bạn';
     const empty = $('#empty');
     empty.hidden = list.length !== 0;
