@@ -1,5 +1,65 @@
 [
  {
+  "id": 497,
+  "price": 4700000,
+  "price_max": 4700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "ÂHình trên '- Âịtrống sẵn\n91 bình lợi,P13,Bình Thạnh\nGiá 4tr7 phòng cửa số trời ken y hình\nĐiện 4k\nNước 100k/người\nDvu 150k(wifi,rác,máy giặt)\n21:49 x",
+  "images": [
+   "data/img/hd_6eb22799b87acd2e.jpg",
+   "data/img/hd_3c6dfbc1438b3f8d.jpg",
+   "data/img/hd_65054aec1b44717e.jpg",
+   "data/img/hd_ebff0557abaa2c9d.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_e0c5fd67ce82f76a.mp4",
+    "poster": "data/vid/v_e0c5fd67ce82f76a.jpg"
+   }
+  ],
+  "updated": 1796254067
+ },
+ {
+  "id": 495,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "4tr5\nFull nội thất\nFree xe\nNguyễn Xí",
+  "images": [],
+  "videos": [],
+  "updated": 1796254066
+ },
+ {
   "id": 493,
   "price": 10900000,
   "price_max": 10900000,
