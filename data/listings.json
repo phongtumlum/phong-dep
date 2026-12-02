@@ -1,5 +1,33 @@
 [
  {
+  "id": 503,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": null,
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác"
+  ],
+  "description": "Ai tìm 1PN - Studio - Duplex mn qua nhóm này nhé\n(2) Room list dưới 6tr | Q5 - Q10 &: lân cận | SwHT\nBấm vào đây để tham gia cộng đồng trên Zalo\nzalo.me",
+  "images": [
+   "data/img/c75d2cc9b14c9345.jpg"
+  ],
+  "videos": [],
+  "updated": 1796254649
+ },
+ {
   "id": 499,
   "price": 13500000,
   "price_max": 14000000,
