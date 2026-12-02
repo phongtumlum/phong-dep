@@ -1,5 +1,281 @@
 [
  {
+  "id": 493,
+  "price": 10900000,
+  "price_max": 10900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thuỳ Trâm",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "nhà Đặng Thuỳ Trâm\n1PN Luxury trực diện cổng khu Phức Hợp Văn Lang\nThang máy tận cửa - ban công full phòng\nĐủ nội thất thêm máy lọc nước riêng máy giặt riêng cửa vân tay\nGiá ưu đãi 10tr9\nĐiện 4k- nước 100k dịch vụ 200k\nHầm xe rộng như sân banh\n23:10 x",
+  "images": [
+   "data/img/hd_35ec3ff838f7ad8d.jpg",
+   "data/img/hd_a72694911a6010c7.jpg",
+   "data/img/hd_2084b66fdde47b8c.jpg",
+   "data/img/hd_6fbe2f15ad090de4.jpg",
+   "data/img/hd_da80537911a3e4e8.jpg",
+   "data/img/hd_bf17b3cafe82b7b3.jpg",
+   "data/img/hd_3ae57d4766dc0c57.jpg",
+   "data/img/hd_09c8fa9644e2cb7e.jpg",
+   "data/img/79f399e626d1e26d.jpg",
+   "data/img/50746a60a55a0256.jpg",
+   "data/img/7c335a92c14401e8.jpg",
+   "data/img/b2cc54a2880b8b4d.jpg",
+   "data/img/01ecacbe0c8779d4.jpg",
+   "data/img/303a78c9ce644303.jpg"
+  ],
+  "videos": [],
+  "updated": 1796253850
+ },
+ {
+  "id": 492,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Đường số 2 chu văn an bình thạnh\n15/12 trống ban công\nGiá 7tr có thương lượng. Điện tính giá nhà nước bậc 5. Dịch vụ 100k/người. Nước 100k/người. 2 xe máy free ở tối\nđa 2 người",
+  "images": [
+   "data/img/hd_bba16b98b5a67511.jpg",
+   "data/img/hd_2a5cdfa249f710fd.jpg",
+   "data/img/hd_c6f0bac1d07308a8.jpg",
+   "data/img/hd_cddb216709b06b6c.jpg",
+   "data/img/hd_3dbdcd8460ff5bed.jpg",
+   "data/img/hd_cb5813f7f8d19aee.jpg",
+   "data/img/hd_7f4ff5b77f2c07c3.jpg",
+   "data/img/hd_48c3c95957772643.jpg",
+   "data/img/6ed5bb517460829b.jpg",
+   "data/img/5ce47bfe34b9f845.jpg"
+  ],
+  "videos": [],
+  "updated": 1796253776
+ },
+ {
+  "id": 491,
+  "price": 7500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": 45.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "máy lạnh",
+   "vân tay"
+  ],
+  "description": "Bạch Đằng - Bình Thạnh\nGiá: 10tr500 (Nhận khách nước ngoài)\n1 Phòng Ngủ 45m2 ban công Trống sẵn\nĐiện: 4000/kWh\nNước: 150k/người\nđồDịch vụ: 150k/người\nKhoá cửa vân tay, 2 máy lạnh, máy giặt riêng, máy sấy chung, ban công\nThời gian trống: Trống sẵn\n4 nguyễn văn thương bình thạnh\n8tr fix 7tr5\nThang máy\nMáy giặt riêng luôn nay đã gắn",
+  "images": [
+   "data/img/hd_89294edfece55615.jpg",
+   "data/img/hd_8933fe366c245661.jpg",
+   "data/img/hd_2328c163d9969752.jpg",
+   "data/img/hd_19f581f246c31126.jpg",
+   "data/img/hd_7dc6f0283f279dd3.jpg",
+   "data/img/hd_96be2ac67de06097.jpg",
+   "data/img/hd_196db67ddb0e31f0.jpg",
+   "data/img/hd_cc3ecd462180a2e0.jpg",
+   "data/img/3a21afd5b37e62ad.jpg",
+   "data/img/d7e3855d97a0997c.jpg",
+   "data/img/d3e92ef2bc1091e0.jpg",
+   "data/img/10a1ff68c79bedea.jpg",
+   "data/img/651508cad8933ac3.jpg",
+   "data/img/79527f44d4363bcf.jpg",
+   "data/img/36d1c084f3cc1eee.jpg",
+   "data/img/1855e51fc59f02e1.jpg",
+   "data/img/de21e627c1414e6f.jpg",
+   "data/img/40270a107f2bbc0e.jpg",
+   "data/img/04ab75dcce21b8f7.jpg",
+   "data/img/c8410bd68b20682f.jpg",
+   "data/img/54727a4eef5dbe43.jpg",
+   "data/img/25c4eae3519a22ce.jpg"
+  ],
+  "videos": [],
+  "updated": 1796253708
+ },
+ {
+  "id": 490,
+  "price": 7600000,
+  "price_max": 7600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Trống",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "máy lạnh",
+   "vân tay"
+  ],
+  "description": "P201 Lầu Trống sẵn chốt 7tr6\nĐiện: 4000/kWh\nNước: 150k/ng\nđồ Dịch vụ: 150k/ng\nKhoá cửa vân tay, 2 máy lạnh, máy giặt riêng,máy sấy chung, thang bộ\nThời gian trống: Trống sẵn",
+  "images": [
+   "data/img/hd_e0b6a6013f10f73e.jpg",
+   "data/img/hd_1e8a6848d528eacb.jpg",
+   "data/img/hd_e71f7b37ba83cf3c.jpg",
+   "data/img/hd_0a7b3d49621bfac5.jpg",
+   "data/img/hd_6806f1e94f4d0168.jpg",
+   "data/img/hd_1d3fda096b48ba35.jpg",
+   "data/img/hd_3396fdb4065c6eec.jpg",
+   "data/img/hd_5840a95f8690e59a.jpg",
+   "data/img/d3e8dfe745ce124d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796253630
+ },
+ {
+  "id": 489,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Bạch Đằng - Bình Thạnh\nGiá: 8tr (Nhận khách nước ngoài, lẻ tháng)",
+  "images": [],
+  "videos": [],
+  "updated": 1796253629
+ },
+ {
+  "id": 488,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "chỗ để xe"
+  ],
+  "description": "Bạch Đằng Bình Thạnh\n7tr5 máy giặt riêng\nThang máy hầm xe",
+  "images": [
+   "data/img/hd_16bf88ab6d272ac9.jpg",
+   "data/img/hd_8faf3d0e3c9f7b06.jpg",
+   "data/img/hd_de4b13a40b6d6437.jpg",
+   "data/img/hd_156918743affc67d.jpg",
+   "data/img/hd_d68a8969b3dc1b2c.jpg",
+   "data/img/hd_cbe107bce543d1f0.jpg",
+   "data/img/hd_3e4b7f0aa4a6aab9.jpg",
+   "data/img/hd_4c9d1286e1919265.jpg",
+   "data/img/5adafd8a28fae10e.jpg",
+   "data/img/5475e46dd386ca9e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796253548
+ },
+ {
+  "id": 487,
+  "price": 5500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "1ta Vũ Tùng - Studio\n5tr5\nĐiện 4k\nnước 100k/ng\nphí dịch vụ 200k / phòng\nth\n49 nguyễn hữu cảnh\n8tr5\nMáy giặt riêng",
+  "images": [
+   "data/img/hd_31e5a7f7e1a87394.jpg",
+   "data/img/hd_f05315392743497f.jpg",
+   "data/img/hd_a31d7bce1121c845.jpg",
+   "data/img/hd_df00ad7df9683ec1.jpg",
+   "data/img/hd_765b024fdc95585c.jpg",
+   "data/img/hd_5448b9b18667716d.jpg",
+   "data/img/hd_5dcc5c4bda52afd8.jpg",
+   "data/img/hd_333e7ff11da244cb.jpg",
+   "data/img/a56e103d8243108f.jpg",
+   "data/img/bac10c0af43ba645.jpg",
+   "data/img/8defa9b330f080e9.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_2c9e9072f4369430.mp4",
+    "poster": "data/vid/v_2c9e9072f4369430.jpg"
+   }
+  ],
+  "updated": 1796253450
+ },
+ {
   "id": 486,
   "price": 3900000,
   "price_max": 3900000,
