@@ -1,5 +1,60 @@
 [
  {
+  "id": 443,
+  "price": 6800000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi Bình Thanh",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "chỗ để xe",
+   "bảo vệ"
+  ],
+  "description": "DỰ ÁN: BÌNH LỢI BÌNH THANH\nNHẬN TỐI ĐA 3 NGƯỜI 2 XE\nCăn 2pn lầu 3 thang bộ có ban công. Đã trống sẵn, dẫn khách 24/7. Full nội thất có máy giặt riêng\nGIÁ: 7.500.000 (7tr5)\nĐiện: 4.000/kwh\nNước: 100.000/người\nPhí dịch vụ: 200.000/phòng\nXe free\n7tr, 6tr8 giá rẻ\n2PN riêng biệt\nThang máy, hầm xe, bảo vệ\nFull nội thất\nỞ đc 4ng 4xe\n47 Bùi Đình Túy Bình Thạnh",
+  "images": [
+   "data/img/hd_cf39b28f31a50ac3.jpg",
+   "data/img/hd_e8c2f30c40028f84.jpg",
+   "data/img/hd_b7ed95e41f52a798.jpg",
+   "data/img/hd_960254e6525ff368.jpg",
+   "data/img/hd_60102436b17fa045.jpg",
+   "data/img/hd_b4af982b3950b1df.jpg",
+   "data/img/hd_458700b5dfbcc41b.jpg",
+   "data/img/hd_83ea92c0ee1f4fb4.jpg",
+   "data/img/8dd8674f6e13fbbb.jpg",
+   "data/img/e914c651255f79c9.jpg",
+   "data/img/9b3e5f994e0bff75.jpg",
+   "data/img/174a691e81442f78.jpg",
+   "data/img/1b49b5b4aff9c4ac.jpg",
+   "data/img/579efc108e455cad.jpg",
+   "data/img/48e553198b5646f8.jpg",
+   "data/img/d80d8096ebd846aa.jpg",
+   "data/img/42afb96f818a237b.jpg",
+   "data/img/47f02a63aeb2af61.jpg",
+   "data/img/64e0daa7cd86f6be.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_b836fd751c711dd2.mp4",
+    "poster": "data/vid/v_b836fd751c711dd2.jpg"
+   }
+  ],
+  "updated": 1796225805
+ },
+ {
   "id": 442,
   "price": 4500000,
   "price_max": 5500000,
