@@ -1,5 +1,66 @@
 [
  {
+  "id": 499,
+  "price": 13500000,
+  "price_max": 14000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "13tr5 14tr cửa sổ",
+  "images": [
+   "data/img/hd_eb28c746b643d4cf.jpg",
+   "data/img/hd_bbb0b4ae068129cb.jpg",
+   "data/img/hd_a90ff8c500710643.jpg",
+   "data/img/hd_6df1fea2c5792981.jpg",
+   "data/img/hd_81cd2b4b4f378815.jpg",
+   "data/img/hd_43ada3b42c532ee1.jpg",
+   "data/img/hd_ca96f51f07ccd6b8.jpg",
+   "data/img/hd_3e27c4d6f739dae1.jpg",
+   "data/img/aa29008c7a6641cf.jpg",
+   "data/img/440a37f1a7a0177e.jpg",
+   "data/img/63880ffb94a4883e.jpg",
+   "data/img/02d1d65a9cebfd35.jpg",
+   "data/img/3b87f169a4a88f20.jpg",
+   "data/img/ea4a01872798ef6f.jpg",
+   "data/img/4d87e93943c7d8b3.jpg",
+   "data/img/7489a01c45c6561b.jpg",
+   "data/img/22ae5a8ba57481be.jpg",
+   "data/img/a5e2dbd8e43930c6.jpg",
+   "data/img/70a950105c588aa0.jpg",
+   "data/img/542f1bfa71649b27.jpg",
+   "data/img/e94da42be2ec7a4f.jpg",
+   "data/img/c811b7861b41f5f2.jpg",
+   "data/img/5850ba7daf0c4f4e.jpg",
+   "data/img/b350f4080b36403a.jpg",
+   "data/img/e262f5763dd8f2fb.jpg",
+   "data/img/de04b8c8e4af7ab8.jpg",
+   "data/img/5a27a3522a90a4dc.jpg",
+   "data/img/22e0df5d24970c1f.jpg",
+   "data/img/26cbd48f2065c579.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_da7d285cb161a0e4.mp4",
+    "poster": "data/vid/v_da7d285cb161a0e4.jpg"
+   }
+  ],
+  "updated": 1796254318
+ },
+ {
   "id": 497,
   "price": 4700000,
   "price_max": 4700000,
