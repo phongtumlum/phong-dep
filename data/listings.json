@@ -1,5 +1,215 @@
 [
  {
+  "id": 454,
+  "price": 8700000,
+  "price_max": 8700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Nguyễn Duy Dương",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 1/12",
+  "available_date": "2026-12-01",
+  "amenities": [
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "Nguyễn Duy Dương Quận 10\nLầu 4 thang máy phòng 302 2 phòng ngủ\nGiá 8.700.000/tháng cọc 1 thanh toán †1\nNội thất cơ bản giường tủ áo tủ bếp bàn học\nNệm 2 cái máy lạnh 2 cái\nPhòng ngủ nhỏ xài tấm balet\nĐồng hồ điện riêng 4.000/klw\nĐồng hồ nước riêng 25.000/m3\nMiễn phí 4 xe máy\nkhông phí dịch vụ\nXem phòng ngày thường sau 19:00\nThứ 7 CN giờ nào cũng được nha\nNgày trống nha mấy bạn ơi\nNgày 25/12 này khách cho xem phòng á mấy bạn",
+  "images": [
+   "data/img/hd_dfe56bdfb5394861.jpg",
+   "data/img/hd_ee6006fe28996ee5.jpg",
+   "data/img/hd_0adacacc1ff29d86.jpg",
+   "data/img/hd_fbe6fafbaf22b14b.jpg",
+   "data/img/hd_7f397006a5d25a84.jpg",
+   "data/img/hd_f2c8dc197ccaaa67.jpg",
+   "data/img/hd_5ddde54d34ad82ff.jpg",
+   "data/img/hd_45d9c633c96973fd.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226758
+ },
+ {
+  "id": 453,
+  "price": 8900000,
+  "price_max": 8900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Hiếc",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "657 Hoàng Sa, Quận 3\nxv Pricing long-term\ns Studio 5 (1.2): 8.900.000đ/tháng\nAdditional fees\nDién: 5.000d/kWh\nNước: 120.000đ/người\nPhí quản lý: 200.000đ/phòng\nXe: 150.000đ/chiếc\nDọn phòng: 1 lần/tuần\nDạ, thời gian viewing là từ 9:00 AM đến 5:00 PM (Thứ 2 - Thứ 7) nha a@®\nHĐ 6-12 tháng\nDẫn khách báo trước 1-2 tiếng để hệ thống comfirm phòng trống\nKết Bạn Nhắn Tin",
+  "images": [
+   "data/img/hd_31ea1afa2df10d6b.jpg",
+   "data/img/hd_9cd17ad0ee13418b.jpg",
+   "data/img/hd_ac51089be0d50f7b.jpg",
+   "data/img/hd_589033fbf64115cd.jpg",
+   "data/img/hd_4d4b68c2fe8634cd.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226701
+ },
+ {
+  "id": 452,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Bắc Hải",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "Cập nhật phòng trống CBD Home Q10\nDc: Bắc Hải, Cư Xá Bắc Hải, Q10\nPhòng 302 trống 1/1/2027. Giá 8.5tr. Máy giặt riêng\nToà nhà 5 tầng 1 penthouse thang bộ\nPccc đầy đủ\nPhí điện: 4k\nNước 100k/ người\nPhí dịch vụ: 200k + máy sấy 50k/người",
+  "images": [
+   "data/img/hd_a7cec8c1a48339dc.jpg",
+   "data/img/hd_8e82590969001bb8.jpg",
+   "data/img/hd_6ed346d01b6e4262.jpg",
+   "data/img/hd_8884dd85142377df.jpg",
+   "data/img/hd_c97b000537992acd.jpg",
+   "data/img/hd_353ab00ae6def56f.jpg",
+   "data/img/hd_dad58b09bf0b435e.jpg",
+   "data/img/hd_6e46d99dc3d69d88.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226625
+ },
+ {
+  "id": 451,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Phạm Ngọc Thạch",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "BLACK FRIDAY - ƯU ĐÃI CUỐI NĂM P201 GIẢM CÒN 9TR NHÉ MN\ncó ban công, có thang máy\nGiặt sấy ở lầu 4\nĐiện 4k/kwh, còn lại free\nĐịa chỉ: Phạm Ngọc Thạch q3\nDọn phòng, thay drap 1I/tuần\nKo pet\ntrống sẵn",
+  "images": [
+   "data/img/hd_e50a876af6095475.jpg",
+   "data/img/hd_b4cf4c07b90a48ff.jpg",
+   "data/img/hd_3d873878a26db9f6.jpg",
+   "data/img/hd_32aaccdee02322f4.jpg",
+   "data/img/hd_39555126f4d206fb.jpg",
+   "data/img/hd_ed09dd10d93d46b3.jpg",
+   "data/img/hd_7596f4458528c0f9.jpg",
+   "data/img/hd_9433eeffaf0ee7a3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226550
+ },
+ {
+  "id": 450,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Tân Trang",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Dự án: Tân Trang, Tân Bình\nPhòng trống: 201\nGiá 6tr5\nDạng 1 phòng ngủ- full nội thất từ A-Z\nĐiện 4k/Kwh\nNước 100k/người\nDịch vụ: 200k/phòng (Rác, wifi, giặt sấy, vệ sinh chung, nước lọc...)\nXe: free 2 xe",
+  "images": [
+   "data/img/hd_a7f32e693debba0a.jpg",
+   "data/img/hd_549c557949ad7b8c.jpg",
+   "data/img/hd_b39f7163b5f201a5.jpg",
+   "data/img/hd_a6637b599be6dca8.jpg",
+   "data/img/hd_1c1c58d1c07ffe8b.jpg",
+   "data/img/hd_4da50398a0575ec3.jpg",
+   "data/img/hd_f9de69075efe1ceb.jpg",
+   "data/img/hd_bbbc4fd338d19372.jpg",
+   "data/img/338fa9000481a641.jpg",
+   "data/img/9bcac5036998dfbf.jpg",
+   "data/img/734a56f5e4bb6dc8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226482
+ },
+ {
+  "id": 449,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường 13",
+  "street": "Cách",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Cách mạng tháng 8 - Q10\n6.500.000\n463B.36 CMT8, Phường 13, Quận 10, TPHCM.pdf\nU 122.47 KB @) Đã có trên máy ( d4",
+  "images": [
+   "data/img/hd_56c0ceaec9bec953.jpg",
+   "data/img/hd_12b57d2934b674b6.jpg",
+   "data/img/hd_faad85e61fabb034.jpg",
+   "data/img/hd_4b833989fbe2dcb3.jpg",
+   "data/img/hd_fdbd840c7d89c27f.jpg",
+   "data/img/hd_f29101eca5f81674.jpg"
+  ],
+  "videos": [],
+  "updated": 1796226426
+ },
+ {
   "id": 448,
   "price": 5500000,
   "price_max": 5500000,
@@ -32006,38 +32216,6 @@
   "src": "kho"
  },
  {
-  "id": 5864,
-  "price": 8500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Bắc Hải",
-  "type": "duplex/gác",
-  "layout": "Gác (duplex)",
-  "layouts": [
-   "Gác (duplex)"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "ban công"
-  ],
-  "description": "Ban công lớn\nMáy giặt riêng\nĐiện 4k\nNước 150k/ng\nDịch vụ 200k/phòng",
-  "images": [
-   "data/img/kv_4e32d409c095c373.jpg",
-   "data/img/kv_a58daaf97d019a9e.jpg",
-   "data/img/kv_bc30584e82b73661.jpg"
-  ],
-  "videos": [],
-  "updated": 1793961780,
-  "src": "kho"
- },
- {
   "id": 5666,
   "price": 13000000,
   "price_max": 30000000,
@@ -35991,37 +36169,6 @@
   ],
   "videos": [],
   "updated": 1793440980,
-  "src": "kho"
- },
- {
-  "id": 5513,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Tân Trang",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "full nội thất từ A-Z\nĐiện 4k/Kwh\nNước 100k/người\nDịch vụ: 200k/phòng (Rác, wifi, giặt sấy, vệ sinh chung, nước lọc....)\nXe: free 2 xe",
-  "images": [
-   "data/img/kv_f528af2562647c3f.jpg",
-   "data/img/kv_75674606f1d4f364.jpg",
-   "data/img/kv_00acfcfc87cb6701.jpg"
-  ],
-  "videos": [],
-  "updated": 1793440860,
   "src": "kho"
  },
  {
