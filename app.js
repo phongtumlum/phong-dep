@@ -225,25 +225,60 @@
     return z ? 'https://zalo.me/' + z : 'https://zalo.me/';
   }
 
-  // hiện từng đợt 36 phòng (kho có hơn 1.000 căn), bấm "Xem thêm" để hiện tiếp
-  const STEP = 36;
-  let SHOWN = STEP, LAST_SIG = '';
+  // chia trang: mỗi trang 24 phòng, thanh số trang ở cuối danh sách (« 1 2 3 … 60 »)
+  const PER_PAGE = 24;
+  let PAGE = 1, LAST_SIG = '';
+  function pagerHTML(page, pages) {
+    if (pages <= 1) return '';
+    const nums = [];
+    const add = (n) => { if (nums.indexOf(n) < 0 && n >= 1 && n <= pages) nums.push(n); };
+    const near = window.innerWidth < 480 ? 1 : 2;
+    add(1); for (let n = page - near; n <= page + near; n++) add(n); add(pages);
+    nums.sort((x, y) => x - y);
+    let h = '<button type="button" class="pg-btn" data-page="' + (page - 1) + '"' + (page === 1 ? ' disabled' : '') + ' aria-label="Trang trước">‹</button>';
+    nums.forEach((n, i) => {
+      if (i && n - nums[i - 1] > 1) h += '<span class="pg-dots">…</span>';
+      h += '<button type="button" class="pg-btn' + (n === page ? ' is-on' : '') + '" data-page="' + n + '"' +
+        (n === page ? ' aria-current="page"' : '') + '>' + n + '</button>';
+    });
+    h += '<button type="button" class="pg-btn" data-page="' + (page + 1) + '"' + (page === pages ? ' disabled' : '') + ' aria-label="Trang sau">›</button>';
+    return h + '<div class="pg-note">Trang ' + page + ' / ' + pages + '</div>';
+  }
   function renderGrid() {
     const list = filtered();
     const grid = $('#grid');
     const sig = list.length + '|' + list.slice(0, 5).map((l) => l.id).join(',') + '|' + JSON.stringify([S.district, S.ward, S.kind, S.layout, S.lift, S.avail, S.minPrice, S.maxPrice, S.onlySaved]);
-    if (sig !== LAST_SIG) { SHOWN = STEP; LAST_SIG = sig; }
-    grid.innerHTML = list.slice(0, SHOWN).map(cardHTML).join('');
-    let more = $('#moreBtn');
-    if (!more) {
-      more = document.createElement('button');
-      more.id = 'moreBtn'; more.type = 'button'; more.className = 'btn-dark btnk shine';
-      more.style.cssText = 'display:block;margin:22px auto 8px;padding:14px 26px;font-size:16px';
-      grid.insertAdjacentElement('afterend', more);
-      more.addEventListener('click', () => { SHOWN += STEP; renderGrid(); });
+    if (sig !== LAST_SIG) { PAGE = 1; LAST_SIG = sig; }
+    const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+    if (PAGE > pages) PAGE = pages;
+    grid.innerHTML = list.slice((PAGE - 1) * PER_PAGE, PAGE * PER_PAGE).map(cardHTML).join('');
+    let pager = $('#pager');
+    if (!pager) {
+      if (!document.getElementById('pgCss')) {
+        const st = document.createElement('style');
+        st.id = 'pgCss';
+        st.textContent = '#pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin:26px auto 10px;padding:0 16px}' +
+          '.pg-btn{min-width:44px;height:44px;padding:0 12px;border-radius:999px;border:2px solid #141013;background:#fff;color:#141013;font:inherit;font-weight:800;font-size:16px;cursor:pointer}' +
+          '.pg-btn:hover:not([disabled]){background:#FFE3EE}.pg-btn.is-on{background:#FF5C9A;color:#fff;border-color:#FF5C9A}' +
+          '.pg-btn[disabled]{opacity:.35;cursor:default}.pg-dots{font-weight:800;padding:0 2px}' +
+          '.pg-note{flex-basis:100%;text-align:center;font-size:14px;opacity:.7;margin-top:4px}' +
+          '@media (max-width:480px){#pager{gap:5px}.pg-btn{min-width:36px;height:36px;font-size:15px;padding:0 8px}}';
+        document.head.appendChild(st);
+      }
+      pager = document.createElement('nav');
+      pager.id = 'pager';
+      pager.setAttribute('aria-label', 'Chuyển trang');
+      grid.insertAdjacentElement('afterend', pager);
+      pager.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-page]');
+        if (!b || b.disabled) return;
+        PAGE = +b.dataset.page;
+        renderGrid();
+        const top = grid.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      });
     }
-    more.style.display = list.length <= SHOWN ? 'none' : 'block';
-    more.textContent = 'Xem thêm phòng (' + (list.length - Math.min(SHOWN, list.length)) + ' căn nữa)';
+    pager.innerHTML = pagerHTML(PAGE, pages);
     $('#countText').textContent = LIST.length === 0 ? 'Phòng mới đang về' : list.length + ' phòng xinh cho bạn';
     const empty = $('#empty');
     empty.hidden = list.length !== 0;
