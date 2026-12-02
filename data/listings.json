@@ -1,5 +1,265 @@
 [
  {
+  "id": 469,
+  "price": 7900000,
+  "price_max": 7900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Gia",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "2b lê trực bình thạnh\nMã Gia 7tr9\nXe 100k/c\nĐiện 4k\nNc 100k\nDv 200\nTrống sẳn",
+  "images": [
+   "data/img/hd_ae504083faf6763d.jpg",
+   "data/img/hd_944cd9b78ac79027.jpg",
+   "data/img/hd_7c1306e3325280bc.jpg",
+   "data/img/hd_fb264273d94efee3.jpg",
+   "data/img/hd_eb13ae5fdfd189a7.jpg",
+   "data/img/hd_a8bba742d84b282b.jpg",
+   "data/img/hd_302a99f3997f07f9.jpg",
+   "data/img/hd_14bf26bbc333d57f.jpg",
+   "data/img/c82dd77325b130e5.jpg",
+   "data/img/4080295996fffb9e.jpg",
+   "data/img/4494fba4986da2ff.jpg"
+  ],
+  "videos": [],
+  "updated": 1796228118
+ },
+ {
+  "id": 468,
+  "price": 5300000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "gác"
+  ],
+  "description": "Phòng: 108 Giá: 5tr3 trống sẵn\nDuplex phòng 2 cửa số trời ( rộng hơn phòng đăng nhé mn)\nĐ/C: Phan Văn Trị, Bình Thạnh\nĐiện: 3.8k\nNước: 100k\nD.Vụ: 150k\nXe: 100k\n( Thông tin trên hình dưới )\nPhòng có giảm giá mn dẫn khách giúp nhé",
+  "images": [
+   "data/img/hd_fc5347a0e40ca508.jpg",
+   "data/img/hd_684b9707b2fcf73e.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_46d001f23f841a62.mp4",
+    "poster": "data/vid/v_46d001f23f841a62.jpg"
+   }
+  ],
+  "updated": 1796228087
+ },
+ {
+  "id": 467,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lê Lai",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Giá thuê: 8tr\nDiện tích: 40m2\n10/12 bàn giao\nLê Lai Tân Bình",
+  "images": [
+   "data/img/hd_42c15e60c2b94a3c.jpg",
+   "data/img/hd_d7eb8264931220b5.jpg",
+   "data/img/hd_b5e387f3bb8ebbbe.jpg",
+   "data/img/hd_3e67c89d47eaa5da.jpg",
+   "data/img/hd_6b80239ae3be995e.jpg",
+   "data/img/hd_12710297333d2b75.jpg",
+   "data/img/hd_06e4c5a43fa1c388.jpg",
+   "data/img/hd_213f58766d7595ee.jpg",
+   "data/img/0c8cb17fba0e8b88.jpg",
+   "data/img/603d50562e511d8e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796228014
+ },
+ {
+  "id": 466,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Thương",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "tháng 12 em trống sẵn 2 phòng 202 và trệt địa chỉ: nguyễn văn thương Bình thạnh, giá 6tr5, điện 4k, xe\nnhận 1 chiếc miễn phí, nước 120k, phí dịch vụ: 100k/tháng, nhờ mọi người sale giúp e nha",
+  "images": [
+   "data/img/hd_2366723354d5ad83.jpg",
+   "data/img/hd_f286d04f2c2a0ec5.jpg",
+   "data/img/hd_8367efee8242464b.jpg",
+   "data/img/hd_21c3dee89ac26df0.jpg",
+   "data/img/hd_5ff7b3837628b71d.jpg",
+   "data/img/hd_adde23b719018419.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227960
+ },
+ {
+  "id": 465,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Thương",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "nuôi thú cưng",
+   "vân tay"
+  ],
+  "description": "Nguyễn Văn Thương Bình Thạnh\nMẫu phòng studio cửa sổ trời\nMã 201\nGiá: 7.500.000\nsỹ Phí dịch vụ\nĐiện 4k\ntŸ Nước 100k/người\nÂ Dịch vụ 200k/phòng\nXe 150k/ chiếc\nđồTiện ích\nTủ lạnh, bếp từ trang bị sẵn..\nThang bộ, cho nuôi Pet nhỏ\nKhoá vân tay, giờ giấc tự do, ko chung chủ\nMáy nóng lạnh đã lắp sẵn",
+  "images": [
+   "data/img/hd_f247076b9d2b55c9.jpg",
+   "data/img/hd_52c57458d299763e.jpg",
+   "data/img/hd_9df92cbd621e88b0.jpg",
+   "data/img/hd_dc0d0dc07d025191.jpg",
+   "data/img/hd_9b68f2ee942b15bd.jpg",
+   "data/img/hd_5623c2022e21c194.jpg",
+   "data/img/hd_fbf2e756226c65c2.jpg",
+   "data/img/hd_00eea62ba27a5544.jpg",
+   "data/img/ad48c8e7db5a4ccc.jpg",
+   "data/img/352ce1748002c3f2.jpg",
+   "data/img/6e4fb26de9b9118c.jpg",
+   "data/img/7400d9a76f81c27b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227893
+ },
+ {
+  "id": 463,
+  "price": 5300000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": 35.0,
+  "district": "Tân Phú",
+  "ward": null,
+  "street": "Đỗ Bí",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 3/12",
+  "available_date": "2026-12-03",
+  "amenities": [
+   "bếp"
+  ],
+  "description": "Đỗ Bí - Tân Phú : Phòng bancol rộng 35m2\ntế trống phòng 301 ( thang bộ lầu 4)\nGiảm giá 3 tháng đầu Atr9/ tháng, còn lại những tháng sau quay về giá 5tr3\nt'~ Không xe điện, không nuôi cún, k bếp ga, không khách nước ngoài",
+  "images": [
+   "data/img/hd_db9746c8a9f1dde2.jpg",
+   "data/img/hd_7b4a65c1fabe4763.jpg",
+   "data/img/hd_4fa547e1d6d70565.jpg",
+   "data/img/hd_f4e6320bc7a8262e.jpg",
+   "data/img/hd_d5563e0282900172.jpg",
+   "data/img/hd_809618c3aa46b1db.jpg",
+   "data/img/hd_da55fd2897b3060e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227818
+ },
+ {
+  "id": 462,
+  "price": 6300000,
+  "price_max": 6300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Lợi",
+  "street": "Nguyễn Xí",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung"
+  ],
+  "description": "(Xem hình phía trên)\nPhòng 102 - Nguyễn Xí, Phường Bình Lợi Trung Bình Thạnh\nGiá: 6.300.000\nĐiện: 4k\nNước: 100k/ Người\nWifi + máy giặt chung: 100k/ Phòng\nTrống sẵn",
+  "images": [
+   "data/img/hd_8513c9bd6cc7ef8e.jpg",
+   "data/img/hd_5f6631a8535e57e9.jpg",
+   "data/img/hd_d588fb3b67f57254.jpg",
+   "data/img/hd_4567953599b22e75.jpg",
+   "data/img/hd_4fd32305360689b8.jpg",
+   "data/img/hd_e3f3ff12e6b1b6d4.jpg",
+   "data/img/hd_0deb0519939ce274.jpg",
+   "data/img/hd_21eeda2be1f1e43d.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_46a445f3cb893439.mp4",
+    "poster": "data/vid/v_46a445f3cb893439.jpg"
+   }
+  ],
+  "updated": 1796227710
+ },
+ {
   "id": 461,
   "price": 10000000,
   "price_max": 10000000,
