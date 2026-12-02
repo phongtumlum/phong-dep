@@ -1,5 +1,209 @@
 [
  {
+  "id": 461,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "All CĂN HỘ CAO CẤP TRUNG TÂM PHÚ NHUẬN\n3/32 thích quảng đức, phú nhuận\nP301- Lầu 3, ban công, thang bộ, gần trục đường lớn, có công viên siêu thị ngay gần nhà, hẻm oto, vân tay,\nchính chủ, giờ giấc tự do, thoải mái.\nđiện 4k/số, nc 150k/ng, dvu 200k/phòng.\nGiá 10.000.000",
+  "images": [
+   "data/img/hd_d34fcd686b164b81.jpg",
+   "data/img/hd_79a9e3084dc22178.jpg",
+   "data/img/hd_b5e7067b39f09b11.jpg",
+   "data/img/hd_0533d0958d9a5098.jpg",
+   "data/img/hd_abcd47b3840cd7d2.jpg",
+   "data/img/hd_3d9f2151c63dc0ed.jpg",
+   "data/img/hd_dc4497b8da5c2082.jpg",
+   "data/img/hd_439643def49dea85.jpg",
+   "data/img/142bf0326069d81c.jpg",
+   "data/img/86adc10fab69bbba.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227430
+ },
+ {
+  "id": 460,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trương Quyền",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "nuôi thú cưng"
+  ],
+  "description": "Tin nhắn đã được thu hồi\nđầ PHÒNG TRỐNG - MÃ PHÒNG 201 (Lầu 2 thang bộ)\nĐịa chỉ: Trương Quyền Quận 3\nGiá thuê: 12.000.000đ/tháng\nFull nội thất: Máy lạnh, tủ lạnh, lò vi sóng, máy giặt, bếp từ đơn âm, giường m8, tủ quần áo siêu to, tivi, bàn\nlàm việc, bàn ăn, nước nóng lạnh....\nbancol cửa số siêu rộng\nTiện ích tòa nhà\nDién: 4.000d/kWh\nNước: 100.000đ/người\nDịch vụ: 200.000đ/phòng\nGiữ xe 24/7\nCho nuôi thú cưng éð&ẩ\ns Tối đa 3 người ở/phòng\nChính sách cọc và thanh toán\nCọc 1 tháng (tối thiểu 2 triệu)\nSau 3 ngày cần bổ sung đủ cọc\nGiữ phòng tối đa 10 ngày kể từ ngày đặt cọc\nKhi vào ở: thanh toán đủ tiền cọc + tiền nhà từ ngày ở đến hết tháng\nCác tháng tiếp theo thanh toán từ ngày 1-5 hàng tháng",
+  "images": [
+   "data/img/hd_63a063f2581c455d.jpg",
+   "data/img/hd_d1c1254be3281e39.jpg",
+   "data/img/hd_988a713eb2189cc1.jpg",
+   "data/img/hd_6526ff8bf6f59805.jpg",
+   "data/img/hd_e87c9a2e5aad87ca.jpg",
+   "data/img/hd_77922dfc1bb678ca.jpg",
+   "data/img/hd_a2d890437b35476f.jpg",
+   "data/img/hd_eb40e52990acc116.jpg",
+   "data/img/76ff4209b353cb45.jpg",
+   "data/img/2a7d2ba76853f3b1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227356
+ },
+ {
+  "id": 458,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Bis Nguyễn Bỉnh Khiêm",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "Nhờ mấy Em chạy dùm Chị My !\nBis Nguyễn Bỉnh Khiêm, Tân Định Quận 1\nMã Phòng 201 ( Ngủ tách bếp, full ban công, thang bộ )\nbi dù dò dò đổ Trống sẵn\nGiá TItr5\nĐiện 4k - nước người - Dv phòng\nFree 1xe\nThưởng nóng chốt nhanh 5tr ( 12 tháng )",
+  "images": [
+   "data/img/hd_3aa7f480a3d1073c.jpg",
+   "data/img/hd_59b0ebe842b48fd6.jpg",
+   "data/img/hd_189035c775957091.jpg",
+   "data/img/hd_75b90d046b9d4448.jpg",
+   "data/img/hd_d851f138f4bbb81c.jpg",
+   "data/img/hd_7843d69060b2e116.jpg",
+   "data/img/hd_bbc5115ce8e44641.jpg",
+   "data/img/hd_8e9b02d3e3a05286.jpg",
+   "data/img/e917c89dc653d34e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227279
+ },
+ {
+  "id": 457,
+  "price": 13300000,
+  "price_max": 13300000,
+  "price_deal": null,
+  "area": 50.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Ngõ",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "MỞ BÁN LẠI CĂN ĐIỆN BIÊN PHỦ-Q10!! GiÁ GIẢM SÂU Địa chỉ: ngõ\nĐiện Biên Phủ, Quận 10\ntô đỗ cách 50m\nTầng 4 trống ở luôn phòng 403\nGiá : 13,3tr thương lượng\nPhòng Studio bancol\nế~ Diện tích 38m?\nThang máy\nĐỀ Nội thất\nFull đồ : Giường, tủ, điều hòa, nóng lạnh, tủ lạnh, bàn làm việc, tranh ảnh, rèm, máy giặt, tivi, bếp từ, lò vi sóng,\nsofa, bàn trà, đệm 20cm, tủ giày...\nhé Dịch vụ\nĐiện 4k/số,\nNước 35k/khối\nDịch vụ chung: 150k/người\nMiễn phí 2 xe\nWifi 100k/phòng\nẠ Ghi chú\nHợp đồng tối thiểu 10 tháng\nĐóng † cọc †1,5 tháng, nuôi pét cọc 2 tháng\nGiới hạn 2 người ở 2 xe\nNhận xe điện k sạc , xe mới đảm bảo\nNhận người nước ngoài.\nDẫn khách xem phòng 24/24",
+  "images": [
+   "data/img/hd_36a947ba4a517c5b.jpg",
+   "data/img/hd_0e3e3338f3f2513d.jpg",
+   "data/img/hd_2349e78ebe63d219.jpg",
+   "data/img/hd_bf9a2e116b821382.jpg",
+   "data/img/hd_92a3465a620be5c9.jpg",
+   "data/img/hd_a21d8bd87b983f91.jpg",
+   "data/img/hd_f8f9ac5101cabdf4.jpg",
+   "data/img/hd_90a3ee97c150afd7.jpg",
+   "data/img/c2c4a380662ca67c.jpg",
+   "data/img/ca0c67242cfc0f0c.jpg",
+   "data/img/b97976cf63b24249.jpg"
+  ],
+  "videos": [],
+  "updated": 1796227209
+ },
+ {
+  "id": 456,
+  "price": 13500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Viết Chánh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Tin nhắn chưa đọc\nPhạm Viết Chánh Bình Thạnh\n2A : 13.500.000\nĐiện 4.000/kwh\nNước 150.000/người\nDịch vụ 300.000/ tháng\nDọn phòng † lần / tuần\nTrống : Sẵn",
+  "images": [
+   "data/img/hd_b86a9cb8dd0c4171.jpg",
+   "data/img/hd_b9013ea17903cb8d.jpg",
+   "data/img/hd_9eb052d4ca541318.jpg",
+   "data/img/hd_8050e3c476bce4c4.jpg",
+   "data/img/hd_bc031cc8cd7e4d24.jpg",
+   "data/img/hd_5a700c379f48624d.jpg",
+   "data/img/hd_69d4808e5338c254.jpg",
+   "data/img/hd_a08deb45382c0dc8.jpg",
+   "data/img/99ed11f75a12c31a.jpg",
+   "data/img/fd2001ed42f906d8.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_feff7ba54d67c64f.mp4",
+    "poster": "data/vid/v_feff7ba54d67c64f.jpg"
+   }
+  ],
+  "updated": 1796227121
+ },
+ {
   "id": 454,
   "price": 8700000,
   "price_max": 8700000,
@@ -38825,44 +39029,6 @@
   ],
   "videos": [],
   "updated": 1793379600,
-  "src": "kho"
- },
- {
-  "id": 5752,
-  "price": 12000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trương Quyền",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "cửa sổ",
-   "full nội thất",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "chỗ để xe",
-   "nuôi thú cưng"
-  ],
-  "description": "Full nội thất: Máy lạnh, tủ lạnh, lò vi sóng, máy giặt, bếp từ đơn âm, giường m8, tủ quần áo siêu to, tivi, bàn làm việc, bàn ăn, nước nóng lạnh\nBancol cửa sổ siêu rộng\nĐiện: 4.000đ/kWh\nNước: 100.000đ/người\nDịch vụ: 200.000đ/phòng\nGiữ xe 24/7\nCho nuôi thú cưng\nTối đa 3 người ở/phòng\nChính sách cọc và thanh toán: Cọc 1 tháng (tối thiểu 2 triệu), sau 3 ngày cần bổ sung đủ cọc, giữ phòng tối đa 10 ngày kể từ ngày đặt cọc, khi vào ở thanh toán đủ tiền cọc + tiền nhà từ ngày ở đến hết tháng, các tháng tiếp theo thanh toán từ ngày 1–5 hàng tháng",
-  "images": [
-   "data/img/kv_3162472dd0d7850b.jpg",
-   "data/img/kv_ca8708328d3cf3bf.jpg",
-   "data/img/kv_1d7e9c991e489ec4.jpg"
-  ],
-  "videos": [],
-  "updated": 1793356860,
   "src": "kho"
  },
  {
