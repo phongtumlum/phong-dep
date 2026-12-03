@@ -1,5 +1,39 @@
 [
  {
+  "id": 508,
+  "price": 5000000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 12",
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "(261 Chu Văn An - P12 - Bình Thạnh\nPhòng full nội thất 5tr5 fix lẹ 5tr\nĐiện 4/kw, nước 100k/ người\nDv 200k/ phòng\nXe free tối đa 2 chiếc",
+  "images": [
+   "data/img/hd_f2c9f00564f25799.jpg",
+   "data/img/hd_61892f9b444ecc7f.jpg",
+   "data/img/hd_a102943dbd2f760c.jpg",
+   "data/img/hd_17170f31c73f258c.jpg",
+   "data/img/hd_af0caf1f381db540.jpg",
+   "data/img/hd_bc605d57bf64540e.jpg",
+   "data/img/hd_94c933d0ccb1eefb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796310722
+ },
+ {
   "id": 507,
   "price": 2800000,
   "price_max": 2800000,
