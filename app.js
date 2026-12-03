@@ -40,7 +40,7 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* trình duyệt chặn lưu: bỏ qua */ } }
   };
   const S = {
-    district: 'Tất cả', ward: 'Tất cả', kind: 'Tất cả', layout: 'Tất cả', lift: 'Tất cả', avail: 'Tất cả',
+    districts: [], ward: 'Tất cả', kind: 'Tất cả', layout: 'Tất cả', lift: 'Tất cả', avail: 'Tất cả',
     minPrice: null, maxPrice: null, amen: new Set(), onlySaved: false,
     saved: new Set(store.get('px_saved', []))
   };
@@ -133,10 +133,24 @@
   }
 
   function renderFilters() {
-    chips($('#fDistrict'), districtChips(), S.district, (v) => { S.district = v; S.ward = 'Tất cả'; renderAll(); });
+    // chọn được nhiều quận cùng lúc: bấm quận để bật/tắt, "Tất cả" = bỏ chọn hết
+    const dBox = $('#fDistrict');
+    dBox.innerHTML = districtChips().map((o) => {
+      const on = o === 'Tất cả' ? S.districts.length === 0 : S.districts.indexOf(o) >= 0;
+      return '<button class="chip btnk" type="button" aria-pressed="' + on + '" data-v="' + esc(o) + '">' + esc(o) + '</button>';
+    }).join('');
+    dBox.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+      const v = b.dataset.v;
+      if (v === 'Tất cả') S.districts = [];
+      else if (S.districts.indexOf(v) >= 0) S.districts = S.districts.filter((x) => x !== v);
+      else S.districts = S.districts.concat(v);
+      S.ward = 'Tất cả';
+      renderAll();
+    }));
     const wardGroup = $('#wardGroup');
-    if (S.district !== 'Tất cả' && S.district !== OTHER) {
-      const wards = Array.from(new Set(LIST.filter((l) => l.district === S.district).map((l) => l.ward).filter(Boolean)))
+    const one = S.districts.length === 1 ? S.districts[0] : null;   // phường chỉ hiện khi chọn đúng 1 quận
+    if (one && one !== OTHER) {
+      const wards = Array.from(new Set(LIST.filter((l) => l.district === one).map((l) => l.ward).filter(Boolean)))
         .sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }));
       wardGroup.hidden = wards.length === 0;
       chips($('#fWard'), ['Tất cả'].concat(wards), S.ward, (v) => { S.ward = v; renderAll(); });
@@ -150,7 +164,7 @@
 
   function filtered() {
     return LIST.filter((l) =>
-      (S.district === 'Tất cả' || (S.district === OTHER ? !isMain(l.district) : l.district === S.district)) &&
+      (S.districts.length === 0 || S.districts.some((d) => (d === OTHER ? !isMain(l.district) : l.district === d))) &&
       (S.ward === 'Tất cả' || l.ward === S.ward) &&
       (S.kind === 'Tất cả' || l.kind === S.kind) &&
       (S.layout === 'Tất cả' || (l.layouts || [l.layout]).indexOf(S.layout) >= 0) &&
@@ -247,7 +261,7 @@
   function renderGrid() {
     const list = filtered();
     const grid = $('#grid');
-    const sig = list.length + '|' + list.slice(0, 5).map((l) => l.id).join(',') + '|' + JSON.stringify([S.district, S.ward, S.kind, S.layout, S.lift, S.avail, S.minPrice, S.maxPrice, S.onlySaved]);
+    const sig = list.length + '|' + list.slice(0, 5).map((l) => l.id).join(',') + '|' + JSON.stringify([S.districts, S.ward, S.kind, S.layout, S.lift, S.avail, S.minPrice, S.maxPrice, S.onlySaved]);
     if (sig !== LAST_SIG) { PAGE = 1; LAST_SIG = sig; }
     const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
     if (PAGE > pages) PAGE = pages;
@@ -470,7 +484,7 @@
     bindViewer();
     bindGift();
     $('#reset').addEventListener('click', () => {
-      Object.assign(S, { district: 'Tất cả', ward: 'Tất cả', kind: 'Tất cả', layout: 'Tất cả', minPrice: null, maxPrice: null, onlySaved: false });
+      Object.assign(S, { districts: [], ward: 'Tất cả', kind: 'Tất cả', layout: 'Tất cả', minPrice: null, maxPrice: null, onlySaved: false });
       S.amen.clear();
       $('#priceMin').value = ''; $('#priceMax').value = '';
       showPriceErr();
