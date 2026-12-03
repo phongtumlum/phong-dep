@@ -1,5 +1,92 @@
 [
  {
+  "id": 511,
+  "price": 5300000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": 100.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Đăng Lưu",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác",
+   "full nội thất",
+   "chỗ để xe",
+   "nuôi thú cưng"
+  ],
+  "description": "Phan Đăng Lưu Bình Thạnh\nDự án mới\nDuplex full nội thất 5tr3\nCòn 2 phòng\nDỰ ÁN Ung Văn Khiêm - Thạnh Mỹ Tây\ngồm TI căn 1 trệt 1 lầu giá từ 6tr5 đến 10tr\nfull nội thất.\nĐiện 4k,\nNước 100k/người đối với sinh viên hoặc nước 30k/khối đối với người đi làm\nPhí Dịch vụ 200k/phòng\nKhông cho nuôi thú cưng\nPhòng nhỏ nhận 2 người; phòng lớn 3-4 người;\nMỗi phòng 1 xe máy free; xe thêm gửi bãi xe công cộng gần nhà (cách nhà tầm 100m)\nœnØGn nGn.nGn nØG@n n@nnö@a",
+  "images": [
+   "data/img/hd_2dedb62dcfa76954.jpg",
+   "data/img/hd_d67e4217303f1c49.jpg",
+   "data/img/hd_354eb9ac342d0067.jpg",
+   "data/img/hd_01e0671f72c73cd6.jpg",
+   "data/img/hd_a7aab339a320ae40.jpg",
+   "data/img/hd_a80f793f03dd5ccc.jpg",
+   "data/img/hd_a879d88458a47c8c.jpg",
+   "data/img/hd_253c9142cf8588c3.jpg",
+   "data/img/6297ddf3f35199ff.jpg",
+   "data/img/9787dc6d5d97a035.jpg",
+   "data/img/56e1f54d1819ffe6.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_557cccc5fc052972.mp4",
+    "poster": "data/vid/v_557cccc5fc052972.jpg"
+   }
+  ],
+  "updated": 1796310966
+ },
+ {
+  "id": 510,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "277 XVNT Bình Thạnh\nThang máy\nP101, 303 - 4tr5\nĐiện 4k\nNước 150k\nPdv 200k\nXe 100k",
+  "images": [
+   "data/img/hd_29c92e5da735c3e7.jpg",
+   "data/img/hd_52905b1f0240b209.jpg",
+   "data/img/hd_c25ad56dfee05179.jpg",
+   "data/img/hd_6545af88f42d0d95.jpg",
+   "data/img/hd_55607a5da239c7be.jpg",
+   "data/img/hd_5394f0423347aedd.jpg",
+   "data/img/hd_3bc50fe29e0a2bf3.jpg",
+   "data/img/hd_4bb55a29cfa1045e.jpg",
+   "data/img/b69e298e7b674f64.jpg",
+   "data/img/e691c7b55cd060f1.jpg",
+   "data/img/a2d30b84b870ff40.jpg",
+   "data/img/cc5390911759b2c4.jpg",
+   "data/img/556407be3d496a02.jpg",
+   "data/img/14085b1ef01aa6e8.jpg",
+   "data/img/02bf21cd68f366aa.jpg",
+   "data/img/31a866c41042feb6.jpg"
+  ],
+  "videos": [],
+  "updated": 1796310899
+ },
+ {
   "id": 508,
   "price": 5000000,
   "price_max": 5500000,
