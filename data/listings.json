@@ -1,5 +1,77 @@
 [
  {
+  "id": 544,
+  "price": 12500000,
+  "price_max": 12500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Hòa Hảo",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "12tr5 3PN Hòa Hảo Q10\nMã căn hộ: T10101P301",
+  "images": [
+   "data/img/hd_fc7ea27a01b04e32.jpg",
+   "data/img/hd_072ef12ac8949719.jpg",
+   "data/img/hd_57d62ac7e062a400.jpg",
+   "data/img/hd_01d33217b7f91ff8.jpg",
+   "data/img/hd_1233a8e811b1897b.jpg",
+   "data/img/hd_e8742ed7bfd01687.jpg",
+   "data/img/hd_038dd9472b95cf3c.jpg",
+   "data/img/21b12aee5a4edc08.jpg",
+   "data/img/526bc9faf1e1f122.jpg",
+   "data/img/4e37dcdc3700a8c0.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313822
+ },
+ {
+  "id": 543,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Nguyễn Đình Chiểu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "9tr5 2PN Nguyễn Đình Chiểu Q3 gần Q10, Q5\nLưu ý: Lầu 4 thang bộ\nMã căn hộ: T03185",
+  "images": [
+   "data/img/hd_5a604fe9924f7109.jpg",
+   "data/img/hd_56d82a37f5df4399.jpg",
+   "data/img/hd_c3a4aa61bc43c38c.jpg",
+   "data/img/hd_729959224aed9709.jpg",
+   "data/img/hd_1ac3ecef8b43fe25.jpg",
+   "data/img/hd_517ff0c680cec546.jpg",
+   "data/img/hd_ca2f4ee005f48092.jpg",
+   "data/img/hd_547457b87e4f62bb.jpg",
+   "data/img/8ddd3ae57e236965.jpg",
+   "data/img/10a62a03ddb049b4.jpg",
+   "data/img/ca735d2ab859baae.jpg",
+   "data/img/ac1432217ec56b49.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313758
+ },
+ {
   "id": 541,
   "price": 8500000,
   "price_max": 8500000,
