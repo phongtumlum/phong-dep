@@ -1,5 +1,43 @@
 [
  {
+  "id": 554,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "gác",
+   "chỗ để xe",
+   "bảo vệ"
+  ],
+  "description": "52 trần bình trọng bình thạnh\nDuplex ban công sau 6tr5\nMáy giặt riêng, tivi\nThang máy hầm xe bảo vệ",
+  "images": [
+   "data/img/533214baff02f687.jpg",
+   "data/img/88cd559e88557cba.jpg",
+   "data/img/f9cf1ba84ce506e3.jpg",
+   "data/img/hd_9023605f573b28f0.jpg",
+   "data/img/hd_de65dfea1655db12.jpg",
+   "data/img/hd_80cf27d0ef55a73e.jpg",
+   "data/img/hd_85b9099201bd8c43.jpg"
+  ],
+  "videos": [],
+  "updated": 1796339754
+ },
+ {
   "id": 552,
   "price": 5500000,
   "price_max": 5500000,
