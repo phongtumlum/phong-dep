@@ -1,5 +1,140 @@
 [
  {
+  "id": 518,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": 35.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Cu Lao",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Dia chi:Cu Lao, Phudng Cau Kiéu.\nMã phòng 301- 9tr- 35m2- Full nội thất. Dạng 2PN +Bếp hoặc 1PN+Phòng Khách + Bếp. Tầng 3 thang bộ\nNgày trống: Trống Sẵn\nMáy giặt Riêng\nNhận khách 1-2 xe Free",
+  "images": [
+   "data/img/hd_e56e911004aa1ba7.jpg",
+   "data/img/hd_4b1402c6ed48cf3a.jpg",
+   "data/img/hd_f4f603db910981eb.jpg",
+   "data/img/hd_5a95f6bae9fb514d.jpg",
+   "data/img/hd_a8a15ae18feb2430.jpg",
+   "data/img/hd_be41a93244787928.jpg",
+   "data/img/hd_da645668abf78b3f.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_384b44e164b632ba.mp4",
+    "poster": "data/vid/v_384b44e164b632ba.jpg"
+   }
+  ],
+  "updated": 1796311747
+ },
+ {
+  "id": 517,
+  "price": 8800000,
+  "price_max": 12000000,
+  "price_deal": 7900000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Lợi",
+  "street": "Nguyễn Văn Đậu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Nguyễn Văn Đậu, P. Bình Lợi Trung\nTầng 1: ĐANG TRỐNG phòng 2pn, cửa sổ\nKi }X( 8tr8 giảm elõ khách chốt từ ngày 03-06/12 còn 7tr9 3$\nĐầu tháng †1- 12 trống 2 phòng ngủ 1 phòng khách cao cấp full Nội Thất\n1WC\nNguyên tầng Lầu 1\nNgay 31/32 ung văn khiêm p25 Bình Thạnh\nGiá 12tr giá giảm Titr\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k /phòng\nFree 2 xe tụ tụ N",
+  "images": [
+   "data/img/hd_f9191c403dbf9871.jpg",
+   "data/img/hd_fe92742d580f87f1.jpg",
+   "data/img/hd_54c01cfec95b5033.jpg",
+   "data/img/hd_93734c8b165c0db6.jpg",
+   "data/img/hd_e0094e9feb96e2af.jpg",
+   "data/img/hd_9845dc1e89545263.jpg",
+   "data/img/hd_da3badf02ac55b68.jpg",
+   "data/img/hd_af37d541f235d9b1.jpg",
+   "data/img/d4f49df143d0d701.jpg",
+   "data/img/5f7da9135525589a.jpg",
+   "data/img/c1a7e00db33a56e9.jpg",
+   "data/img/89c1721f06f862b1.jpg",
+   "data/img/4d9972a20844824f.jpg",
+   "data/img/1037b48fa89561db.jpg",
+   "data/img/c0de5aaba43e99f8.jpg",
+   "data/img/f69bec38a1337f36.jpg",
+   "data/img/0587d8b7d44c57cf.jpg",
+   "data/img/aa5a964407e4818b.jpg",
+   "data/img/a0c022559d461cb8.jpg",
+   "data/img/b1349a09cc00d285.jpg"
+  ],
+  "videos": [],
+  "updated": 1796311669
+ },
+ {
+  "id": 515,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Túy",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "tủ lạnh"
+  ],
+  "description": "Bùi Đình Túy Bình Thạnh\nTin nhắn chưa đọc\nCòn duy nhất mã căn hộ 2 PN riêng\nMã 302 full NT : 2 giường, 2 tủ , 2 ML, tủ lạnh Chốt 8Tr5 ở liền\nNhận 2 xe\nTại 157 Nguyễn Giá Trí, P Thạnh Mỹ Tây",
+  "images": [
+   "data/img/hd_458700b5dfbcc41b.jpg",
+   "data/img/hd_83ea92c0ee1f4fb4.jpg",
+   "data/img/hd_d547c37ea5518f4a.jpg",
+   "data/img/hd_3d249d6b3e5258d4.jpg",
+   "data/img/hd_65f08131c1a33eb8.jpg",
+   "data/img/hd_6813f8c5cad1d8fa.jpg",
+   "data/img/hd_cdf1ed4c7e8c3ed5.jpg",
+   "data/img/hd_737e25cd01b81063.jpg",
+   "data/img/48e553198b5646f8.jpg",
+   "data/img/d80d8096ebd846aa.jpg",
+   "data/img/42afb96f818a237b.jpg",
+   "data/img/47f02a63aeb2af61.jpg",
+   "data/img/64e0daa7cd86f6be.jpg",
+   "data/img/877f17e7793a4a6d.jpg",
+   "data/img/2ccdebc9205352fc.jpg",
+   "data/img/72662c53f29f47a8.jpg",
+   "data/img/25e50c3c93d46c8d.jpg",
+   "data/img/1fc3d820a788f19a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796311588
+ },
+ {
   "id": 514,
   "price": 5200000,
   "price_max": 5200000,
