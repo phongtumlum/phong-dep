@@ -1,5 +1,189 @@
 [
  {
+  "id": 528,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": 5300000,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Trần Nhân Tôn",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "TRẦN NHÂN TÔN, QUẬN 10\nGiá: 5Tr5 ( giảm còn 5Tr3 cho 6th đầu )\nSTUDIO, Full NT\nĐANG TRỐNG: M2\n3Ý THƯỞNG NÓNG 500K",
+  "images": [
+   "data/img/hd_05a9e031e1819add.jpg",
+   "data/img/hd_3d14a6eff12dec2b.jpg",
+   "data/img/hd_35c8602f890f1053.jpg",
+   "data/img/hd_97dbb38ba47a7396.jpg",
+   "data/img/hd_759d7e0cc7d7061a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312693
+ },
+ {
+  "id": 527,
+  "price": 4600000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Thành Thái",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "gác",
+   "full nội thất"
+  ],
+  "description": "THÀNH THÁI, QUẬN 10\nGiá: 5tr( giảm còn 4tr6 cho 6th đầu )\ncst, Full nội thất, KTL\nĐANG TRỐNG: 404\n3Ý THƯỞNG NÓNG 500K\nTHÀNH THÁI, QUẬN 10\nGiá: 5tr2 ( giảm còn 4tr8 cho 6th đầu )\nGác, cst, Full nội thất\nTRỐNG: 304\n3Ý THƯỞNG NÓNG 500K",
+  "images": [
+   "data/img/hd_a05dc23765c4a12c.jpg",
+   "data/img/hd_05d5be271ee2db0c.jpg",
+   "data/img/hd_d2924ededa75687a.jpg",
+   "data/img/hd_65eb0e6a03523ea2.jpg",
+   "data/img/hd_0c9c42a2b35a386e.jpg",
+   "data/img/hd_4bb09049a9e764b7.jpg",
+   "data/img/hd_e13840dd628fd0eb.jpg",
+   "data/img/hd_78493812eb943411.jpg",
+   "data/img/646324f1e1db7760.jpg",
+   "data/img/f7104df5915b220f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312622
+ },
+ {
+  "id": 526,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nguyễn Trọng Tuyển",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "SALE SALE SALE SALE GẤP\nTrống : Phòng 301 (thang bộ)\nNguyễn Trọng Tuyển, Phú Nhuận\nFull NT, phòng mới\nƯu tiên 1xe\nĐiện 4k - Nước 100/người\nPhí dv : 150k/ 1 phòng\nGiá: 6tr sale cọc 1 tháng",
+  "images": [
+   "data/img/hd_c34cf6ff9fe1089d.jpg",
+   "data/img/hd_353ca4354b9d1d7c.jpg",
+   "data/img/hd_6eb922296155b244.jpg",
+   "data/img/hd_b891759e2089cfbe.jpg",
+   "data/img/hd_18256b8085a2f72a.jpg",
+   "data/img/hd_39b0cb5fbdfd6691.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312571
+ },
+ {
+  "id": 525,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trống",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Tin nhắn chưa đọc\nÀ TRỐNG ( Vui lòng hẹn trước)\nẾ› Đc: Võ Văn Tân, Quận 3\nse Mã phòng P301- full nội thất, máy giặt riêng, thang bộ.\nGiá phòng 6TR\ntế Free 2 xe ( KO NHẬN XE ĐIỆN)\nĐiện 4k\nNước 100k/ng\nDv phòng",
+  "images": [
+   "data/img/hd_4e75fe0b237a3615.jpg",
+   "data/img/hd_0998baa64f247309.jpg",
+   "data/img/hd_8bbba167799d23e9.jpg",
+   "data/img/hd_c789149ea411b35b.jpg",
+   "data/img/hd_faf7c73cbc4ff799.jpg",
+   "data/img/hd_ebbeba12bcb9e3b3.jpg",
+   "data/img/hd_383e1a7f9b13acce.jpg",
+   "data/img/hd_70a2d8e4812388bb.jpg",
+   "data/img/a8862067a0b0bc73.jpg",
+   "data/img/84643bf14452753b.jpg",
+   "data/img/5b0d1bb8a37f75bd.jpg",
+   "data/img/dd4adc7304a966b6.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312507
+ },
+ {
+  "id": 524,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường 7",
+  "street": "Phan Tây Hồ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "SALE GẤP!! MỚI RA PHÒNG\n($) NHÀ Phan Tây Hồ, phường 7 quận Phú Nhuận cũ (gần cây xăng Phan Xích Long)\ntế~ 5tr8 - Mã 101, bancol, full nt, bếp, wc khép kín, giặt sấy chung, nước nóng lạnh NLMT, nước 150k/người, điện\n4k, phí quản lý 150k/người, ƯU TIEN 1 XE, có fix cho khách thiện chí",
+  "images": [
+   "data/img/hd_67efabec4ff05300.jpg",
+   "data/img/hd_1e82a26a7553181f.jpg",
+   "data/img/hd_0756d246f510e438.jpg",
+   "data/img/hd_790daec2b789f61b.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_e4657aa8ea915b5c.mp4",
+    "poster": "data/vid/v_e4657aa8ea915b5c.jpg"
+   }
+  ],
+  "updated": 1796312462
+ },
+ {
   "id": 523,
   "price": 7500000,
   "price_max": 7500000,
@@ -35961,40 +36145,6 @@
   ],
   "videos": [],
   "updated": 1793964420,
-  "src": "kho"
- },
- {
-  "id": 6275,
-  "price": 5800000,
-  "price_max": 6500000,
-  "price_deal": null,
-  "area": null,
-  "district": "Phú Nhuận",
-  "ward": null,
-  "street": "Phan Tây Hồ",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "cửa sổ",
-   "full nội thất"
-  ],
-  "description": "202 (thang máy) và 2 cửa sổ\nFull nội thất (máy giặt riêng, wifi riêng, tivi netflix)",
-  "images": [
-   "data/img/kv_9d86e9638e5d81cb.jpg",
-   "data/img/kv_1e7412a37d9b20c5.jpg",
-   "data/img/kv_bf7be5f1d2a5696f.jpg"
-  ],
-  "videos": [],
-  "updated": 1793964360,
   "src": "kho"
  },
  {
