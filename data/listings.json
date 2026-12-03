@@ -1,5 +1,45 @@
 [
  {
+  "id": 536,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 22",
+  "street": "Nguyễn Hữu Cảnh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Địa chỉ: Nguyễn Hữu Cảnh, P22, Bình Thạnh\nGiá: 12.000.000\nMã phòng: P102\nThang bộ\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nFree 2 xe",
+  "images": [
+   "data/img/hd_0fcfce5307cd85c8.jpg",
+   "data/img/hd_f27288f7d6b7d026.jpg",
+   "data/img/hd_3116a0aa1cee14fb.jpg",
+   "data/img/hd_7859c6be3f7f7603.jpg",
+   "data/img/hd_58a0963ef9887e3c.jpg",
+   "data/img/hd_51c079d4366588ae.jpg",
+   "data/img/hd_abd57754a86c9cc6.jpg",
+   "data/img/hd_e7c5b9a398a2368b.jpg",
+   "data/img/55a69d648f89a242.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_eaaf66895f0ad158.mp4",
+    "poster": "data/vid/v_eaaf66895f0ad158.jpg"
+   }
+  ],
+  "updated": 1796313356
+ },
+ {
   "id": 535,
   "price": 8000000,
   "price_max": 8000000,
