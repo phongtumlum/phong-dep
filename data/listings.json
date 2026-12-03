@@ -1,5 +1,141 @@
 [
  {
+  "id": 541,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": "căn hộ dịch vụ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "vân tay"
+  ],
+  "description": "KHAI TRƯƠNG CĂN HỘ DỊCH VỤ MỚI 100%\nĐịa chỉ : Xô Viết Nghệ Tĩnh , Bình Thạnh\n8.500.000\nĐiện 4k, nước 100k / người\nDV 200k / phòng, Free 2 xe\nNhà thang máy, ra vào cửa vân tay\nFull nội thất, máy giặc riêng",
+  "images": [
+   "data/img/hd_f166757d71e0b1b0.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313651
+ },
+ {
+  "id": 540,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 26",
+  "street": "Quốc Lộ 13",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Địa chỉ: Quốc lộ 13, P26, Bình Thạnh\nMã phòng: P202 + P302 (trống sẵn)\nGiá: 8.000.0000\nThang máy full nt máy giặt riêng\nĐiện 4k\nNước 150k/người\nPhí dịch vụ 200k/phòng\nFree 4 xe\nP202 + P302 1PN ban công 8tr",
+  "images": [
+   "data/img/hd_6c49d3caf317a8f0.jpg",
+   "data/img/hd_8f9c03e8a6af8ae1.jpg",
+   "data/img/hd_4731401d0393a82e.jpg",
+   "data/img/hd_cec503cee7eb16ea.jpg",
+   "data/img/hd_a81bbf65483c94d6.jpg",
+   "data/img/hd_18698b64bd3cb3e7.jpg",
+   "data/img/hd_7ce5611d380bdd81.jpg",
+   "data/img/hd_37c04329395fe2a2.jpg",
+   "data/img/12aa53502febd369.jpg",
+   "data/img/6e2963e332f631f7.jpg",
+   "data/img/31f52d4826748ba0.jpg",
+   "data/img/3d27bab2276da6fd.jpg",
+   "data/img/fde802c3547efc9a.jpg",
+   "data/img/6e762c9e180dbed1.jpg",
+   "data/img/519274666742185e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313590
+ },
+ {
+  "id": 539,
+  "price": 4500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": null,
+  "street": "Cọc",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nhà NGuyễn Thái Sơn, gò vấp\n4.500.000 - 5.500.000\nAIll thưởng nóng 300k\nNước: 100k / 1người\nĐiện : 4K\nlàPDV : 100k/phòng ( Free Xe )",
+  "images": [
+   "data/img/hd_6a2a1e4727a6473f.jpg",
+   "data/img/hd_7c0c41ded5028170.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313566
+ },
+ {
+  "id": 538,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 2",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Mã: 102-BAN CÔNG\nNhà: đường số 19, an khánh Quận 2\nGiá: 7,200,000đ\nĐiện: 4k/Khw, Nước: 100k/1ng, Dv chung: 150k/Phòng.\nTình Trạng : trống sẵn\nAIl nhờ cả nhà đầy sale giúp mình nha , cảm ơn cả nhà @`@`",
+  "images": [
+   "data/img/hd_2a713b71359bf4d3.jpg",
+   "data/img/hd_8eedaf9d4a787d05.jpg",
+   "data/img/hd_2c570f1e51ce156d.jpg",
+   "data/img/hd_1352c42cf3d34728.jpg",
+   "data/img/hd_182256aaa8279db4.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313523
+ },
+ {
   "id": 536,
   "price": 12000000,
   "price_max": 12000000,
@@ -1343,38 +1479,6 @@
   ],
   "videos": [],
   "updated": 1796289540,
-  "src": "kho"
- },
- {
-  "id": 5486,
-  "price": 8000000,
-  "price_max": 11300000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Quốc Lộ 13",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất"
-  ],
-  "description": "Mã phòng: P202 + P302 (trống sẵn)\nThang máy full nt máy giặt riêng\nĐiện 4k\nNước 150k/người\nPhí dịch vụ 200k/phòng\nFree 4 xe",
-  "images": [
-   "data/img/kv_47cad4018f1302c8.jpg",
-   "data/img/kv_4ce0f7d3cb2a964e.jpg",
-   "data/img/kv_ae045e981fa8439b.jpg"
-  ],
-  "videos": [],
-  "updated": 1796289420,
   "src": "kho"
  },
  {
