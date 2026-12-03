@@ -1,5 +1,214 @@
 [
  {
+  "id": 535,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 8",
+  "ward": null,
+  "street": "Xóm Củi",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "P.301 (IPN + BC): 8.000.000đ (trống sẵn)",
+  "images": [
+   "data/img/hd_df456dca920b12ce.jpg",
+   "data/img/hd_33c1ca5890d13b66.jpg",
+   "data/img/hd_da23df163d74c0c6.jpg",
+   "data/img/hd_960496ac80de1c12.jpg",
+   "data/img/hd_d057918280775822.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313222
+ },
+ {
+  "id": 534,
+  "price": 9200000,
+  "price_max": 9200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Nguyễn Trãi",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "AIl P101 nhà 214b/b5 bis Nguyễn Trãi, Q1 VỊP. Nội thất như hình nhé\nGiá 9tr2 check ở ngay (phí dv: điện 4.192, nước 100k/ng, dvc 200k) free 1 xe.",
+  "images": [
+   "data/img/hd_dfba4c715d9d7d22.jpg",
+   "data/img/hd_b1d2cb88effeb049.jpg",
+   "data/img/hd_109624c08adeec53.jpg",
+   "data/img/hd_bc6569179cd10dc5.jpg",
+   "data/img/hd_ba0c6d4f835adc5f.jpg",
+   "data/img/hd_645fef33f10bdffb.jpg",
+   "data/img/hd_05dab9cef13d3d05.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313149
+ },
+ {
+  "id": 533,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường 11",
+  "street": "Th",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "chỗ để xe"
+  ],
+  "description": "Tin nhắn đã được thu hồi\nCĂN HỘ SUPPER DUPLEX - BAN CÔNG Q10\nĐường 3/2, P11, Quận 10 (Gần Nhà Hát Hòa Bình)\nMã 202: £ế- 9Tr\nGiá Dịch Vụ\nĐiện: 4.3k/kwh\nDịch vụ: 200k/căn hộ (người 3+100k)\nNước: 100k/ người\nGiữ xe: Free\nFree: máy giặt, wifi, rác, vệ sinh không gian chung\nKHÔNG PET, KHÔNG XE ĐIỆN\nMã search: 202D3/2",
+  "images": [
+   "data/img/hd_0198c1e302206c4e.jpg",
+   "data/img/hd_943698ff04276480.jpg",
+   "data/img/hd_e21e1ce6a9f70f1c.jpg",
+   "data/img/hd_e4ce73752d72ffc6.jpg",
+   "data/img/hd_57e7b580465d2ac6.jpg",
+   "data/img/hd_26996d86853dbe22.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_4ffa975e60a201e7.mp4",
+    "poster": "data/vid/v_4ffa975e60a201e7.jpg"
+   }
+  ],
+  "updated": 1796313067
+ },
+ {
+  "id": 532,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường 17",
+  "street": "Phan Đình Phùng",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "full nội thất"
+  ],
+  "description": "Dang trống có bancong\nPhan Đình Phùng p17 Phú Nhuận\nNước 100k/ng\nPhí dv :150k/phòng\nĐiện 4k/kwh\nCó gác, full nt\nP202\nFull nt có bancong. Ưu tiên khách 1-2 xe\nGiá : 6tr5",
+  "images": [
+   "data/img/hd_111ebd5b69a89a3c.jpg",
+   "data/img/hd_5da2aabd2d12336e.jpg",
+   "data/img/hd_2783b6b2d1f8370e.jpg",
+   "data/img/hd_1bffa705b933518b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796313030
+ },
+ {
+  "id": 531,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Văn Đang",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "bếp"
+  ],
+  "description": "Trần Văn Đang Quận 3\nT205 ban công( có gác): 6.800.000\nHợp đồng đến 30/6/2027\nĐầu tháng 1 có thể ở\nNội thất: Tủ quần áo, nệm, kệ bếp, nước nóng NLMT, máy giặt, máy sấy chung, ra vào vâng tay\nCọc 1,5tháng\nĐiện 4k\nNước 100k/n\nXe miễn phí: 2\nDịch vụ: 200k/p\nDẫn khách từ 9-12h trưa\n(trước 30p hẹn khách ở phòng)",
+  "images": [
+   "data/img/hd_5271eca5c829a61c.jpg",
+   "data/img/hd_b862005236ae8f69.jpg",
+   "data/img/hd_0afabf8f80064f87.jpg",
+   "data/img/hd_c4849d5832ac6bb0.jpg",
+   "data/img/hd_1e3a789fbdf1af96.jpg",
+   "data/img/hd_442171f8c04b7632.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312975
+ },
+ {
+  "id": 530,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường 12",
+  "street": "Thưởng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/12",
+  "available_date": "2026-12-01",
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "3È Thưởng nóng: 500.000 3Ý\nđường 3/2, Phường 12, Quận 10\nGiá thuê: 6tr5/tháng\nĐầy đủ nội thất, tivi...\nMáy giặt riêng trong phòng\nRa vào vân tay\nFree chỗ để xe, oto vào tận nơi\nv Phòng trống ngày 01/12",
+  "images": [
+   "data/img/hd_b1fd02ac26519d52.jpg",
+   "data/img/hd_19f5c966569d6630.jpg",
+   "data/img/hd_42e786b6966f42f1.jpg",
+   "data/img/hd_85a9e5841f8a1902.jpg",
+   "data/img/hd_3b9351423666a469.jpg",
+   "data/img/hd_74c7dff7ed74546c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796312920
+ },
+ {
   "id": 528,
   "price": 5500000,
   "price_max": 5500000,
@@ -59852,36 +60061,6 @@
   ],
   "videos": [],
   "updated": 1791692940,
-  "src": "kho"
- },
- {
-  "id": 5006,
-  "price": 9200000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 1",
-  "ward": null,
-  "street": "Nguyễn Trãi",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Nội thất như hình ngoại trừ tivi\nPhí dịch vụ: điện 4.192, nước 100k/ng, dvc 200k\nFree 1 xe",
-  "images": [
-   "data/img/kv_4982e4122825af22.jpg",
-   "data/img/kv_ac119e49315bde56.jpg",
-   "data/img/kv_f7c093c53f9f1dfd.jpg"
-  ],
-  "videos": [],
-  "updated": 1791692880,
   "src": "kho"
  },
  {
