@@ -1,5 +1,118 @@
 [
  {
+  "id": 566,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 12",
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 17/12",
+  "available_date": "2026-12-17",
+  "amenities": [],
+  "description": "P.201 (1IPN + BC): 9.500.000đ (Trống từ 17/12)",
+  "images": [
+   "data/img/hd_99c79ba7a62ae5e5.jpg",
+   "data/img/hd_54f4c1fce8a0857e.jpg",
+   "data/img/hd_11beac2ab8d32521.jpg",
+   "data/img/hd_61927229c5042a69.jpg",
+   "data/img/hd_dc0cb9bc05f69e24.jpg",
+   "data/img/hd_253d2e28a3ad9023.jpg",
+   "data/img/hd_dcf33073fcbff0d6.jpg",
+   "data/img/hd_271556e9cd771085.jpg",
+   "data/img/a34f28e974bf0655.jpg",
+   "data/img/1e61c61cc64991f8.jpg",
+   "data/img/23d5f23de1db6819.jpg",
+   "data/img/1820e02dbc7cd421.jpg",
+   "data/img/fa5d1a61717ab886.jpg",
+   "data/img/18c45c7fe3654a4a.jpg",
+   "data/img/6cbe1086ade6ccc6.jpg"
+  ],
+  "videos": [],
+  "updated": 1796341058
+ },
+ {
+  "id": 565,
+  "price": 9600000,
+  "price_max": 9600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lê",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Lê văn sỹ Quận 3\nPhòng 201 giá 9,6 triệu ban công rộng",
+  "images": [
+   "data/img/hd_e702fc10bfaf06d8.jpg",
+   "data/img/hd_7bbce0669fcdcd1a.jpg",
+   "data/img/hd_1ef83db498a74ee2.jpg",
+   "data/img/hd_799023b73fb2701a.jpg",
+   "data/img/hd_f3b0b15446f15173.jpg",
+   "data/img/hd_b50e290a6082e0f5.jpg",
+   "data/img/hd_0d0cea7ada83c971.jpg"
+  ],
+  "videos": [],
+  "updated": 1796340996
+ },
+ {
+  "id": 564,
+  "price": 11500000,
+  "price_max": 11500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 9",
+  "street": "Nguyễn Thị Nhỏ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 10/1",
+  "available_date": "2027-01-10",
+  "amenities": [],
+  "description": "trống lại ( không xem phòng trước được )\nMã 08 : 11.500.000\nNhà có Thang Máy\nNguyễn Thị Nhỏ, P9, Tân Bình - ngay Lý Thường Kiệt, Lữ Gia\n( Đối diện Lữ Gia Plaza, Nhà thi đấu Phú Thọ)\nẾB› Chính sách\nDién 4.000d\nNước 150k/người\nDịch vụ 200k/phòng\nECọc 1,5tháng, HĐ 6- 12 tháng",
+  "images": [
+   "data/img/hd_5a16b877fc76dd35.jpg",
+   "data/img/hd_06d0fb938887438d.jpg",
+   "data/img/hd_f36648dd6c7d0336.jpg",
+   "data/img/hd_0019f930e66b477e.jpg",
+   "data/img/hd_093bbf9fafbb2784.jpg",
+   "data/img/hd_df4d32aaebde3f32.jpg",
+   "data/img/hd_02f1d3857eb8782e.jpg",
+   "data/img/hd_5676ebdb7e524f9b.jpg",
+   "data/img/da1d424b88f317d9.jpg",
+   "data/img/048292232e61ec80.jpg",
+   "data/img/4b60a8304d8ec5ad.jpg"
+  ],
+  "videos": [],
+  "updated": 1796340926
+ },
+ {
   "id": 562,
   "price": 6800000,
   "price_max": 6800000,
@@ -2028,35 +2141,6 @@
   ],
   "videos": [],
   "updated": 1796289780,
-  "src": "kho"
- },
- {
-  "id": 6331,
-  "price": 11500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Nguyễn Thị Nhỏ",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Nhà có Thang Máy\nĐiện 4.000đ\nNước 150k/người\nDịch vụ 200k/phòng\nCọc 1,5 tháng, HĐ 6-12 tháng",
-  "images": [
-   "data/img/kv_bc9c1d54439a6095.jpg",
-   "data/img/kv_9fce81940b96bd1d.jpg",
-   "data/img/kv_85d832441a2db7c2.jpg"
-  ],
-  "videos": [],
-  "updated": 1796289540,
   "src": "kho"
  },
  {
@@ -58501,41 +58585,6 @@
   ],
   "videos": [],
   "updated": 1791707520,
-  "src": "kho"
- },
- {
-  "id": 5672,
-  "price": 9700000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Lê Van Sỹ",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp"
-  ],
-  "description": "Máy giặt riêng\nCó sân sau\nFull nội thất: máy lạnh, nệm, 2 tủ đồ, bộ bàn, kệ tivi, kệ bếp, tủ lạnh, nước nóng\nDịch vụ điện: 4K/kWh\nPhí dịch vụ: 200k/phòng\nNước máy: 100K/người\nXe máy: 150k/xe\nĐặt cọc: HĐ 6 tháng cọc 1 tháng, 12 tháng cọc 1.5 tháng\nXem phòng 24/7",
-  "images": [
-   "data/img/kv_82cb0827fb5550b7.jpg",
-   "data/img/kv_9b00aecdfa375d98.jpg",
-   "data/img/kv_8db74e33bfd57f94.jpg"
-  ],
-  "videos": [],
-  "updated": 1791707460,
   "src": "kho"
  },
  {
