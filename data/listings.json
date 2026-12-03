@@ -1,5 +1,126 @@
 [
  {
+  "id": 514,
+  "price": 5200000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "Bình Lợi. Bình Thạnh\n203 giá 5tr2 . Trống sẵn\nMáy lanh. Tủ bếp. Tủ âm tường\nDién 4.000\nNước 100k/nguoi\nDịch vụ 200/phong\nBan công, bếp ngoài ban công",
+  "images": [
+   "data/img/hd_36e85bb76d941c67.jpg",
+   "data/img/hd_40d6b9db7ff539f8.jpg",
+   "data/img/hd_d3d17f72e50f7f0a.jpg",
+   "data/img/hd_069a4666217ed7a5.jpg",
+   "data/img/hd_c26251f69efd1111.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_bef0fe4b0924f81d.mp4",
+    "poster": "data/vid/v_bef0fe4b0924f81d.jpg"
+   }
+  ],
+  "updated": 1796311328
+ },
+ {
+  "id": 513,
+  "price": 4700000,
+  "price_max": 4700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thùy Trâm",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 5/1",
+  "available_date": "2027-01-05",
+  "amenities": [
+   "máy giặt chung",
+   "máy lạnh",
+   "bếp",
+   "wc riêng",
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "Địa chỉ: Đặng Thùy Trâm, Bình Thạnh\nN'205: 4tr7 (TRỐNG, đã có thể dẫn khách)\nChi tiết\nLầu 1, thang bộ\nTủ bếp, máy lạnh, wc riêng, bancol\nLưu ý: Những đồ còn lại dùng để decor\nChi phí\nĐiện: 4k/kw\nNước: 100k/người\nPhí dịch vụ chung: 200k/phòng\nXe: 120k/chiếc\nToà nhà có bảo vệ, máy giặt chung\nGiờ giấc tự do",
+  "images": [
+   "data/img/hd_fd0dac23dd94c2a3.jpg",
+   "data/img/hd_c1fb9bce425f252e.jpg",
+   "data/img/hd_f166f21da58967a2.jpg",
+   "data/img/hd_d3dcf241c96051fc.jpg",
+   "data/img/hd_e48fad3df271935a.jpg",
+   "data/img/hd_60dd5dfa7c86f932.jpg",
+   "data/img/hd_26a72c50eb6c6eec.jpg"
+  ],
+  "videos": [],
+  "updated": 1796311264
+ },
+ {
+  "id": 512,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Thạnh Mỹ",
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "34 Phan Đăng Lưu Bình Thạnh\n1/12 ở äc\nĐịa chỉ: Điện Biên Phủ ,Phường Thạnh Mỹ Tây Bình Thạnh ( Thông hẽm Nguyễn Gia Trí )\nGiá : 5tr5\nĐiện 4k\nNước 150k/người\nPhí dịch vụ 200k/phòng\nXe free\nGiặt sấy free\nMã phòng: 302\nNgày trống: Trống sẵn",
+  "images": [
+   "data/img/hd_b34d1fac0601e2e5.jpg",
+   "data/img/hd_c5d3b4e6085d0562.jpg",
+   "data/img/hd_82356899be63f4c1.jpg",
+   "data/img/hd_18ee4f9e189477bd.jpg",
+   "data/img/hd_7469981d01b1c107.jpg",
+   "data/img/hd_823c4fc5ce073024.jpg",
+   "data/img/hd_1c505358975ca285.jpg",
+   "data/img/hd_eb02513160b58788.jpg",
+   "data/img/79ca8556f5e79503.jpg",
+   "data/img/fc573cdfa8b06c6e.jpg",
+   "data/img/cf53e52871a5dcb0.jpg",
+   "data/img/acc2656d15db844b.jpg",
+   "data/img/dec3d43eb05d2937.jpg",
+   "data/img/d2f3b4d0b1ae0ef5.jpg",
+   "data/img/896ecfda0b97ba9c.jpg",
+   "data/img/bc90ce1ad1a2effc.jpg",
+   "data/img/8cb0f7464b4d71eb.jpg",
+   "data/img/4bcf85064624e897.jpg",
+   "data/img/7bfd834a54610101.jpg"
+  ],
+  "videos": [],
+  "updated": 1796311200
+ },
+ {
   "id": 511,
   "price": 5300000,
   "price_max": 10000000,
@@ -22687,36 +22808,6 @@
   ],
   "videos": [],
   "updated": 1795338720,
-  "src": "kho"
- },
- {
-  "id": 5208,
-  "price": 5200000,
-  "price_max": 6000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bình Lợi",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Khách nhượng phòng 203\nỞ được ngay từ 1/12",
-  "images": [
-   "data/img/kv_079618a2514181b7.jpg",
-   "data/img/kv_504e4e998bd31488.jpg",
-   "data/img/kv_4a1139ba0342d140.jpg"
-  ],
-  "videos": [],
-  "updated": 1795338600,
   "src": "kho"
  },
  {
