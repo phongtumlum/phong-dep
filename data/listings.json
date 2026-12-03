@@ -1,5 +1,212 @@
 [
  {
+  "id": 562,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr8 ban công lớn\n1PN tách bếp\nFull nội thất\nXô Viết Nghệ Tĩnh",
+  "images": [
+   "data/img/hd_de706017b7744d9a.jpg",
+   "data/img/hd_c1294474b5b3a2d1.jpg",
+   "data/img/hd_c9667454db5142b8.jpg",
+   "data/img/hd_f5d06a5edd632463.jpg",
+   "data/img/hd_ca60b969531f5695.jpg",
+   "data/img/hd_433954135ccb8faa.jpg",
+   "data/img/hd_12ccab9281d6cde4.jpg",
+   "data/img/hd_b10ff5faee7c9b93.jpg",
+   "data/img/ff1a3eb6ee9a12a8.jpg",
+   "data/img/6919ec8c88a72e70.jpg",
+   "data/img/8f18a97000c1f382.jpg",
+   "data/img/d811bcd731fe0b79.jpg",
+   "data/img/17b87bceb63b49d6.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_49989961db7e5eb0.mp4",
+    "poster": "data/vid/v_49989961db7e5eb0.jpg"
+   }
+  ],
+  "updated": 1796340575
+ },
+ {
+  "id": 561,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Trần Bình Trọng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "9tr ban công\n1PN tách bếp\nThang máy\nFull nội thất\nTrần Bình Trọng",
+  "images": [
+   "data/img/hd_25c1428b4227d745.jpg",
+   "data/img/hd_f7fbb144aa2aedd0.jpg",
+   "data/img/hd_a9b3a50437b71ab2.jpg",
+   "data/img/hd_7058a4d16b6cb402.jpg",
+   "data/img/hd_541e7f3bf07bd4d5.jpg",
+   "data/img/hd_35b8d9018127c704.jpg",
+   "data/img/hd_f5ab3d6840d96caa.jpg",
+   "data/img/hd_7813985b99519dca.jpg"
+  ],
+  "videos": [],
+  "updated": 1796340500
+ },
+ {
+  "id": 560,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "7tr ban công\n1PN tách bếp\nFull nội thất\nBình Lợi",
+  "images": [
+   "data/img/hd_51e5cd0e08cabfff.jpg",
+   "data/img/hd_9889a3df10794eaf.jpg",
+   "data/img/hd_e200088db9157bf3.jpg",
+   "data/img/hd_f89c0bf3c6d09bca.jpg",
+   "data/img/hd_11c4e6e20206c4db.jpg",
+   "data/img/hd_7f9db84d338bcf34.jpg",
+   "data/img/hd_81f74bb02944928b.jpg",
+   "data/img/hd_d2a80fa695d691d7.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_709bfff825d8de3c.mp4",
+    "poster": "data/vid/v_709bfff825d8de3c.jpg"
+   }
+  ],
+  "updated": 1796340414
+ },
+ {
+  "id": 559,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Định Bộ Lĩnh",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "7tr ban công\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nPhòng mới\nĐịnh Bộ Lĩnh",
+  "images": [
+   "data/img/hd_f216c2dd4e1e5352.jpg",
+   "data/img/hd_de6944203bd6dbb6.jpg",
+   "data/img/hd_dbbb4c9993e71660.jpg",
+   "data/img/hd_3b665814694903fe.jpg",
+   "data/img/hd_5b3e55be0b69c341.jpg",
+   "data/img/hd_9dee5c0379c95a34.jpg",
+   "data/img/hd_fba9f401f3bf9b55.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_454a100b64bbde8e.mp4",
+    "poster": "data/vid/v_454a100b64bbde8e.jpg"
+   }
+  ],
+  "updated": 1796340334
+ },
+ {
+  "id": 558,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Khánh - Apex Saigon Living\n7tr2 trệt\n1PN tách bếp\nFull nội thất\nĐiện Biên Phủ\n15/12 trống",
+  "images": [
+   "data/img/hd_88161e021d87d74d.jpg",
+   "data/img/hd_7a040f8dd8931810.jpg",
+   "data/img/hd_8a85fe06b16e8877.jpg",
+   "data/img/hd_e336fa0856fcf5fb.jpg",
+   "data/img/hd_01fc2d54128ba8fe.jpg",
+   "data/img/hd_2ff6c09ace8209a8.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_0cea05b45ebd98d9.mp4",
+    "poster": "data/vid/v_0cea05b45ebd98d9.jpg"
+   }
+  ],
+  "updated": 1796340250
+ },
+ {
   "id": 554,
   "price": 6500000,
   "price_max": 6500000,
@@ -3389,41 +3596,6 @@
   ],
   "videos": [],
   "updated": 1796285400,
-  "src": "kho"
- },
- {
-  "id": 5207,
-  "price": 7000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bình Lợi",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "cửa sổ",
-   "full nội thất",
-   "tủ lạnh"
-  ],
-  "description": "Mã trệt sau cửa sổ\nĐiện: 4k\nNước: 100k\nPhí dịch vụ: 200k\nXe: 100k\nCọc 1.5 tháng\nFull nội thất, máy giặt riêng, máy hút mùi, tủ lạnh v.v",
-  "images": [
-   "data/img/kv_434078f11b608148.jpg",
-   "data/img/kv_4c6a8c3c732db531.jpg",
-   "data/img/kv_c22cd386f2ba7645.jpg"
-  ],
-  "videos": [],
-  "updated": 1796285100,
   "src": "kho"
  },
  {
@@ -30356,39 +30528,6 @@
   ],
   "videos": [],
   "updated": 1794539640,
-  "src": "kho"
- },
- {
-  "id": 5572,
-  "price": 6700000,
-  "price_max": 7000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Xô Viết Nghệ Tĩnh",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "bếp",
-   "chỗ để xe"
-  ],
-  "description": "Điện: 3.5K/kWh\nNước: 100K/người\nPhí dịch vụ: 200K/phòng (Giặt sấy)\nChỗ để xe máy: 100K/xe (gửi kế bên nhà siêu rộng)\nKhông nhận khách nước ngoài\nKhông nhận xe điện\nKhông sử dụng bếp gas\nNhận Pet loại nhỏ có cam kết. Ko nhận Pet Bự",
-  "images": [
-   "data/img/kv_a5c456b63ed2057e.jpg",
-   "data/img/kv_e585b41f41976ec2.jpg",
-   "data/img/kv_925bd82a0364151a.jpg"
-  ],
-  "videos": [],
-  "updated": 1794539580,
   "src": "kho"
  },
  {
