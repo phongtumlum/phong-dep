@@ -1,5 +1,136 @@
 [
  {
+  "id": 583,
+  "price": 5300000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "Nhà mới địa chỉ\n96 nguyễn văn thương\nGiá 5tr3 phòng rộng có tủ đồ giường tủ bếp ban công riênh",
+  "images": [
+   "data/img/hd_1639fab062175b67.jpg",
+   "data/img/hd_36ecf87a41a97612.jpg",
+   "data/img/hd_a257b7a4a532cb12.jpg",
+   "data/img/hd_9fc080c715a9387d.jpg",
+   "data/img/hd_69d969bf4159769f.jpg",
+   "data/img/hd_ad765609b8a00df1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397745
+ },
+ {
+  "id": 582,
+  "price": 6200000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": "Thang",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác",
+   "chỗ để xe"
+  ],
+  "description": "TRỐNG PHÒNG 305 ( lầu Thang máy)\nDạng phòng : duplex cửa sổ sáng\nGiá 6tr2\nToà nhà hầm xe thang maáy\nđiện 4k nước 100k/n dv :200k/p free 1 xe\nD/c : nguyễn văn thương (D1) phường 25 bình thạnh",
+  "images": [
+   "data/img/a4e221dababc884b.jpg",
+   "data/img/3f5b70ab7351b36a.jpg",
+   "data/img/2f71522647301758.jpg",
+   "data/img/hd_08b4b622255f79f8.jpg",
+   "data/img/hd_81411fcb97ff270f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397601
+ },
+ {
+  "id": 581,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": "Thang",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác"
+  ],
+  "description": "Trống sẵn pHÒNG 103 ( lầu Thang bộ)\nDạng phòng : duplex cửa sổ\nGiá 5tr5\nđiện 4k nước 100k/n dv :200k/p free 2 xe\nD/c : 71 nguyễn văn thương (D1) phường 25 bình thạnh",
+  "images": [
+   "data/img/9f8f12407b3dbc38.jpg",
+   "data/img/a0735cd5c0a91307.jpg",
+   "data/img/51b77bdbdc7b81c5.jpg",
+   "data/img/469ef8b61f1c6225.jpg",
+   "data/img/ee3115eacc60b120.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397394
+ },
+ {
+  "id": 580,
+  "price": 5200000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": null,
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Trống sẵn pHÒNG 003\nDạng phòng : studio cửa sổ\nGiá : 5tr2\nđiện 4k nước 100k/n dv :200k/p free 2 xe\nD/c : nguyễn văn thương (D1) phường 25 bình thạnh",
+  "images": [
+   "data/img/28914ad24e797c89.jpg",
+   "data/img/b64d793c1e982ac4.jpg",
+   "data/img/1f5f85e17f529085.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397270
+ },
+ {
   "id": 579,
   "price": 3600000,
   "price_max": 4200000,
