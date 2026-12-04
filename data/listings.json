@@ -1,5 +1,46 @@
 [
  {
+  "id": 603,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Đường Thành Thái",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Tin nhắn chưa đọc\nNgọc Duy Vnest\nĐịa chỉ đường Thành Thái Q10\nGiá 9,5 triệu em nhed\nNguyên lầu 2 ngủ , nhờ mọi người chạy sale giùm mình nha",
+  "images": [
+   "data/img/hd_0ba431dd0ed37c29.jpg",
+   "data/img/hd_2e7e23cbd3c4533c.jpg",
+   "data/img/hd_028d18f446b463a2.jpg",
+   "data/img/hd_cec8a026e18224e5.jpg",
+   "data/img/hd_ecde7e482ee7e94e.jpg",
+   "data/img/hd_214e88d831e6e8f7.jpg",
+   "data/img/hd_281eec2494d3a737.jpg",
+   "data/img/hd_ed9893d8d572d4bf.jpg",
+   "data/img/e41b704fd1373f54.jpg",
+   "data/img/404e2d28bf5c7b4a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_f14f51f4c711b07a.mp4",
+    "poster": "data/vid/v_f14f51f4c711b07a.jpg"
+   }
+  ],
+  "updated": 1796399502
+ },
+ {
   "id": 602,
   "price": 7500000,
   "price_max": 7500000,
