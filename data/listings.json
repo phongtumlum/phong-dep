@@ -1,5 +1,110 @@
 [
  {
+  "id": 586,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": 6600000,
+  "area": 25.0,
+  "district": "Bình Thạnh",
+  "ward": "Phường 11",
+  "street": "Nguyễn Văn Đậu",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "Nguyễn Văn Đậu P11 Bình Thạnh\n2. Tiện ích\nDiện tích phòng 20-25m2 có gác lửng rộng thoáng mát wifi đây đủ\nTrang thiết bị trong phòng: máy lạnh, ban công, toilet , máy giặt, máy nước nóng, 2 tủ, 1 bàn làm việc + 2 ghế,\n2 giường, 1 bếp + 1 tủ bếp ( riêng biệt toàn bộ )\n4. Giá phòng\nƯu Đãi giá thuê 7triệu giảm còn 6tr6/tháng.\nNuGc 100k/ngudi / Dién 4.000 D/Kwh.\nPhí Dịch vụ : 100k / người\nFree 1xe",
+  "images": [
+   "data/img/hd_20272e3a290570d3.jpg",
+   "data/img/hd_bada0191c98f2643.jpg",
+   "data/img/hd_1368d291062c144d.jpg",
+   "data/img/hd_08d900c8c1c1f40a.jpg",
+   "data/img/hd_04b285f4a1442c31.jpg",
+   "data/img/hd_bc7e4c8662ff8370.jpg",
+   "data/img/hd_f186aba79755a872.jpg",
+   "data/img/hd_08b4b622255f79f8.jpg",
+   "data/img/0b0ef012c30eb7bb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398045
+ },
+ {
+  "id": 585,
+  "price": 6700000,
+  "price_max": 6700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Thương",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "6tr7 cửa số\nThang máy\nFull nội thất\nNguyễn Văn Thương Bình Thạnh",
+  "images": [
+   "data/img/hd_e3975acde9394248.jpg",
+   "data/img/hd_05c327a249314c4c.jpg",
+   "data/img/hd_696cd5135bb254b5.jpg",
+   "data/img/hd_022d9c6cae562908.jpg",
+   "data/img/hd_d1f6c93f02baed14.jpg",
+   "data/img/hd_5f6fb6c0f2282099.jpg",
+   "data/img/hd_59fe04004032111f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397982
+ },
+ {
+  "id": 584,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ"
+  ],
+  "description": "DỰ ÁN MỚI\nNƠ TRANG LONG BÌNH THẠNH\nTỪ 5tr5/phòng\nTuỳ ban công hay cửa sổ\nThang máy hàm xe",
+  "images": [
+   "data/img/hd_694542ad9110b015.jpg",
+   "data/img/hd_12dc1f11cfed48a2.jpg",
+   "data/img/hd_9c1ac5aad926ef48.jpg",
+   "data/img/hd_465cce5489927d75.jpg"
+  ],
+  "videos": [],
+  "updated": 1796397950
+ },
+ {
   "id": 583,
   "price": 5300000,
   "price_max": 5300000,
@@ -27148,38 +27253,6 @@
   "src": "kho"
  },
  {
-  "id": 5415,
-  "price": 7000000,
-  "price_max": 10000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Văn Đậu",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "nuôi thú cưng"
-  ],
-  "description": "Điện: 4k\nNước: 100K/ 1 người\nPhí Dịch Vụ : phòng\nXe : 150k/ 1chiếc\nCho nuôi pet ( có cam kết )",
-  "images": [
-   "data/img/kv_50f4186b617aefd5.jpg",
-   "data/img/kv_e56fb94af784f8ea.jpg",
-   "data/img/kv_ff5ccf2f12edb3fc.jpg"
-  ],
-  "videos": [],
-  "updated": 1795146000,
-  "src": "kho"
- },
- {
   "id": 6144,
   "price": 6500000,
   "price_max": null,
@@ -33022,38 +33095,6 @@
   ],
   "videos": [],
   "updated": 1794280860,
-  "src": "kho"
- },
- {
-  "id": 5417,
-  "price": 7000000,
-  "price_max": 13800000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Văn Đậu",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công",
-   "bảo vệ"
-  ],
-  "description": "Ban công sân vườn\nLầu 5 thang máy\nĐiện 4k\nNước 150k/1ng\nXe 150k/1xe\nPhí dịch vụ 100k/1ph\nCó bảo vệ\n30.11 trống (xem phòng từ 16h-18h)",
-  "images": [
-   "data/img/kv_6065be2857f792fc.jpg",
-   "data/img/kv_74b0266143ee45da.jpg",
-   "data/img/kv_e1b42760a035d6a8.jpg"
-  ],
-  "videos": [],
-  "updated": 1794280800,
   "src": "kho"
  },
  {
