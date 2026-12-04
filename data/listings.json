@@ -1,5 +1,49 @@
 [
  {
+  "id": 602,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lý Thường Kiệt",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống cuối tháng 12",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "chỗ để xe"
+  ],
+  "description": "Tin nhắn chưa đọc\nHải Đăng Vnest\nLý Thường Kiệt, Quận 10\nTrống mã 302 giá 7.500.000 ban công\nCuối tháng 12 trống\nToà nhà thang máy, có hầm xe\nĐiện 4.000/kwh\nNước 100.000đ/người\nXe miễn phí\nDịch vụ 170.000đ/phòng\nCọc 1 tháng",
+  "images": [
+   "data/img/hd_ebaa6cff625a287c.jpg",
+   "data/img/hd_5f91f9a5340a523c.jpg",
+   "data/img/hd_73e1b312628a81d3.jpg",
+   "data/img/hd_89d08c5b7ad23483.jpg",
+   "data/img/hd_0e26571acfe35409.jpg",
+   "data/img/hd_fc6016c511e92f62.jpg",
+   "data/img/hd_f3e1acafe927fe09.jpg",
+   "data/img/hd_9e9b75d194f1a69b.jpg",
+   "data/img/57f97f91cf0b31f9.jpg",
+   "data/img/7d9559982834ce09.jpg",
+   "data/img/acc40fe438ae48e2.jpg",
+   "data/img/db6838f2260f0d18.jpg",
+   "data/img/531310fdf737a62c.jpg",
+   "data/img/90fb63914e48be66.jpg",
+   "data/img/f006675f9903fa76.jpg"
+  ],
+  "videos": [],
+  "updated": 1796399348
+ },
+ {
   "id": 601,
   "price": 6000000,
   "price_max": 6000000,
@@ -48556,42 +48600,6 @@
   ],
   "videos": [],
   "updated": 1793275080,
-  "src": "kho"
- },
- {
-  "id": 5997,
-  "price": 7500000,
-  "price_max": 8800000,
-  "price_deal": null,
-  "area": 39.0,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Lý Thường Kiệt",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": "Trống 1/12",
-  "available_date": "2026-12-01",
-  "amenities": [
-   "máy giặt riêng",
-   "tủ lạnh",
-   "bếp",
-   "chỗ để xe",
-   "vân tay"
-  ],
-  "description": "Lầu 8\nThang máy\nHầm để xe rộng rãi, free 2 xe\nMáy giặt riêng\nWiFi\nGiường tủ quần áo\nTủ lạnh\nTi vi\nTủ bếp\nMáy hút mùi\nBàn ghế\nMáy nước nóng\nCửa cuốn vân tay\nCửa phòng thẻ từ\nDiện tích 39m2\nTrống lại ngày 01/12/2026",
-  "images": [
-   "data/img/kv_393f4f68c2eb4843.jpg",
-   "data/img/kv_6fbad845194840f9.jpg",
-   "data/img/kv_2b12e9b86fad7424.jpg"
-  ],
-  "videos": [],
-  "updated": 1793274960,
   "src": "kho"
  },
  {
