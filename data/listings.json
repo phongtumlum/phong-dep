@@ -1,5 +1,97 @@
 [
  {
+  "id": 599,
+  "price": 9900000,
+  "price_max": 9900000,
+  "price_deal": null,
+  "area": 60.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Hoàng Hoa Thám",
+  "type": "căn hộ",
+  "layout": "2PN / 3PN",
+  "layouts": [
+   "2PN",
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "Mã phòng: L1.01 (Lầu 1)\nÑỂ) Giá phòng: 9tr9 - Diện tích: 60m2 (Full tầng)\nLà) Ban công, phòng khách, phòng bếp, phòng ngủ, phòng thay đồ, máy giặt riêng,...full nội thất đầy đủ công\nnăng (Nuôi pet (có cam kết), *ko xe điện)\nĐiện 4k, xe 100k/ng, nước 100k/ng, dv: 200k/p\nTình trạng: trống sẵn\nlì Đ/c: Hoàng Hoa Thám, Phú Nhuận",
+  "images": [
+   "data/img/hd_d4f5b9fa31b51805.jpg",
+   "data/img/hd_8b6887fff538381e.jpg",
+   "data/img/hd_d4ff89a0ce05131a.jpg",
+   "data/img/hd_f25bbf8fb535f789.jpg",
+   "data/img/hd_f4d2523c0804915e.jpg",
+   "data/img/hd_0fc32056bee15578.jpg",
+   "data/img/hd_5fc8487510c605a0.jpg",
+   "data/img/hd_0de5743227a52331.jpg",
+   "data/img/0caaf1b8c546f119.jpg",
+   "data/img/ead9807b236c52fc.jpg",
+   "data/img/c90753ec705ab414.jpg",
+   "data/img/3aad84adaa8b4cd9.jpg",
+   "data/img/ab2c493e8ac233db.jpg",
+   "data/img/28a451b8c828e536.jpg",
+   "data/img/7ea63018560425f2.jpg",
+   "data/img/bd599600a75108ae.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_5b231eebb689af53.mp4",
+    "poster": "data/vid/v_5b231eebb689af53.jpg"
+   }
+  ],
+  "updated": 1796398944
+ },
+ {
+  "id": 598,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "CTV SALE CĂN HỘ BÌNH THẠNH\nNguyễn Xí Bình Thạnh\ncòn đang trống 1 phòng 2pn 2wc 1 bếp 1 phòng giặt sấy full nội thất giá 12tr\nTin nhắn chưa đọc",
+  "images": [
+   "data/img/hd_800331d43bb55b1d.jpg",
+   "data/img/hd_74b3832bd35d6bc5.jpg",
+   "data/img/hd_51b906c8d4f4fd90.jpg",
+   "data/img/hd_8a191e4b675fa965.jpg",
+   "data/img/hd_0b9f0955842cee0f.jpg",
+   "data/img/hd_dba2117997dc8d2b.jpg",
+   "data/img/hd_f07180dbb1daffda.jpg",
+   "data/img/3275048fb4f2cb62.jpg",
+   "data/img/7a8d2975fbec32a0.jpg",
+   "data/img/8f2a4def1706dbfa.jpg",
+   "data/img/7b6f258a05f7c495.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398882
+ },
+ {
   "id": 597,
   "price": 3900000,
   "price_max": 5300000,
