@@ -1,5 +1,48 @@
 [
  {
+  "id": 617,
+  "price": 6650000,
+  "price_max": 6650000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Gia Trí",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Nguyễn Gia Trí, Bình Thạnh\nDạng: 1PN, cửa sổ\nTầng 3,mặt trước, Full NT + máy giặt riêng, cửa số thoáng\nGiá: 6tr650",
+  "images": [
+   "data/img/hd_955de19c426cf9bb.jpg",
+   "data/img/hd_3d6645033e1b0d71.jpg",
+   "data/img/hd_0218eb5bc9ba5820.jpg",
+   "data/img/hd_bd6f29f9f1804eb5.jpg",
+   "data/img/hd_078c5be59bca56f2.jpg",
+   "data/img/hd_86aeb32e79293641.jpg",
+   "data/img/hd_dc6568d941048744.jpg",
+   "data/img/hd_2dba56c63bed8172.jpg",
+   "data/img/66598f8bcee173d3.jpg",
+   "data/img/1d7b71c404c31c68.jpg",
+   "data/img/d8e740a6581806e4.jpg",
+   "data/img/ae17a2cc892403b5.jpg",
+   "data/img/2aa50d807109194d.jpg",
+   "data/img/0da28889a61bc404.jpg"
+  ],
+  "videos": [],
+  "updated": 1796425598
+ },
+ {
   "id": 614,
   "price": 4000000,
   "price_max": 4200000,
@@ -8578,11 +8621,10 @@
   ],
   "description": "DỰ ÁN MỚI\nQuốc Lộ 13, Bình\nThạnh\nDuplex ban công 40m2\n8tr5 nha",
   "images": [
-   "data/img/9f99eb8b8304edf8.jpg",
-   "data/img/0aadb60dda8e6f90.jpg",
-   "data/img/16a5b891a7dd2743.jpg",
-   "data/img/b3ad586e2fc08722.jpg",
-   "data/img/620beeabb2566bc0.jpg",
+   "data/img/hd_db9cb0de635e3454.jpg",
+   "data/img/hd_f1c1965eadd929b8.jpg",
+   "data/img/hd_6ed94f6fbf550410.jpg",
+   "data/img/hd_f6850301e7419298.jpg",
    "data/img/3bd4eafbb74456cb.jpg",
    "data/img/7f96c62f3a6df93f.jpg",
    "data/img/e0091b1f209bcfaa.jpg",
@@ -8591,7 +8633,12 @@
    "data/img/80d77f89c8fcf8b2.jpg",
    "data/img/0dbe0927d744b75b.jpg"
   ],
-  "videos": [],
+  "videos": [
+   {
+    "src": "data/vid/v_59aabc1c5ce50d6d.mp4",
+    "poster": "data/vid/v_59aabc1c5ce50d6d.jpg"
+   }
+  ],
   "updated": 1796223910
  },
  {
