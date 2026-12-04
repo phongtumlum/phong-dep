@@ -1,5 +1,216 @@
 [
  {
+  "id": 612,
+  "price": 15000000,
+  "price_max": 16500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 4",
+  "ward": null,
+  "street": "Hoàng Diệu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "15tr - 16tr5 2PN Hoàng Diệu Q4 gần Q5, Q†1\nthang máy\nMã căn hộ: T04030201",
+  "images": [
+   "data/img/hd_30a013b4f40900ca.jpg",
+   "data/img/hd_34aabc4586addcf6.jpg",
+   "data/img/hd_ebe095d93a8ecd54.jpg",
+   "data/img/hd_36beb8370a42ec9e.jpg",
+   "data/img/hd_17c35be6a85d6845.jpg",
+   "data/img/hd_c6d7ddd31347b1c1.jpg",
+   "data/img/hd_6c4bd2e75cc71ded.jpg",
+   "data/img/hd_b98b72f054731d3e.jpg",
+   "data/img/42af0d5f3f09e9a4.jpg",
+   "data/img/e464c283d11e32f9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400626
+ },
+ {
+  "id": 611,
+  "price": 12500000,
+  "price_max": 13800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 0",
+  "ward": null,
+  "street": "Lý Thường Kiệt",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 6/12",
+  "available_date": "2026-12-06",
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "12tr5 - 13tr8 2PN Lý Thường Kiệt gần Q10\nthang máy - máy giặt riêng\nTrống 6/12\nMã căn hộ: T21174102A",
+  "images": [
+   "data/img/hd_83aa39972b9ff744.jpg",
+   "data/img/hd_89ca121d22222259.jpg",
+   "data/img/hd_75637f925bb3f0da.jpg",
+   "data/img/hd_a21c3f0e34c123c8.jpg",
+   "data/img/hd_862258c90cb297c5.jpg",
+   "data/img/hd_9fe763a25c03457b.jpg",
+   "data/img/1757fb49e5c41765.jpg",
+   "data/img/2f58c153e34600f7.jpg",
+   "data/img/8cb165f83a9dddfe.jpg",
+   "data/img/f35c1a6e20b6a8ad.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400554
+ },
+ {
+  "id": 608,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 0",
+  "ward": null,
+  "street": "Ba Tháng Hai",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "7tr5 2PN Lê Đại Hành gần Ba Tháng Hai Q10\nban công\nTrống sẵn\nMã căn hộ: T11072207",
+  "images": [
+   "data/img/hd_17e9ef6195576e3e.jpg",
+   "data/img/hd_bf3380bebcdf32ad.jpg",
+   "data/img/hd_bc71e95525ec04b3.jpg",
+   "data/img/hd_2b2c5a543f6d7928.jpg",
+   "data/img/hd_59d5e6c84bc4a23c.jpg",
+   "data/img/hd_bf7a3e6324099831.jpg",
+   "data/img/hd_f9334aec1ea8a972.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400339
+ },
+ {
+  "id": 607,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Bà Hạt",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "8tr 2PN Bà Hạt Q10\nban công\nMã căn hộ: T10316P202",
+  "images": [
+   "data/img/hd_ad702f3365c89919.jpg",
+   "data/img/hd_e36db858140162bc.jpg",
+   "data/img/hd_f8208632b3d18e38.jpg",
+   "data/img/hd_2bfcacabfc77a8d4.jpg",
+   "data/img/hd_41bd89e4c16129cf.jpg",
+   "data/img/hd_e28024a90d86254b.jpg",
+   "data/img/hd_ba784cd09df1c6f0.jpg",
+   "data/img/hd_6aeb78882b6b8142.jpg",
+   "data/img/8dc481b169c3bc05.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400264
+ },
+ {
+  "id": 606,
+  "price": 17000000,
+  "price_max": 17000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trường Sa",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "17tr 2PN Trường Sa Q3 gần Q10\nthang máy\nMã căn hộ: T03162201A",
+  "images": [
+   "data/img/hd_f8b3f64b5b7f0d13.jpg",
+   "data/img/hd_ac04b2c5fafa41de.jpg",
+   "data/img/hd_8e1fe31ef68928af.jpg",
+   "data/img/hd_67d4f6d489c0444f.jpg",
+   "data/img/hd_4fe1d881088b8306.jpg",
+   "data/img/hd_d07e315f554dceaf.jpg",
+   "data/img/hd_8c19c6082dd18e67.jpg",
+   "data/img/hd_c7c45fe3ddfa5b1f.jpg",
+   "data/img/7159687dc076b3d9.jpg",
+   "data/img/d010936becc90b45.jpg",
+   "data/img/7dc69391fad6ae66.jpg",
+   "data/img/534513756a84070a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400197
+ },
+ {
+  "id": 605,
+  "price": 17500000,
+  "price_max": 17500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trường Sa",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "17tr5 2PN Trường Sa Q3 gần Q10\nthang máy\nMã căn hộ: T03162F",
+  "images": [
+   "data/img/hd_7bd29ea3db6f8bb0.jpg",
+   "data/img/hd_c749bab3a5133e6c.jpg",
+   "data/img/hd_6f0f851efdad1579.jpg",
+   "data/img/hd_0783523c678a37b1.jpg",
+   "data/img/hd_e763aa1444b3d9c5.jpg",
+   "data/img/hd_7d34b797a21c406d.jpg",
+   "data/img/hd_df3c5d1d78cfd2aa.jpg"
+  ],
+  "videos": [],
+  "updated": 1796400123
+ },
+ {
   "id": 603,
   "price": 9500000,
   "price_max": 9500000,
