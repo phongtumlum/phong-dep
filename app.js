@@ -67,6 +67,7 @@
     setupPrice();
     bindStatic();
     renderAll();
+    setupIdSearch();
     startMotion();
   }
 
@@ -306,6 +307,31 @@
   }
 
   function renderAll() { renderFilters(); renderGrid(); }
+
+  // ---------- tìm theo mã căn: gõ 551 hoặc #551 -> mở ngay căn đó (bỏ qua bộ lọc) ----------
+  function findById(raw) {
+    const msg = $('#idMsg');
+    const num = String(raw || '').replace(/\D/g, '');
+    if (!num) { msg.textContent = 'Nhập mã căn bằng số nha, vd 551.'; msg.hidden = false; return false; }
+    const l = LIST.find((x) => String(x.id) === num);
+    if (!l) {
+      msg.textContent = 'Không thấy căn #' + num + ' — có thể căn đã cho thuê hoặc đã gỡ.';
+      msg.hidden = false;
+      return false;
+    }
+    msg.hidden = true;
+    openDetail(l.id);
+    return true;
+  }
+  function setupIdSearch() {
+    const form = $('#idSearch');
+    if (!form) return;
+    form.addEventListener('submit', (e) => { e.preventDefault(); findById($('#idInput').value); });
+    $('#idInput').addEventListener('input', () => { $('#idMsg').hidden = true; });
+    // link dạng .../tim-phong/#551 mở thẳng căn đó
+    const h = (location.hash || '').match(/^#(\d{1,6})$/);
+    if (h) findById(h[1]);
+  }
 
   function toggleSave(id, btn) {
     const was = S.saved.has(id);
