@@ -1,5 +1,281 @@
 [
  {
+  "id": 597,
+  "price": 3900000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": "căn hộ dịch vụ",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "nuôi thú cưng",
+   "bảo vệ"
+  ],
+  "description": "Nhà mới địa chỉ\n96 nguyễn văn thương\nGiá 5tr3 phòng rộng có tủ đồ giường tủ bếp ban công riênh\nMã: BT010 lầu 1 trống sẵn\nCHDV TÁCH BẾP 5tr2 thuê sớm bớt 4tr8\nĐịa chỉ: Nguyễn Xí, Bình Thạnh. Xung quanh chợ, công an phường, tiện ích an ninh tuyệt đối.\nĐiện 3,8k, nước 25/khối, phí DV: 150/phòng, xe: 100k 1 chiếc. WIFI & GIẶT FREE.\nNội thất: tủ quần áo, máy lạnh, tủ lạnh, tủ kệ bếp\nCửa số lớn nhà thoáng mát, 0 giới hạn người ở, cho nuôi thú cưng, giờ giấc tự do ko chung chủ, đường xe\nlớn\nBT007- CHDV 4tr2 thuê sớm giảm 3tr9\nĐịa chỉ: Nguyễn Xí, Bình Thạnh. Xung quanh chợ, công an phường, tiện ích an ninh tuyệt đối.\nĐiện 3,8k, nước 100/ người, phí DV: 150/phòng, xe: 100k 1 chiếc. WIFI & GIẶT FREE.\nNội thất: tủ quần áo, máy lạnh, tủ lạnh, tủ kệ bếp\nKhông giới hạn người ở, nhà lúc nào cũng mát, thoáng, cho nuôi thú cưng.\n21:59 x",
+  "images": [
+   "data/img/hd_1639fab062175b67.jpg",
+   "data/img/hd_36ecf87a41a97612.jpg",
+   "data/img/hd_a257b7a4a532cb12.jpg",
+   "data/img/hd_9fc080c715a9387d.jpg",
+   "data/img/hd_69d969bf4159769f.jpg",
+   "data/img/hd_ad765609b8a00df1.jpg",
+   "data/img/hd_fe72a841f2c269f1.jpg",
+   "data/img/hd_ab7f9905ea7d796e.jpg",
+   "data/img/4a0a6d2a06dd6155.jpg",
+   "data/img/57f073dbdf222f08.jpg",
+   "data/img/fb5d06bd1ed5342b.jpg",
+   "data/img/f132ec711b13b6f7.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_7d589033c56e8aa0.mp4",
+    "poster": "data/vid/v_7d589033c56e8aa0.jpg"
+   }
+  ],
+  "updated": 1796398690
+ },
+ {
+  "id": 595,
+  "price": 4700000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": null,
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Trống sẵn pHÒNG 003\nDạng phòng : studio cửa sổ\nGiá : 5tr2\nđiện 4k nước 100k/n dv :200k/p free 2 xe\nD/c : nguyễn văn thương (D1) phường 25 bình thạnh\nTrống sẵn pHÒNG\n101 ( lầu 1 thang bộ: Giá : 4.7tr",
+  "images": [
+   "data/img/hd_c67d332dac206cf8.jpg",
+   "data/img/hd_caba171bde15a586.jpg",
+   "data/img/51b77bdbdc7b81c5.jpg",
+   "data/img/hd_d3991e81691841fc.jpg",
+   "data/img/hd_eed052f4bc3f5bfe.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398585
+ },
+ {
+  "id": 594,
+  "price": 4500000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đinh Bộ Lĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Ở ngoài có thêm kệ sách, có binh phong vách ngăn\nĐịa chỉ Đinh bộ lĩnh, gần bến xe miền Đông\n4tr5 nha\n5tr ban công\nFull nội thất\nLầu †",
+  "images": [
+   "data/img/hd_f219904682a6f3ec.jpg",
+   "data/img/hd_580d7d8e04aa517b.jpg",
+   "data/img/hd_81277ecb6b10d741.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d69a91a46c879f8d.mp4",
+    "poster": "data/vid/v_d69a91a46c879f8d.jpg"
+   }
+  ],
+  "updated": 1796398541
+ },
+ {
+  "id": 593,
+  "price": 4900000,
+  "price_max": 4900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": "Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "s10 xô Viết Nghệ Tĩnh, P.25, Bình Thạnh\nPhòng: P301 4tr9",
+  "images": [
+   "data/img/hd_b07d50bed47d8951.jpg",
+   "data/img/hd_d0abc3708678b069.jpg",
+   "data/img/hd_c2a651423ec5c032.jpg",
+   "data/img/hd_ef4bdd2a07c51748.jpg",
+   "data/img/hd_5a89dfa0fd6072c7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398497
+ },
+ {
+  "id": 592,
+  "price": 5600000,
+  "price_max": 5600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ủng Văn Khiêm",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Ủng Văn Khiêm. Bình Thạnh\nĐang Trống\nStudio full nội thất\nMã : 001 trệt\nGiá : 5tr6",
+  "images": [
+   "data/img/hd_65442e2e71c47ab6.jpg",
+   "data/img/hd_2c6987831d8d06c9.jpg",
+   "data/img/hd_b52b8cb045013d6b.jpg",
+   "data/img/hd_c3a67f8fe136c047.jpg",
+   "data/img/hd_2372e1a2fbb7d7dc.jpg",
+   "data/img/hd_933074c2a071716e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398442
+ },
+ {
+  "id": 591,
+  "price": 5600000,
+  "price_max": 5600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Trường Sa",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "chỗ để xe"
+  ],
+  "description": "Trường Sa Bình Thạnh\nDự án mới 100% còn 2 phòng\nStudio 5tr6- Trống sẵn\nThang máy hầm xe\nf2 CHI PHÍ DỊCH VỤ\nĐiện: 4k\nNước: 100k/ng\nPhí quản lý: 200k/ph\nPhí xe: 0đ",
+  "images": [
+   "data/img/hd_95e79babb50a38c5.jpg",
+   "data/img/hd_c498f0be7b7640ed.jpg",
+   "data/img/hd_227f2115ecff2694.jpg",
+   "data/img/hd_303d02452c1d1cf5.jpg",
+   "data/img/hd_8bf9ed0fda17939a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398396
+ },
+ {
+  "id": 589,
+  "price": 4800000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": "Lầu 2: Phòng 203",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Giá 5tr3 giảm 4tr8\nNhà 167 Đặng Thùy Trâm p13 bình thạnh\nVị trí :lầu 2: phòng 203\nt'~ nội thất: máy lạnh,tủ lạnh,tủ quần áo,giường\ntrống sẵn\n(? Cho ở 2 -3 người\nĐiện 3800/kw\nNước 100k / người\n4DV: 150k/ phòng\nXe 100/xe\nGiờ tự do ,khoá Vân tay",
+  "images": [
+   "data/img/hd_6eb22799b87acd2e.jpg",
+   "data/img/hd_3c6dfbc1438b3f8d.jpg",
+   "data/img/hd_65054aec1b44717e.jpg",
+   "data/img/hd_ebff0557abaa2c9d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398361
+ },
+ {
+  "id": 588,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "91 bình lợi,P13,Bình Thạnh\nGiá 4tr5 phòng cửa số trời ken y hình\nĐiện 4k\nNước 100k/người\nDvu 150k(wifi,rác,máy giặt)",
+  "images": [
+   "data/img/hd_b3e73ed39de65c04.jpg",
+   "data/img/hd_4df9e76860c52f28.jpg",
+   "data/img/hd_5c61e00062cc82e9.jpg",
+   "data/img/1e3925cfea3d578b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796398330
+ },
+ {
   "id": 586,
   "price": 7000000,
   "price_max": 7000000,
@@ -23782,37 +24058,6 @@
   "src": "kho"
  },
  {
-  "id": 5547,
-  "price": 5700000,
-  "price_max": 8500000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Ung Văn Khiêm",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "Trống sẵn\nPhòng 107\nFull nội thất\nĐiện 4k\nXe 150k\nNước 100k\nDịch vụ 150k",
-  "images": [
-   "data/img/kv_6f2f8f46f5f210d8.jpg",
-   "data/img/kv_ab3a7b0afc734fca.jpg",
-   "data/img/kv_13ae4a57ec5bbcc3.jpg"
-  ],
-  "videos": [],
-  "updated": 1795422420,
-  "src": "kho"
- },
- {
   "id": 6140,
   "price": 6000000,
   "price_max": null,
@@ -43291,68 +43536,6 @@
   ],
   "videos": [],
   "updated": 1793425380,
-  "src": "kho"
- },
- {
-  "id": 5281,
-  "price": 4300000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Đinh Bộ Lĩnh",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Phòng 503\nCó nước nóng NLMT\nNhà thang bộ\nĐiện: 3.8k/kWh\nNước: 100k/người\nD.Vụ: 150k/phòng\nXe 100k/chiếc",
-  "images": [
-   "data/img/kv_fe861189d5dcd298.jpg",
-   "data/img/kv_de8484404b260222.jpg",
-   "data/img/kv_7e5f801667fed102.jpg"
-  ],
-  "videos": [],
-  "updated": 1793425140,
-  "src": "kho"
- },
- {
-  "id": 5284,
-  "price": 4500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Đinh Bộ Lĩnh",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt chung",
-   "full nội thất",
-   "chỗ để xe"
-  ],
-  "description": "Phòng: 303\nĐầu tháng 10\nFull nội thất - Inverter\nToà nhà thang máy, hầm xe, máy giặt chung\nĐiện: 4k/kWh\nNước: 100k/người\nDịch vụ chung: 150k/phòng\nXe: 100k/chiếc",
-  "images": [
-   "data/img/kv_d37bc8384ad447ad.jpg",
-   "data/img/kv_75a57a2ab8314fb4.jpg",
-   "data/img/kv_19871a8deaafe3e0.jpg"
-  ],
-  "videos": [],
-  "updated": 1793425020,
   "src": "kho"
  },
  {
