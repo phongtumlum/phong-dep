@@ -1,5 +1,41 @@
 [
  {
+  "id": 685,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 14",
+  "street": "Trần Quang Diệu",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "chỗ để xe"
+  ],
+  "description": "â TRẦN QUANG DIỆU, P14, QUẬN 3\n5.800.000\nĐặc điểm\nNhà mới, chỗ để xe rộng rãi, giặt phơi sân thượng\nHẻm thông: Lê Văn Sỹ, Trường Sa, Nguyễn Văn Trỗi, Huỳnh Văn Bánh\nPhí\nĐiện: 4k/kwh, Nước: 100k/người, PDV: 150k/phòng\ns0-s0(Cọc 1)",
+  "images": [
+   "data/img/hd_94963abde0ccc400.jpg",
+   "data/img/hd_b094cc52b05c7015.jpg",
+   "data/img/hd_5cac98b43ac6df1a.jpg",
+   "data/img/hd_371328a997563772.jpg",
+   "data/img/hd_d7deb53e8c7b2aab.jpg",
+   "data/img/hd_221b6cf995b8d419.jpg",
+   "data/img/hd_d730d080a505605d.jpg",
+   "data/img/hd_2875e7a31e1c4205.jpg"
+  ],
+  "videos": [],
+  "updated": 1796512901
+ },
+ {
   "id": 682,
   "price": 4300000,
   "price_max": 7500000,
@@ -7823,40 +7859,6 @@
   ],
   "videos": [],
   "updated": 1796281140,
-  "src": "kho"
- },
- {
-  "id": 5723,
-  "price": 5800000,
-  "price_max": 11500000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trần Quang Diệu",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "giờ giấc tự do",
-   "bảo vệ",
-   "vân tay"
-  ],
-  "description": "Full nội thất\nMáy giặt, máy sấy\nKhoá vân tay\nGiờ giấc tự do\nHẻm an ninh\nĐiện 4k/Kwh\nNước 100k/người\nPhí dịch vụ 150k (Internet, rác, vệ sinh)\nXe 2 chiếc free",
-  "images": [
-   "data/img/kv_c954703d9714edb9.jpg",
-   "data/img/kv_688e1d565b3de7e5.jpg",
-   "data/img/kv_499a9edd40e3e47c.jpg"
-  ],
-  "videos": [],
-  "updated": 1796281080,
   "src": "kho"
  },
  {
