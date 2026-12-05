@@ -1,5 +1,203 @@
 [
  {
+  "id": 670,
+  "price": 14000000,
+  "price_max": 14000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Checkin Được",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "14tr 2PN Checkin Được Q5\nTrống sẵn\nMã căn hộ: T05128A",
+  "images": [
+   "data/img/hd_c57eb867ea060807.jpg",
+   "data/img/hd_fac678adbdc4bd93.jpg",
+   "data/img/hd_ee8fb9c24fbf1c8d.jpg",
+   "data/img/hd_c0b34a7d2217411a.jpg",
+   "data/img/hd_ca0203f37d7d54d2.jpg",
+   "data/img/hd_d230f696dc3340f6.jpg",
+   "data/img/a400cecf0e573d88.jpg",
+   "data/img/e558b7d1bb3f1f71.jpg",
+   "data/img/aef3dbc8f528edfd.jpg",
+   "data/img/7c9289bba743e659.jpg",
+   "data/img/6de9fbbfbef909d3.jpg",
+   "data/img/e01753cdf08534a9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796487133
+ },
+ {
+  "id": 669,
+  "price": 9600000,
+  "price_max": 9600000,
+  "price_deal": 4800000,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Nhật Tảo",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "2PN Nhật Tảo Q10\n102 (2PN) giá GIẢM 9tr6\nÑGiảm tiền nhà tháng đầu còn 4tr8\nMã căn hộ: T10158102",
+  "images": [
+   "data/img/hd_1045e170293bfa5b.jpg",
+   "data/img/hd_090316de61aea962.jpg",
+   "data/img/hd_c77b98ced1181d02.jpg",
+   "data/img/hd_2ed5cfcbeb88cea8.jpg",
+   "data/img/hd_0f069af14be19efc.jpg",
+   "data/img/hd_25fb93300179ab0a.jpg",
+   "data/img/hd_4b010cde39563839.jpg",
+   "data/img/hd_69c0afc9e5f90fba.jpg",
+   "data/img/6185674f5fabe92f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796487059
+ },
+ {
+  "id": 666,
+  "price": 13000000,
+  "price_max": 13000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Qdq",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công"
+  ],
+  "description": "13tr 2PN Trường Sa Q3 gần Q10\nthang máy - ban công\nTrống sẵn\nMã căn hộ: T03234P102\n2PN Tôn Thất Thuyết Q4 gần Q5, O1\nGIẢM 300k CÒN 10tr5E #8\nmáy giặt riêng\nTrống sẵn\nMã căn hộ: T04009",
+  "images": [
+   "data/img/hd_73fd9a0219986965.jpg",
+   "data/img/hd_c532ff30e93cd6a5.jpg",
+   "data/img/hd_41e97e7c097713ba.jpg",
+   "data/img/hd_55a3527c1cbf2d32.jpg",
+   "data/img/hd_8f97b8f47674f92a.jpg",
+   "data/img/hd_47ab672176ff8195.jpg",
+   "data/img/hd_d699d8fb8893402a.jpg",
+   "data/img/hd_0453c36f8269df65.jpg",
+   "data/img/018fbda4017938b1.jpg",
+   "data/img/fa21a41881b9ad2c.jpg",
+   "data/img/b7a33a69e9d34143.jpg",
+   "data/img/617a2ae53716849f.jpg",
+   "data/img/6fc667c3f7d5ceab.jpg",
+   "data/img/96d26cc7e451066b.jpg",
+   "data/img/607b41d25d32c24f.jpg",
+   "data/img/ea53843e17e58587.jpg",
+   "data/img/c212b5dd73d6f197.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_6742a94e420bb2a5.mp4",
+    "poster": "data/vid/v_6742a94e420bb2a5.jpg"
+   }
+  ],
+  "updated": 1796486896
+ },
+ {
+  "id": 665,
+  "price": 5000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Nguyễn Biểu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "5tr - 8tr 2PN Nguyễn Biểu Q5\nthang máy\nTrống sẵn\nMã căn hộ: T05001B01",
+  "images": [
+   "data/img/hd_15fb15442121c270.jpg",
+   "data/img/hd_7df7eebda02a41cc.jpg",
+   "data/img/hd_489757af49727356.jpg",
+   "data/img/hd_6d0393c884ebfecc.jpg",
+   "data/img/hd_065e4ae9d92920cc.jpg"
+  ],
+  "videos": [],
+  "updated": 1796486851
+ },
+ {
+  "id": 664,
+  "price": 9200000,
+  "price_max": 9200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "All Hôm nay nhóm lên thêm 13 căn 2PN 3PN mới nha mn\nTân Bình 4 căn - Q10 3 căn - Q3 2 căn - Q4 1 căn - Q5 1 căn\nHiện kho mình đang có 126 căn 2PN 3PN trống\nAi tìm khu nào kéo lên xem thử, ưng căn nào nhắn mình mã căn mình dẫn xem trực tiếp nhé\n9tr2 2PN Cách Mạng Tháng Tám gần Q10, Q3\nmáy giặt riêng\nTrống sẵn\nMã căn hộ: T21652",
+  "images": [
+   "data/img/hd_3b34ad11dedb1640.jpg",
+   "data/img/hd_b1afbccf7f729783.jpg",
+   "data/img/hd_350026225de922be.jpg",
+   "data/img/hd_5aa638dac27a1bf7.jpg",
+   "data/img/hd_904e43d9e0620d62.jpg",
+   "data/img/hd_7795b982837ee503.jpg",
+   "data/img/hd_1439fe6d97c95783.jpg",
+   "data/img/hd_99636bdbfdbc6d91.jpg",
+   "data/img/4beda9b5cc6a5248.jpg",
+   "data/img/5550ea265d5d3c77.jpg",
+   "data/img/85cf229a33260664.jpg",
+   "data/img/10d6bd064013aae0.jpg",
+   "data/img/c1e37a83688449d1.jpg",
+   "data/img/89341e3b81318f7b.jpg",
+   "data/img/ec3a91f62c069a1b.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_afbb903242f72ae6.mp4",
+    "poster": "data/vid/v_afbb903242f72ae6.jpg"
+   }
+  ],
+  "updated": 1796486760
+ },
+ {
   "id": 662,
   "price": 6500000,
   "price_max": 6500000,
