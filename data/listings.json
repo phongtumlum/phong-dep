@@ -1,5 +1,85 @@
 [
  {
+  "id": 688,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Văn Đang",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Trần Văn Đang, Quận 3\nMã: 302. Studio ban công, thang máy\nGiá: 8 triệu",
+  "images": [
+   "data/img/hd_6e309fdf2df2daaf.jpg",
+   "data/img/hd_bfac9563e03bf61a.jpg",
+   "data/img/hd_8cb0ddaa6c5bdd93.jpg",
+   "data/img/hd_306651ebb9ab4953.jpg",
+   "data/img/hd_e04ad193126410a4.jpg",
+   "data/img/hd_70ee46aabc61f6be.jpg",
+   "data/img/hd_a13d96fae314cd56.jpg",
+   "data/img/hd_d04123c410f157e3.jpg",
+   "data/img/6ed11844ae4a49dd.jpg",
+   "data/img/23ae15d0476985a3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796513203
+ },
+ {
+  "id": 687,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Trần Hưng Đạo",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Tin nhắn chưa đọc\nNệm lò xo 25cm tepper latex\nTiệp Ích Hèm công an TP. zn sinh yên\nTrần Hưng Đạo Quận 1\n9.000.000",
+  "images": [
+   "data/img/hd_0563bf97dce80802.jpg",
+   "data/img/hd_be3d76d7e2d4478f.jpg",
+   "data/img/hd_42c9d580105d66a5.jpg",
+   "data/img/hd_ca753a294ec76dc9.jpg",
+   "data/img/hd_f72fdc6e996da025.jpg",
+   "data/img/hd_da574840e213927c.jpg",
+   "data/img/ca17b996726f8c5c.jpg",
+   "data/img/66b2928ae48af247.jpg",
+   "data/img/1e91575d254da7f1.jpg",
+   "data/img/d94e0fddbf443688.jpg",
+   "data/img/394a8ed8f26880c8.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_e5c263a1917d3d41.mp4",
+    "poster": "data/vid/v_e5c263a1917d3d41.jpg"
+   }
+  ],
+  "updated": 1796513118
+ },
+ {
   "id": 685,
   "price": 5800000,
   "price_max": 5800000,
