@@ -1,5 +1,41 @@
 [
  {
+  "id": 657,
+  "price": 7500000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Võ Văn Tần",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp",
+   "vân tay"
+  ],
+  "description": "Địa chỉ: Võ Văn Tần, P Xuân Hoà, ( Quận 3)\nÁ‹8Gáá: 7,5 triệu ( phòng 2 N)- 8 triệu ( phòng 3-4N)\nMã102\nĐiện 4k\nNước 150k/người\nPhí dịch vụ 200k/phòng ( phòng 2 người)- 300k ( phòng 3-4 người)\nFree 1 xe ( phòng 2 N) - Free 2 xe ( phòng 3-4N)\nFull nội thất, bếp điện\nCửa khóa vân tay, PCCC\nDẫn khách liên hệ",
+  "images": [
+   "data/img/hd_6f3e5d3bfacbb268.jpg",
+   "data/img/hd_380e777bac1fa7d5.jpg",
+   "data/img/hd_1c74060edf3a7577.jpg",
+   "data/img/hd_f5cbffc15c1e1d3c.jpg",
+   "data/img/hd_72df1a7104c645cd.jpg",
+   "data/img/hd_fadec83666dd4fc5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796485980
+ },
+ {
   "id": 656,
   "price": 5500000,
   "price_max": 5500000,
