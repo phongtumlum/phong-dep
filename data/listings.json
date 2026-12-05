@@ -1,5 +1,141 @@
 [
  {
+  "id": 641,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "7tr2 ban công\nFull nội thất\nMáy giặt riêng\nĐiện Biên Phủ",
+  "images": [
+   "data/img/hd_174f96d27472329f.jpg",
+   "data/img/hd_ef2bd154f34446e7.jpg",
+   "data/img/b76825f5d358bd5c.jpg",
+   "data/img/09258fb8366269d3.jpg",
+   "data/img/ac0f2351b1d5d31f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796484441
+ },
+ {
+  "id": 640,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đống Đa",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "full nội thất"
+  ],
+  "description": "Duplex ban công 6tr8\nThang máy\nFull nội thất\nĐống Đa Bình Thạnh",
+  "images": [
+   "data/img/b16c1e77ddc98790.jpg",
+   "data/img/ba5e402ef644fa4b.jpg",
+   "data/img/12bc7c0741d2a413.jpg",
+   "data/img/0dadcb430d380241.jpg",
+   "data/img/1de0d97155acdee7.jpg",
+   "data/img/fb10b245acb48ff2.jpg",
+   "data/img/de9b9cfa828a645a.jpg",
+   "data/img/085767b1312706b8.jpg",
+   "data/img/8b3d2013faa61368.jpg",
+   "data/img/1ce722135aa41524.jpg",
+   "data/img/61ee65e5c7e3fc12.jpg",
+   "data/img/8af084c0b26d212d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796484105
+ },
+ {
+  "id": 639,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Hữu Nghĩa",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác"
+  ],
+  "description": "Bùi Hữu Nghĩa Bình Thạnh\nTrống sẵn phòng Duplex ban công - 7tr5 - lầu 1\nTin nhắn đã được thu hồi",
+  "images": [
+   "data/img/78542a95652e1ed7.jpg",
+   "data/img/66738528e89ef138.jpg",
+   "data/img/d566ea9be6ce5a92.jpg",
+   "data/img/d4000e2f5b2173a8.jpg",
+   "data/img/43bfdc1fa24aef57.jpg",
+   "data/img/025f3d8e07658a75.jpg",
+   "data/img/9cb401970b10e83b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796483808
+ },
+ {
+  "id": 638,
+  "price": 4300000,
+  "price_max": 4300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh"
+  ],
+  "description": "71 chu văn an bình thạnh\n4tr3 có máy lạnh tủ đồ\nRộng ở 2-4ng",
+  "images": [],
+  "videos": [],
+  "updated": 1796483764
+ },
+ {
   "id": 637,
   "price": 3700000,
   "price_max": 3700000,
@@ -50778,39 +50914,6 @@
   "src": "kho"
  },
  {
-  "id": 5225,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Hữu Nghĩa",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất"
-  ],
-  "description": "Full nội thất máy giặt riêng + Sofa\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nXe free (giới hạn 2 xe)",
-  "images": [
-   "data/img/kv_ec47bfd991e7b471.jpg",
-   "data/img/kv_ed9ecd8b1efe6db0.jpg",
-   "data/img/kv_d6235386f64bc881.jpg"
-  ],
-  "videos": [],
-  "updated": 1793179500,
-  "src": "kho"
- },
- {
   "id": 5295,
   "price": 6900000,
   "price_max": null,
@@ -51519,39 +51622,6 @@
   ],
   "videos": [],
   "updated": 1792655160,
-  "src": "kho"
- },
- {
-  "id": 5224,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Hữu Nghĩa",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất"
-  ],
-  "description": "Full nội thất máy giặt riêng + Sofa\nĐiện 4k\nNước 100k/người\nPhí dịch vụ 200k/phòng\nXe free (giới hạn 2 xe)",
-  "images": [
-   "data/img/kv_a7de7448a7bb84b7.jpg",
-   "data/img/kv_eee8ba5eb8959309.jpg",
-   "data/img/kv_262c758f132a7554.jpg"
-  ],
-  "videos": [],
-  "updated": 1792655100,
   "src": "kho"
  },
  {
