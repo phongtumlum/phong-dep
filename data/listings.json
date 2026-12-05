@@ -1,5 +1,51 @@
 [
  {
+  "id": 659,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Hoàng Sa",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 13/12",
+  "available_date": "2026-12-13",
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "Tin nhắn chưa đọc\nHoàng Sa - Tân Định - Quận 1\nGiá 9.5tr, Điện 4500, nước 25k, Internet, cáp truyền hình, máy giặt free. Ko nuôi pet, tối đa 2 người ở, cọc 2\ntháng\n13/12 trống",
+  "images": [
+   "data/img/hd_0e2939e73dfadf24.jpg",
+   "data/img/hd_2275536a2e7c22b2.jpg",
+   "data/img/hd_44992916966fd578.jpg",
+   "data/img/hd_db4cdb49c4f773dc.jpg",
+   "data/img/hd_ab6f41b3d5700d17.jpg",
+   "data/img/hd_e4ad69416683e512.jpg",
+   "data/img/hd_16ac0915838badeb.jpg",
+   "data/img/hd_14288725491a858e.jpg",
+   "data/img/6316b22fbd4e7ea8.jpg",
+   "data/img/5bf02ed4cc6ed4f2.jpg",
+   "data/img/795c196c750c7366.jpg",
+   "data/img/f24abd85063a7525.jpg",
+   "data/img/98250f225f1cdedd.jpg",
+   "data/img/6ca3e8ea0cf007f6.jpg",
+   "data/img/01b2ee0979a5b88e.jpg",
+   "data/img/fe71dab1353b161e.jpg",
+   "data/img/3ed829bf624c7e04.jpg",
+   "data/img/eb518a8ace601fe1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796486150
+ },
+ {
   "id": 657,
   "price": 7500000,
   "price_max": 8000000,
