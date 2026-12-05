@@ -1,5 +1,35 @@
 [
  {
+  "id": 682,
+  "price": 4300000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Hữu Nghĩa",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "máy lạnh"
+  ],
+  "description": "71 chu văn an bình thạnh\n4tr3 có máy lạnh tủ đồ\nRộng ở 2-4ng\nBùi Hữu Nghĩa Bình Thạnh\nTrống sẵn phòng Duplex ban công - 7tr5 - lầu 1",
+  "images": [
+   "data/img/13ab80a37a64bc79.jpg"
+  ],
+  "videos": [],
+  "updated": 1796512498
+ },
+ {
   "id": 680,
   "price": 10500000,
   "price_max": 10500000,
@@ -1149,14 +1179,14 @@
   ],
   "description": "Duplex ban công 6tr8\nThang máy\nFull nội thất\nĐống Đa Bình Thạnh",
   "images": [
-   "data/img/b16c1e77ddc98790.jpg",
-   "data/img/ba5e402ef644fa4b.jpg",
-   "data/img/12bc7c0741d2a413.jpg",
-   "data/img/0dadcb430d380241.jpg",
-   "data/img/1de0d97155acdee7.jpg",
-   "data/img/fb10b245acb48ff2.jpg",
-   "data/img/de9b9cfa828a645a.jpg",
-   "data/img/085767b1312706b8.jpg",
+   "data/img/hd_0dfca4679cd7fc52.jpg",
+   "data/img/hd_75a6599fc942ee2d.jpg",
+   "data/img/hd_0f382e0757de5ab5.jpg",
+   "data/img/hd_e8cf384e38a4258d.jpg",
+   "data/img/hd_a143b7470937ae1c.jpg",
+   "data/img/hd_b005d79ba7ef6654.jpg",
+   "data/img/hd_14d612841967018d.jpg",
+   "data/img/hd_332029b7f1c6425b.jpg",
    "data/img/8b3d2013faa61368.jpg",
    "data/img/1ce722135aa41524.jpg",
    "data/img/61ee65e5c7e3fc12.jpg",
