@@ -1,5 +1,41 @@
 [
  {
+  "id": 656,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường 13",
+  "street": "Tô Hiến Thành",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống đầu tháng 1",
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "PHONG CHO THU OB SSS\nTÔ HIẾN THÀNH P13 Q10đÀ\nĐầy đủ tiện nghỉ: máy lạnh, tủ lạnh, bếp dưới, giá treo quần áo, giường gối nệm drap,... phòng cửa số lớn,\ngiếng trời, hướng Nam thoáng mát.\nTiện di chuyển đi các quận 1,3,5,11, Tân Bình\nXÍChỉ tính\nĐiện 4,5k/kwh\nNước 150k/người\nXÍTiện ích FREE\nGiữ xe (đối đa 2 chiếc/phòng)\nMáy giặt sân phơi rộng thoáng\nDọn vệ sinh khu vực chung †1 lần/tuần\nWifi mỗi tầng\nNước nóng năng lượng mặt trời\nCửa chính vân tay\nPhòng 02 :5tr500 đầu tháng 1 trống nhé",
+  "images": [],
+  "videos": [
+   {
+    "src": "data/vid/v_a0a85fed270135f7.mp4",
+    "poster": "data/vid/v_a0a85fed270135f7.jpg"
+   }
+  ],
+  "updated": 1796485839
+ },
+ {
   "id": 655,
   "price": 4000000,
   "price_max": 11000000,
