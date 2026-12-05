@@ -1,5 +1,115 @@
 [
  {
+  "id": 662,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 12",
+  "street": "Ngô Đức Kế",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do"
+  ],
+  "description": "( NGÔ ĐỨC KẾ, P12, BÌNH THẠNH\nPHÒNG 103 giá 6.500.000 - TRỐNG SẴN - cửa sổ thoáng\nNT: giường nệm, tủ quần áo, máy lạnh, tủ lạnh, bàn ghế ăn, kệ bếp\nTiện ích: thang máy, nóng lạnh, giặt chung, khóa phòng mật khẩu, wifi từng phòng, hẻm xe hơi, giờ tự do\nPhí: điện 4k, nước 100k/người, phí DV 200k/phòng, xe 100k/chiếc.",
+  "images": [
+   "data/img/hd_f72bba3be70328ce.jpg",
+   "data/img/hd_0b2232d732b0faa7.jpg",
+   "data/img/hd_eb2833e33e2e8a23.jpg",
+   "data/img/hd_13ab6265c8d5ac75.jpg"
+  ],
+  "videos": [],
+  "updated": 1796486450
+ },
+ {
+  "id": 661,
+  "price": 4600000,
+  "price_max": 4600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 2",
+  "ward": "Phường Bình Trưng",
+  "street": "Đường 39 P.Bình Trưng Tây",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "ĐỊA CHỈ: ĐƯỜNG P.BÌNH TRƯNG TÂY (BLOCK B) Quận 2\n4.600.000\nTiện nghỉ: Giờ giấc tự do, Khóa cổng vân tay, Thang máy, Bảo vệ, Máy giặt chung\nđộ Phí dịch vụ\nĐiện: 3,8k/kwh\nNước: 100k/người\nDịch vụ: 150k/phòng (rác, wifi, vệ sinh khu vực chung, bảo trì - bảo dưỡng...)\nXe: 120k/Chiếc",
+  "images": [
+   "data/img/hd_d66fd745e5165d31.jpg",
+   "data/img/hd_a798ac4500b84848.jpg",
+   "data/img/hd_24c5d7a7b9904f4d.jpg",
+   "data/img/hd_22ed717a6e9e1a56.jpg"
+  ],
+  "videos": [],
+  "updated": 1796486415
+ },
+ {
+  "id": 660,
+  "price": 5100000,
+  "price_max": 5100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 2",
+  "ward": null,
+  "street": "Đường Số 2",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Tin nhắn chưa đọc\nĐỊA CHỈ: ĐƯỜNG SỐ 2, BÌNH TRƯNG, TP.HCM Quận 2\n5.100.000\nTiện nghỉ: Giờ giấc tự do, Khóa cổng vân tay, Thang máy, Bảo vệ, Máy giặt chung\nđộ Phí dịch vụ\nĐiện: 3,8k/kwh\nNước: 100k/người\nDịch vụ: 150k/phòng (rác, wifi, vệ sinh khu vực chung, bảo trì - bảo dưỡng...)\nXe: 120k/Chiếc",
+  "images": [
+   "data/img/hd_ea67a4964c14589a.jpg",
+   "data/img/hd_8cd5aad0f205f390.jpg",
+   "data/img/hd_ca7f86d720365cbf.jpg",
+   "data/img/hd_38f5d9fc9e5573c7.jpg",
+   "data/img/hd_39b2d991031edf99.jpg",
+   "data/img/hd_ebc1405e67b70b40.jpg",
+   "data/img/hd_049cadecc78b8257.jpg",
+   "data/img/hd_33c1262138aaf89c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796486346
+ },
+ {
   "id": 659,
   "price": 9500000,
   "price_max": 9500000,
