@@ -1,5 +1,141 @@
 [
  {
+  "id": 655,
+  "price": 4000000,
+  "price_max": 11000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "346 bình lợi\nPhòng 101 tầng 1 giá 11.000.000 chốt 10tr2\n2PN\nĐiện 4000k\nNước 100k bạn\nDịch vụ 200k/phòng\nMáy giặt sấy riêng\nNuôi pet hỏi ý kiến trước",
+  "images": [
+   "data/img/hd_7b21b0012d732414.jpg",
+   "data/img/hd_c0166690925d043f.jpg",
+   "data/img/hd_2b7de37670464f43.jpg",
+   "data/img/hd_4594ebb4ca763844.jpg",
+   "data/img/hd_b37279653f51acd7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796485630
+ },
+ {
+  "id": 654,
+  "price": 10200000,
+  "price_max": 10200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 12",
+  "street": "Bùi Đình Túy",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Bùi Đình Túy - P12- Bình Thạnh\n10tr2 2PN\nĐiện 4k , nước và dịch vụ 200k/người , xe 100k/c",
+  "images": [
+   "data/img/hd_688e577073ee1733.jpg",
+   "data/img/hd_a8a5e309bbdda70f.jpg",
+   "data/img/hd_030d776102226adb.jpg",
+   "data/img/hd_1a66f90c0c7cf90e.jpg",
+   "data/img/hd_403c44ea1d2526ef.jpg",
+   "data/img/hd_3879d42b3b988bf2.jpg",
+   "data/img/hd_e695dc9e43c925e3.jpg",
+   "data/img/hd_c163a8f901c6c871.jpg",
+   "data/img/3351ffc54ebfc9f5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796485563
+ },
+ {
+  "id": 653,
+  "price": 7800000,
+  "price_max": 7800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Mặt Tiền 630 Lê Quang Định Bình Thạnh. S",
+  "type": null,
+  "layout": "2PN / 3PN",
+  "layouts": [
+   "2PN",
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "VỊ trí: mặt tiền 630 lê quang định bình thạnh. Sát bên đh công nghiệp. Dh hutech và dh văn lang.\nGiá giảm 7tr8\nChi phí: Điện 4k, nước 120k/ người, dịch vụ 150k /người, xe 100k xe. Mã phòng 101.201. 301. Gồm 2 phòng\nngủ. Full nội thất. Thang máy.\nThú cưng : cho phép có cam kết",
+  "images": [
+   "data/img/hd_8b9b8d9acc42a96d.jpg",
+   "data/img/hd_692c4d57c1dad5ff.jpg",
+   "data/img/hd_81b39bf3a0b5fa90.jpg",
+   "data/img/hd_4e44f8baab991db9.jpg",
+   "data/img/hd_01297fa88e582fa2.jpg",
+   "data/img/hd_bcd382338d648bfe.jpg",
+   "data/img/hd_a6b50573a238a5a7.jpg",
+   "data/img/hd_aad29ce083452ac0.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_482e2d9a931338ec.mp4",
+    "poster": "data/vid/v_482e2d9a931338ec.jpg"
+   }
+  ],
+  "updated": 1796485485
+ },
+ {
+  "id": 651,
+  "price": 15000000,
+  "price_max": 15000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đg Nguyễn Thượng Hiền",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Đg Nguyễn Thượng Hiền ( chợ cây quéo bình thạnh )\n4x14 trệt lầu 2pn 2wc\n15tr\nan@(@nq n@nnGn @nnG@a",
+  "images": [
+   "data/img/hd_1480ffe91a771bba.jpg",
+   "data/img/hd_544da35b2209bb87.jpg",
+   "data/img/hd_7e656269e9aa46ad.jpg",
+   "data/img/hd_50fc648e380bd604.jpg"
+  ],
+  "videos": [],
+  "updated": 1796485453
+ },
+ {
   "id": 650,
   "price": 5500000,
   "price_max": 5500000,
