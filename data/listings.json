@@ -1,5 +1,259 @@
 [
  {
+  "id": 745,
+  "price": 10500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": 45.0,
+  "district": "Tân Bình",
+  "ward": "Phường 2",
+  "street": "Bạch Đằng",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "fĐia chỉ: Bạch Đằng, P.2, Tân Bình\nMã phòng: P08(lầu 4), THANG MÁY\n22PN 2WC 45m2\nSỀ Giá thuê 10.500.000\nDạng 2PN rộng rãi, thang máy\nĐiện 4k/kWh, nước 100k/ng\nDịch vụ 150k/phòng, free 2 xe máy\nGiặt sấy chung, ở trệt\nAN NINH & GIỜ GIẤC TỰ DO\nEmr Cách sân bay 5p, mặt đường rộng hai chiều",
+  "images": [
+   "data/img/hd_9835b72cb90376d5.jpg",
+   "data/img/hd_9da4ec00c2b9c2d7.jpg",
+   "data/img/hd_4fb7ef6d367e795c.jpg",
+   "data/img/hd_3c1e21a3f9fe7a56.jpg",
+   "data/img/hd_b196ba9a8a5bb998.jpg",
+   "data/img/hd_80751660cce27f64.jpg",
+   "data/img/hd_6d50d3b0fa3f7ff3.jpg",
+   "data/img/hd_d3576f570f79b48b.jpg",
+   "data/img/6cd67a358b4598cc.jpg",
+   "data/img/55d5644ffc46a434.jpg",
+   "data/img/bf56e7c7369a2cba.jpg",
+   "data/img/96671d813e26db9b.jpg",
+   "data/img/d69c5d6a6a2d16b7.jpg",
+   "data/img/5587aee7f2e7ff35.jpg",
+   "data/img/452d6f6ccb034c4a.jpg",
+   "data/img/7263c6b2ccaba7c2.jpg",
+   "data/img/5d0a8c9e82692ac3.jpg",
+   "data/img/b8dc117319429170.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574999
+ },
+ {
+  "id": 744,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": 800000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "CẬP NHẬT DỰ ÁN: Điện Biên Phủ - Bình Thạnh\nMã VGI1.1 3Ý Giá 8tr “3 (Ê⁄ giảm còn 7.800k ` Trống sẵn\nCHÍNH SÁCH: điện: 4k/kwh, nước: 100k/ng , Dịch vụ: 150k/ph, xe 100k/xe\nCọc tối thiểu 2tr, sau 3 ngày bổ sung đủ cọc, giữ phòng 7 ngày\nNỘI THẤT: full như hình\nQUY ĐỊNH KHÁC\nTối đa 3 người 2 xe\nThang bộ\nMáy giặt riêng",
+  "images": [
+   "data/img/hd_de938b3fe0564729.jpg",
+   "data/img/hd_a2d117558aba2652.jpg",
+   "data/img/hd_c0b50b5bf02c63b7.jpg",
+   "data/img/hd_611763ec5e17a7f4.jpg",
+   "data/img/hd_a491925a1f72a954.jpg",
+   "data/img/hd_e34dbc6380bb138c.jpg",
+   "data/img/hd_32aff0f2b31052e8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574923
+ },
+ {
+  "id": 743,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "mã 401(190 bạch đằng Bình Thạnh )\nGiá 6tr5\nĐiện 4000/kw\nPdv200\nXe 150",
+  "images": [
+   "data/img/hd_f8408366e819212a.jpg",
+   "data/img/hd_7bf03eb4223588d6.jpg",
+   "data/img/hd_9c1c7bcf82146625.jpg",
+   "data/img/hd_f20baa353a4b5491.jpg",
+   "data/img/hd_354af33c8cb89118.jpg",
+   "data/img/hd_a0f4099ab7468b70.jpg",
+   "data/img/hd_c04642cc5a5bacab.jpg",
+   "data/img/acdd7b191b3be271.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574849
+ },
+ {
+  "id": 742,
+  "price": 4700000,
+  "price_max": 5700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 7",
+  "ward": null,
+  "street": "Huỳnh Tấn Phát",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "Địa chỉ: Huỳnh Tấn Phát Quận 7\n3 GIÁ KHAI TRƯƠNG CHỈ TỪ 4.700.000 — 5.700.000 VNĐ 1%\nầ FULL NỘI THẤT - XÁCH VALI VÀO Ở NGAY\nGiường, nệm\nTủ quần áo\nBếp nấu ăn\nTủ lạnh\nBàn ghế\nThiết bị vệ sinh\nCHI PHÍ DỊCH VỤ\nDién: 4.000 VND/kWh\nlÈŸ' Nước: 100.000 VNĐ\nPhí quản lý: 200.000 VNĐ\nXe máy: 100.000 VNĐ\nCHÍNH SÁCH DÀNH CHO ANH EM SALE\nẤf THƯỞNG NÓNG 500K cho anh em chốt đúng giá\nƯU ĐÃI KHÁCH THUÊ\nGiảm ngay 200.000 VNĐ/tháng cho khách chốt sớm trong dịp khai trương.",
+  "images": [
+   "data/img/hd_32969789ac24a66d.jpg",
+   "data/img/hd_7aaf8b35f0df2646.jpg",
+   "data/img/hd_9775abc4ba207bec.jpg",
+   "data/img/hd_427369b4d7386ba6.jpg",
+   "data/img/hd_be9c446a38b8c4b2.jpg",
+   "data/img/hd_3af4124d61cddb68.jpg",
+   "data/img/hd_cfc2e1530f0caa9a.jpg",
+   "data/img/hd_2df148ed7754652f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574774
+ },
+ {
+  "id": 741,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Dự án mới lạc long quân Tân Bình\nGiá 7tr\nPhòng ban công, full nội thất\nNvs riêng\nĐiện 4k\nNước 100k/người\nDịch vụ: 100k/ người\nAIl Mn đầy phòng giúp mình nhaaa",
+  "images": [
+   "data/img/hd_28b4caab801a981d.jpg",
+   "data/img/hd_eaad7a833fd3cc6d.jpg",
+   "data/img/hd_eb744c8b00682dc7.jpg",
+   "data/img/hd_7fc39974e3f2ac99.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574740
+ },
+ {
+  "id": 740,
+  "price": 6200000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Yên Thế",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "3 PHÒNG TRỐNG SẴN , NHẬN KHÁCH NGAY ‡43\nĐịa chỉ: Yên Thế, Tân Bình\nMã phòng: 203\nGiá thuê: 6.200.000/tháng\nŒ @ THƯỞNG NÓNG 500k khi chốt nhé sale\nt+ Phòng đây đủ tiện nghi, chỉ cần xách vali vào ở.\nÖz — hỗ trợ khách xem và chốt ngay!",
+  "images": [
+   "data/img/hd_985afe8b446aae4d.jpg",
+   "data/img/hd_46574b8ad4b39e44.jpg",
+   "data/img/hd_e0fd74ea2d059445.jpg",
+   "data/img/hd_1c18db540d9117ef.jpg",
+   "data/img/hd_2fbf05f883cb5a8d.jpg",
+   "data/img/hd_e3d37e000f531484.jpg",
+   "data/img/hd_156e571a1814d75e.jpg",
+   "data/img/c866e04d0c82b8fe.jpg",
+   "data/img/b1b3e391735b1811.jpg",
+   "data/img/79c335bc9c2e1b14.jpg",
+   "data/img/076503daf5ca1ad8.jpg",
+   "data/img/4e7d46ef306ac83a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574664
+ },
+ {
+  "id": 739,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Phú",
+  "ward": null,
+  "street": "Phan Anh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Tin nhắn chưa đọc\nGIẢM GIÁ PHÒNG CÒN 4TR5\nPhan Anh, Quận Tân Phú\nÍ- Mã 201 4tr5 ( trống sẵn )\nĐiện: 4000đ/kwh\nNước: 100k/người\nDịch vụ: 150/ phòng\nXe: 100k/ chiếc/ tháng",
+  "images": [
+   "data/img/hd_135631547cb8fd47.jpg",
+   "data/img/hd_68ec679596035c0d.jpg",
+   "data/img/hd_1314fcc69c634870.jpg",
+   "data/img/hd_aa95106b0cc3c374.jpg"
+  ],
+  "videos": [],
+  "updated": 1796574627
+ },
+ {
   "id": 738,
   "price": 10000000,
   "price_max": 10000000,
