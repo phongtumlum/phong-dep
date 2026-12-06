@@ -1,5 +1,123 @@
 [
  {
+  "id": 733,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường Xuân Hoà",
+  "street": "Huỳnh Tịnh Của",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "CÔNG BỐ DỰ ÁN MỚI '*\nHuỳnh Tịnh Của , Phường Xuân Hoà, quận 3, TpHCM\nÊ Toà nhà : Trệt + 3 lầu _ Thang Bộ\nĐiện: 4.000/KWH\nNước: 150.000/người\nDịch vụ: 150.000/tháng\nXe : 100.000/xe\nChính sách cọc\nHđ 6 tháng cọc †1th\nHđ 12 tháng cọc †1th\n103 - 7.500.000\n203 - 7.500.000",
+  "images": [
+   "data/img/hd_9f5830182c231cad.jpg",
+   "data/img/hd_808054da48f2a783.jpg",
+   "data/img/hd_48836b7a444ca476.jpg",
+   "data/img/hd_8385575d73039d43.jpg",
+   "data/img/hd_713012033e49c954.jpg",
+   "data/img/hd_573a5cd45d4504ed.jpg",
+   "data/img/hd_b3045bb46d0633a9.jpg",
+   "data/img/f7815a89c866f3af.jpg",
+   "data/img/37dcb9730c7c8f42.jpg",
+   "data/img/445ae31f2a4a184b.jpg",
+   "data/img/8bfe95be5d7579ee.jpg",
+   "data/img/75d1bfeff19a650d.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_ed0060689befff1a.mp4",
+    "poster": "data/vid/v_ed0060689befff1a.jpg"
+   }
+  ],
+  "updated": 1796573812
+ },
+ {
+  "id": 732,
+  "price": 6300000,
+  "price_max": 6300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Sư Vạn Hạnh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Sư Vạn Hạnh Quận 10\n6.300.000\nÖy Chỉ còn 1 siêu phẩm cúng cuồi “.\nŒ? Full nội thất ( máy giặt + 350k )\nŒ? Điện: 4k\n(Œ? Nước: 100k/người\nop Phi DV: 150k/ngudi\nŒ? Xe Free ( chỉ nhận 2 xe )\n[HIHMúc mạnh thưởng 500k/deal w ( Chốt giá đúng chính sách )\nAII",
+  "images": [
+   "data/img/hd_7739954b2a53e5db.jpg",
+   "data/img/dddc3ecbfa418eb1.jpg",
+   "data/img/f96e0c38c8cc1ff5.jpg",
+   "data/img/d24d6443608fcc23.jpg",
+   "data/img/8c097e4ccb879c0f.jpg",
+   "data/img/9ae1d51bcd52f362.jpg",
+   "data/img/c4a943f965a95374.jpg",
+   "data/img/0b85c280d6160edd.jpg",
+   "data/img/d19bf368672bd82a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573747
+ },
+ {
+  "id": 731,
+  "price": 6900000,
+  "price_max": 6900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Cách Mạng Tháng 8",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "vân tay"
+  ],
+  "description": "Ế› Nhà CMT8 Quận 10\nNhà mới thang máy, full nội thất cao cấp, vân tay cửa phòng, ra vào face ID\nChí phí\nĐiện: 3k8/kwh\nNước 120k/người\nDịch vụ: 200k/phòng (rác, wifi, giặt sấy)\nXe: 100k/chiếc",
+  "images": [
+   "data/img/hd_539a63ffe8541c91.jpg",
+   "data/img/hd_742aa9490e812dbf.jpg",
+   "data/img/hd_f525f0ae45913986.jpg",
+   "data/img/hd_b52d5d132eea53a5.jpg",
+   "data/img/hd_8bce5f4756754c32.jpg",
+   "data/img/hd_339574e1c094d334.jpg",
+   "data/img/hd_e2ae30a14d4a424f.jpg",
+   "data/img/hd_91e17ce260a6013f.jpg",
+   "data/img/73043a2a04028f01.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573676
+ },
+ {
   "id": 730,
   "price": 5300000,
   "price_max": 5300000,
@@ -63971,42 +64089,6 @@
   ],
   "videos": [],
   "updated": 1791695520,
-  "src": "kho"
- },
- {
-  "id": 5925,
-  "price": 6900000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Cách Mạng Tháng 8",
-  "type": "chung cư",
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Chung cư",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt chung",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "bảo vệ"
-  ],
-  "description": "Ngay chung cư Hà Đô\nKhu dân cư an ninh\nNgay trung tâm đắt địa\nNội thất giường nệm tủ, máy lạnh, tủ lạnh kệ bếp\nMáy giặt chung free, sân phơi rộng\nFree 2 xe\nĐiện 4k, Nước 100k/ng, Dịch vụ 200k/tháng\nHĐ 18 tháng",
-  "images": [
-   "data/img/kv_18172908a7e705e9.jpg",
-   "data/img/kv_a6bc906981177b7a.jpg",
-   "data/img/kv_8a491bde7f64ad82.jpg"
-  ],
-  "videos": [],
-  "updated": 1791695460,
   "src": "kho"
  },
  {
