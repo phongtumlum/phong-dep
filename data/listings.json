@@ -1,5 +1,283 @@
 [
  {
+  "id": 730,
+  "price": 5300000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 9",
+  "street": "Trần Văn Đang",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Trần Văn Đang, Phường 9, Quận 3\nK2A 5.300.000\ntrống sẳn",
+  "images": [
+   "data/img/hd_517dca47e05d0343.jpg",
+   "data/img/hd_637559cc18ce6398.jpg",
+   "data/img/hd_60db8d3200c11734.jpg",
+   "data/img/hd_60376844279bc135.jpg",
+   "data/img/hd_bd892b9eb1a08d2c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573505
+ },
+ {
+  "id": 729,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "máy giặt chung",
+   "full nội thất"
+  ],
+  "description": "AIll nhờ các bạn sales hỗ trợ lấp phòng 403 giúp mình\nLê Văn Sỹ Quận 3\nTrống 1/1\n403: 5tr8 - phòng studio full nội thất\nCó máy giặt chung\nToà nhà thang máy\nĐiện 4k nước 100k/người dịch vụ 200k/phòng xe free",
+  "images": [
+   "data/img/hd_5e90dbece96abd79.jpg",
+   "data/img/hd_cb97e8f6f05c76f0.jpg",
+   "data/img/hd_539bb44deda4fd09.jpg",
+   "data/img/hd_7893e51cc58052bf.jpg",
+   "data/img/hd_00057d59ac199de7.jpg",
+   "data/img/hd_130591d0ad0732d3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573451
+ },
+ {
+  "id": 728,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Văn Đang",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Giá thuê 5tr5 ( ko có máy nước nóng, muốn lắp thêm 200k/ tháng),\nTrần Văn Đang Quận 3\nĐiện 4k nước 35k/m3 dịch vụ 100k/ng free xe",
+  "images": [
+   "data/img/hd_2a017b51f741484e.jpg",
+   "data/img/hd_586c963a5399a140.jpg",
+   "data/img/hd_1fd8779a1c8b6eba.jpg",
+   "data/img/hd_471adeed95728e91.jpg",
+   "data/img/hd_3c63a16315c59886.jpg",
+   "data/img/hd_a094c8f9d62d2b8d.jpg",
+   "data/img/hd_44108f342071a6ee.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573384
+ },
+ {
+  "id": 727,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Văn Đang",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "gác",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "Trần Văn Đang Quận 3\nTrống sẵn phòng có gác\nT203 : 5.800.000\nNội thất : tủ lạnh, máy lạnh, tủ quần áo, kệ bếp, nước nóng lạnh.\nĐiện 4k\nNước 100k/ người\nXe miễn phí : 1\nDịch vụ 200k/p\nTiền cọc 1 tháng",
+  "images": [
+   "data/img/hd_635a2c3b6885ed19.jpg",
+   "data/img/hd_5f82af41b1ba7070.jpg",
+   "data/img/hd_ad9e2c23a52cf9a9.jpg",
+   "data/img/hd_66b4e0244572ff18.jpg",
+   "data/img/hd_f21f40979e7287c2.jpg",
+   "data/img/hd_72275bb4e699e7b3.jpg",
+   "data/img/hd_c6413bde57ff787e.jpg",
+   "data/img/hd_6343e4a30efc86b2.jpg",
+   "data/img/2d843cc95f8e9af1.jpg",
+   "data/img/651405136e6ef924.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573310
+ },
+ {
+  "id": 726,
+  "price": 5700000,
+  "price_max": 5700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 22/12",
+  "available_date": "2026-12-22",
+  "amenities": [],
+  "description": "201 5tr7, thành thái Quận 10\n22/12 trống, xem nhà sau 7h tối\nCó nệm\nFree 1 xe( gửi bên ngoài co nhận xe điện)",
+  "images": [
+   "data/img/hd_0fc1c1701f04b097.jpg",
+   "data/img/hd_8ea86260e60bda77.jpg",
+   "data/img/hd_9a4dde14b734b8e8.jpg",
+   "data/img/hd_1e071624a7fd9269.jpg",
+   "data/img/hd_4e6c857f33127ba7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573260
+ },
+ {
+  "id": 725,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": 5800000,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 10",
+  "street": "Âu Cơ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "ÂU CƠ, P10, TÂN BÌNH\ntế~ Giá 6tr ( giảm còn 5tr8 cho 6th đầu )\nf~ BAN CÔNG,FULL NỘI THẤT\ntf~ Đang Trống : 201\nTHƯỞNG NÓNG 600k",
+  "images": [
+   "data/img/hd_f33dbf8a9fe0bb89.jpg",
+   "data/img/hd_827efb0b39c055f5.jpg",
+   "data/img/hd_a4728601d788f071.jpg",
+   "data/img/hd_dd9b9099c852bae0.jpg",
+   "data/img/hd_afecd7e08e9d9e0b.jpg",
+   "data/img/hd_9a2f85cf8b3d954b.jpg",
+   "data/img/hd_a283702cd178d744.jpg",
+   "data/img/hd_09723b1b63265726.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573184
+ },
+ {
+  "id": 724,
+  "price": 5200000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": "Phường 2",
+  "street": "Nguyễn Văn Cừ",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "31/12 trông C4- studio cửa số : 5tr2\nLầu 3 thang bộ\ndv : 200k, nước 100k/người .điện 4k\nfree 2xe\nđịa chỉ :Nguyễn văn cừ phường 2 quận 5",
+  "images": [
+   "data/img/hd_d8f3e39838265730.jpg",
+   "data/img/hd_cff91f9179e559ba.jpg",
+   "data/img/hd_97b3c0f6ff126e2f.jpg",
+   "data/img/hd_bbd650cf4ee9ac6c.jpg",
+   "data/img/hd_99c1e4ace97c618b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573139
+ },
+ {
+  "id": 723,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": 25.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Wf Phòng",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "wc riêng",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Tin nhắn chưa đọc\n3 Wf Phòng duplex Quận 10, thoáng mát full nội thất mới decor cực chill\nVi trí: Đồng Nai, quận 10 Ngay BigC Tô Hiến Thành gần trường đại học như Huflit 200m, Bách Khoa,\nPhạm Ngọc Thạch, Kinh tế, Hoa Sen.....\nlh Diện tích : 25m2\nGiá: 5tr5\nkuÏliện nghi\nŒ? Tủ lạnh, máy lạnh, nước nóng lạnh năng lượng mặt trời, máy giặt, máy sấy\nNệm cao su\nBàn ghế, tủ quần áo\ntế~ Toilet riêng từng phòng\nCửa sổ thoáng mát\nTiên ích\nt~ Wifi riêng từng tầng\nCó camera\nHệ thống khoá vân tay an ninh\ntế Giờ giấc tự do, không chung chủ\nsỹ Hệ thống điện thông minh, PCCC đầy đủ",
+  "images": [
+   "data/img/hd_bd7f702f13c551b7.jpg",
+   "data/img/hd_47fc8290e20ab232.jpg",
+   "data/img/hd_7fe50cd4d0f2521e.jpg",
+   "data/img/hd_679e13b317d516df.jpg",
+   "data/img/hd_3f7845f3f6499b0d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796573091
+ },
+ {
   "id": 722,
   "price": 12000000,
   "price_max": 12000000,
@@ -7943,38 +8221,6 @@
   ],
   "videos": [],
   "updated": 1796284740,
-  "src": "kho"
- },
- {
-  "id": 6341,
-  "price": 5200000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trần Văn Đang",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công",
-   "cửa sổ"
-  ],
-  "description": "Lầu 3, cửa sổ, ban công hành lang\nNhận tối đa 3 người\nĐể được 2 xe\nĐiện 4k/kwh\nNước 100k/người\nDịch vụ 200k/phòng",
-  "images": [
-   "data/img/kv_8fd82774e25f101a.jpg",
-   "data/img/kv_69e9affe6a45f1c9.jpg",
-   "data/img/kv_0b44e72b001b5623.jpg"
-  ],
-  "videos": [],
-  "updated": 1796284680,
   "src": "kho"
  },
  {
@@ -24055,36 +24301,6 @@
   "src": "kho"
  },
  {
-  "id": 5744,
-  "price": 5500000,
-  "price_max": 5800000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trần Văn Đang",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Hẻm xe hơi tận nhà\nThang bộ tầng lửng\nĐiện: 4.000đ\nNước: 120.000đ/người\nDịch vụ (rác, wifi, vệ sinh chung, sấy): 200.000đ/phòng (1 người), 250.000đ/phòng (2 người)\nFree 1 xe, xe thứ 2: 150.000đ/chiếc\nGiặt sấy tầng trệt, giặt phơi sân thượng\nXem phòng vui lòng liên hệ trước",
-  "images": [
-   "data/img/kv_c076e8beabe75619.jpg",
-   "data/img/kv_3256b19fe5871c7a.jpg",
-   "data/img/kv_743397ea537bc3e5.jpg"
-  ],
-  "videos": [],
-  "updated": 1795595280,
-  "src": "kho"
- },
- {
   "id": 5287,
   "price": 6500000,
   "price_max": 6800000,
@@ -36733,38 +36949,6 @@
   ],
   "videos": [],
   "updated": 1794280200,
-  "src": "kho"
- },
- {
-  "id": 5734,
-  "price": 5200000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trần Văn Đang",
-  "type": "căn hộ dịch vụ",
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "Cho thuê CHDV Trung Tâm Quận 3 FULL Nội Thất\nChi phí rõ ràng, hợp lý\nĐiện: 4k/kWh\nNước: 100k/người\nWifi: 100k/phòng\nDọn vệ sinh + rác: 150k/phòng (2 tuần/lần)",
-  "images": [
-   "data/img/kv_46b7717600b4db95.jpg",
-   "data/img/kv_c1e45053e19bebee.jpg",
-   "data/img/kv_9822efbb9f6cf789.jpg"
-  ],
-  "videos": [],
-  "updated": 1794280140,
   "src": "kho"
  },
  {
@@ -57011,33 +57195,6 @@
   "images": [],
   "videos": [],
   "updated": 1792395600,
-  "src": "kho"
- },
- {
-  "id": 5651,
-  "price": 5800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Lê Văn Sỹ",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt chung"
-  ],
-  "description": "Có máy giặt chung\nToà nhà thang máy\nĐiện 4k\nNước 100k/người\nDịch vụ 200k/phòng\nXe free",
-  "images": [],
-  "videos": [],
-  "updated": 1792395480,
   "src": "kho"
  },
  {
