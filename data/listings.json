@@ -1,5 +1,243 @@
 [
  {
+  "id": 716,
+  "price": 4000000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Phạm Văn Đồng Bình Thạnh\n5tr2 nhà mới 100%\nThang máy\nPhạm Văn Đồng Bình Thạnh\n4tr nhà mới 100%\nThang máy\nPhạm Văn Đồng Bình Thạnh\n4tr3 nhà mới 100%\nThang máy\nPhạm Văn Đồng Bình Thạnh\n4tr5-nhà mới 100%\nThang máy",
+  "images": [
+   "data/img/hd_1aea445e20087503.jpg",
+   "data/img/hd_0d99a48d28b45b46.jpg",
+   "data/img/hd_154535419ce07411.jpg",
+   "data/img/4c2752be1b429c96.jpg",
+   "data/img/hd_4cb0c087a5deb60b.jpg",
+   "data/img/hd_d135225355efe270.jpg",
+   "data/img/hd_298904b40f19aa4c.jpg",
+   "data/img/hd_ec31ecff2de6887c.jpg",
+   "data/img/aa39d52c7a271853.jpg",
+   "data/img/e0fe7c5f40391992.jpg",
+   "data/img/bd08f23ec4f8ae7c.jpg",
+   "data/img/ff14ffdcbd1aed40.jpg",
+   "data/img/8f87f83b81633485.jpg",
+   "data/img/d6cea2ae3c91ce4d.jpg",
+   "data/img/aa078ea4f04b1079.jpg",
+   "data/img/144fd251a4e10729.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_6adddd753af9be00.mp4",
+    "poster": "data/vid/v_6adddd753af9be00.jpg"
+   }
+  ],
+  "updated": 1796572158
+ },
+ {
+  "id": 715,
+  "price": 4300000,
+  "price_max": 5700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 6",
+  "street": "Nguyễn Thiện Thuật",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp"
+  ],
+  "description": "Đ/c: Nguyễn Thiện Thuật, Bình Thạnh\nP6 giá 4tr3\nĐiện 3,8k nước 100/ng dv 150 xe 100\n18 tăng bạt hổ bình thạnh\n5tr7\nBếp chung",
+  "images": [
+   "data/img/hd_1adee2ed562a6aac.jpg",
+   "data/img/hd_0a59caf43a298d38.jpg",
+   "data/img/hd_a368b9233505ed37.jpg",
+   "data/img/hd_aa0c070826c60bb5.jpg",
+   "data/img/hd_89fdbc36fe9ff961.jpg",
+   "data/img/hd_227aad6925997c40.jpg",
+   "data/img/hd_f8d506341579d0db.jpg",
+   "data/img/hd_f58c532939eab537.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_ca29faf0dd36407e.mp4",
+    "poster": "data/vid/v_ca29faf0dd36407e.jpg"
+   }
+  ],
+  "updated": 1796572073
+ },
+ {
+  "id": 713,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bảo vệ"
+  ],
+  "description": "Xô Viết Nghệ Tĩnh ngay đại học Hutech ( Studio full nội thất giá 4tr5 )\nThang máy bảo vệ",
+  "images": [
+   "data/img/hd_b0142d9025aa571d.jpg",
+   "data/img/hd_aee0860837b34837.jpg",
+   "data/img/hd_7534e9317c5bbb22.jpg",
+   "data/img/hd_21d26068def0a281.jpg",
+   "data/img/hd_75acc60c95004f7d.jpg",
+   "data/img/hd_a4954229677b8d5f.jpg",
+   "data/img/hd_3e685d0d02c896ee.jpg",
+   "data/img/hd_d6cf5b3ffc37570b.jpg",
+   "data/img/5cf147bb10ec2e99.jpg",
+   "data/img/58a6a32b6fa1c928.jpg",
+   "data/img/b568f1a55887fde6.jpg",
+   "data/img/2544ba34a8ea1e55.jpg"
+  ],
+  "videos": [],
+  "updated": 1796572004
+ },
+ {
+  "id": 711,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Thương. Giá 4tr8",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "Phòng 1PN, tách bếp + Ban Công.\nĐịa Chỉ: Nguyễn Văn Thương. Giá 4tr8 ( Trống Sẵn )\nĐiện: 4k\nNước: 100k/ Người\nXe: Íree\nDịch vụ: 200k/ phòng\nThông tin trên hình dưới",
+  "images": [
+   "data/img/hd_e4436d63f5383bbd.jpg",
+   "data/img/hd_db2701548825c698.jpg",
+   "data/img/hd_2f62b4e1b9ca7073.jpg",
+   "data/img/hd_25786dca005a1baf.jpg",
+   "data/img/hd_f8feb579a1c285df.jpg",
+   "data/img/hd_15abbd3eaa242528.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_57b466800319fc9c.mp4",
+    "poster": "data/vid/v_57b466800319fc9c.jpg"
+   }
+  ],
+  "updated": 1796571929
+ },
+ {
+  "id": 710,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thuỳ Trăm",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "Đặng Thuỳ Trăm Bình Thạnh\n5tr8\nMáy giặt riêng",
+  "images": [
+   "data/img/hd_c0e3d0d0329f5a8c.jpg",
+   "data/img/hd_ea42ac3c118f5861.jpg",
+   "data/img/hd_c79e8bf35b980fe8.jpg",
+   "data/img/hd_abc9761483e30b01.jpg",
+   "data/img/hd_d299c3785deb9d13.jpg",
+   "data/img/hd_b27eeade6a5e7dd5.jpg",
+   "data/img/hd_5b2e39e82e572e29.jpg",
+   "data/img/31d85e9461603326.jpg",
+   "data/img/9c69e329c1aa1fca.jpg",
+   "data/img/4b276e3b5ebdc480.jpg",
+   "data/img/e1a8e590a18dcbb9.jpg",
+   "data/img/c24a23b21e025cd5.jpg",
+   "data/img/7568b50feb3f315b.jpg",
+   "data/img/06333f560060fb65.jpg",
+   "data/img/b4deb466b8c7ca03.jpg",
+   "data/img/6a319e74972f343b.jpg",
+   "data/img/e503a04cd6d27d1e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571862
+ },
+ {
+  "id": 709,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "27 điện biên phủ bình thạnh\n5tr\nœnØGn nGn.nGn nØG@n n@nnö@a",
+  "images": [
+   "data/img/hd_e1bbb433ae6c7df2.jpg",
+   "data/img/hd_f2c8ca923a404e26.jpg",
+   "data/img/hd_4b8f4eedab9c5cca.jpg",
+   "data/img/hd_6502274aaa57819f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571814
+ },
+ {
   "id": 706,
   "price": 5800000,
   "price_max": 5800000,
