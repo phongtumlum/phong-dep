@@ -1,5 +1,149 @@
 [
  {
+  "id": 706,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "chỗ để xe",
+   "giờ giấc tự do"
+  ],
+  "description": "3X Miễn phí xe\nGiờ giấc tự do, ra vào thẻ từ, không chung chủ, máy giặt chung !\n685 XVNT Bình Thạnh\n5tr8\nThang máy hầm xe",
+  "images": [
+   "data/img/hd_23b8fc7f505d7aec.jpg",
+   "data/img/hd_59acfbe3ff5ea1fe.jpg",
+   "data/img/hd_4af0bc8f8f0fae8f.jpg",
+   "data/img/hd_43795172997334b7.jpg",
+   "data/img/hd_30a59b15de53071f.jpg",
+   "data/img/hd_e2f854284f37c80b.jpg",
+   "data/img/hd_6ed51b35ae48d2e1.jpg",
+   "data/img/hd_2c069b0b2a486865.jpg",
+   "data/img/0e98a9774d9a4b6b.jpg",
+   "data/img/72ba10ecc222083a.jpg",
+   "data/img/8df5e391b98ba6b8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571520
+ },
+ {
+  "id": 705,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 14",
+  "street": "Bùi Đình Túy",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "máy lạnh",
+   "wc riêng"
+  ],
+  "description": "œnØGn nGn.nGn nØG@n n@nnö@a\nTrống sẵn PHÒNG : 203\nĐịa chỉ: Bùi đình túy phường 14 bình Thạnh\ngiá : 4tr5/tháng\nTình trạng phòng\nCửa sổ trước sau\nBồn rửa\nToilet riêng\nMáy lạnh mới\nfẦChi phí\nĐiện 3.8k/Kwh; Nuớc: 100k/người; Dịch vụ: 200k/phòng",
+  "images": [
+   "data/img/hd_47fc1874ba84b13d.jpg",
+   "data/img/hd_fe06c57250386e8e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571502
+ },
+ {
+  "id": 704,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "Lê Quang Định - Bình Thạnh\nThang máy, hầm xe\nFull nội thất\n71 Chu Văn An\n4tr8",
+  "images": [
+   "data/img/hd_0e847876474e9347.jpg",
+   "data/img/hd_2f7f07a85f626c09.jpg",
+   "data/img/hd_9dbb74ef9ba51b4e.jpg",
+   "data/img/hd_b05e829691ca826d.jpg",
+   "data/img/hd_0119ec073dfd6f20.jpg",
+   "data/img/hd_e4a7eabf5252aba3.jpg",
+   "data/img/hd_a8fbd8d650e78512.jpg",
+   "data/img/hd_96537a60cce920cf.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571425
+ },
+ {
+  "id": 703,
+  "price": 4800000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "gác",
+   "full nội thất"
+  ],
+  "description": "Nơ Trang Long Bình Thạnh\nPhòng: 405. Giá: 5tr5\nGác đứng. Nt full như hình\nToà nhà có: Máy giặt chung, thang máy, nhà xe rộng.\nĐiện: 4k/kWh\nNước: 100k/người\nD.Vụ: 150k/phòng\nXe 100k/chiếc\n4tr8 lầu 1\nFull nội thất\nFree xe",
+  "images": [
+   "data/img/hd_29604d96f0aeccaa.jpg",
+   "data/img/hd_fe85fe50a638a146.jpg",
+   "data/img/hd_11de53640935acde.jpg",
+   "data/img/hd_7807459561307390.jpg",
+   "data/img/hd_8306a723c02f5044.jpg",
+   "data/img/hd_ccce35ee99a2bbf7.jpg",
+   "data/img/hd_dfa17a9bb6416944.jpg",
+   "data/img/hd_801f6f7c9ffd60b4.jpg"
+  ],
+  "videos": [],
+  "updated": 1796571352
+ },
+ {
   "id": 701,
   "price": 5200000,
   "price_max": 5200000,
