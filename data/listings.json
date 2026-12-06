@@ -1,5 +1,216 @@
 [
  {
+  "id": 722,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Phan Văn Trị Bình Thạnh\n2PN 12tr có fix mạnh\nToà nhà có thang máy\n2Pn tường xây 100%",
+  "images": [
+   "data/img/hd_50fcdbf6f461f327.jpg",
+   "data/img/hd_48a25d1a29a47415.jpg",
+   "data/img/hd_1dae4caad2c059eb.jpg",
+   "data/img/hd_073dcf2c9fe6048e.jpg",
+   "data/img/hd_b4b993fc8c70adf9.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_09cab92551ec801f.mp4",
+    "poster": "data/vid/v_09cab92551ec801f.jpg"
+   }
+  ],
+  "updated": 1796572732
+ },
+ {
+  "id": 720,
+  "price": 11000000,
+  "price_max": 25000000,
+  "price_deal": null,
+  "area": 70.0,
+  "district": "Bình Thạnh",
+  "ward": "Phường 5",
+  "street": "Lê Quang Định",
+  "type": "nhà nguyên căn",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Hẻm xe hơi\nThích Quảng Đức P.5 Q.Phú Nhuận\ndtsd:70m2\ntrệt 2 lầu\n2pn 3wc\nGia:11tr/thang\nCho thuê nhà nguyên căn đường Cầm Bá Thước P.Phú Nhuận NGAY KHU ẨM THỰC PHAN XÍCH LONG\nlxDT 5,1m x4m\nfKC trệt 2 lầu st gồm 2pn 3wc\nff Nhà full nội thất\nYi trí : cách mặt tiền tầm 15met , xe ba gác tới nhà , xung quanh nhiều tiện ích\nđ15tr/tháng có TL(Cọc2)\nĐC: Chu Văn An. P.12. Bình Thạnh\nDT: 4x10m. 1 trệt. 2 lầu, bancol\n4PN.3WC. P.Khách, bếp,...\nGiá: 15tr. (giá chốt)\n(ĐC: 30x chu van an )\nNhà nguyên căn. Hẻm xe 4 chỗ. Phù hợp ở gđ, nhóm bạn. Online\nĐC: Lê Quang Định. P.14. Bình Thạnh\nDT: 3.5x14m. 1 trệt. 1 lửng. 1 lầu, sân thượng.\n4PN.5WC. P.Khách, bếp, sth\nGiá: 19tr.\nNNC 2xx Nguyễn Xí, Bình Thạnh\n4x13m, 1 trệt 3 lầu, 5PN\n25tr",
+  "images": [
+   "data/img/hd_c0ee48e12ee3eadc.jpg",
+   "data/img/hd_1eba7841895e8d5e.jpg",
+   "data/img/hd_516552ebbeca1a43.jpg",
+   "data/img/hd_bc436cc174ff9f2c.jpg",
+   "data/img/hd_f636a02cd0d8c34b.jpg",
+   "data/img/hd_48b67a6ea9579ba2.jpg",
+   "data/img/hd_197248755a6b1e12.jpg",
+   "data/img/hd_90a5ef11f2dd420b.jpg",
+   "data/img/5a360b037bf08f5e.jpg",
+   "data/img/ff2a27cee0af1d9d.jpg",
+   "data/img/6145482c73ce5b77.jpg",
+   "data/img/94d02b4cbf81a54b.jpg",
+   "data/img/e6187ff23c9855fc.jpg",
+   "data/img/1f83613321b9224b.jpg",
+   "data/img/4646a302f9c3ff32.jpg",
+   "data/img/9943b115464dbe2d.jpg",
+   "data/img/48a53a568f204947.jpg",
+   "data/img/ac77bfa2ff93d208.jpg",
+   "data/img/7f8d4366c869991e.jpg",
+   "data/img/d824ef8a11d18d76.jpg",
+   "data/img/d6c6f9e7111c763b.jpg",
+   "data/img/86b9f81559ab31cb.jpg",
+   "data/img/3d79d0ad5d7a0e46.jpg",
+   "data/img/1d59cdf6df9b7e8d.jpg",
+   "data/img/5c5be18083b9bd4b.jpg",
+   "data/img/48c7b70a968f38f5.jpg",
+   "data/img/ae49c121fafa7ab5.jpg",
+   "data/img/a4e501c84b0f8e42.jpg",
+   "data/img/14b65fea20fc501d.jpg",
+   "data/img/6934c4db10140a53.jpg",
+   "data/img/c4aea1320617e36c.jpg",
+   "data/img/dfe70263daf91091.jpg",
+   "data/img/95db52989e4af8ce.jpg",
+   "data/img/0255c84940ef0e1d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796572659
+ },
+ {
+  "id": 719,
+  "price": 13000000,
+  "price_max": 13000000,
+  "price_deal": null,
+  "area": 10.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "nhà nguyên căn",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "máy lạnh"
+  ],
+  "description": "Thue nhà nguyên căn bùi huu nghi x vu tùng.( bình thanh )\nHẻm xe tải tận cữa, tiện ở và kinh doanh nhẹ.\nDT 3x10m có 3 tầng. 2pn 2wc.\nFull nội thất máy lạnh.\nGiá 13tr có thuong luong.\nœnØGn nGn.nGn nØG@n n@nnö@a",
+  "images": [
+   "data/img/hd_4af014dd5b8ca9f9.jpg",
+   "data/img/hd_69399b1eae9d6caa.jpg",
+   "data/img/hd_2155c2acd4d2752c.jpg",
+   "data/img/hd_ab43442a3c2c84e7.jpg",
+   "data/img/hd_ed59051cb643cc18.jpg",
+   "data/img/hd_5e1291825823f0e0.jpg",
+   "data/img/hd_baf770a39dca1e71.jpg",
+   "data/img/hd_818c8c547b273a3a.jpg",
+   "data/img/e10b18df864c6b11.jpg",
+   "data/img/b5eb2e06b3c91136.jpg",
+   "data/img/76960de1783a75aa.jpg",
+   "data/img/6c4338b9c1064be0.jpg"
+  ],
+  "videos": [],
+  "updated": 1796572590
+ },
+ {
+  "id": 718,
+  "price": 16000000,
+  "price_max": 16000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Chu Trinh",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Phan Chu Trinh Q.Bình Thạnh\n3x21 trệt 2 lầu 4pn 3wc full nt\n16tr",
+  "images": [
+   "data/img/hd_aa76dc1f3e1ee3d8.jpg",
+   "data/img/hd_f1be04e967279e48.jpg",
+   "data/img/hd_db7c2b03a9419a41.jpg",
+   "data/img/hd_50aabf045c1b86e8.jpg",
+   "data/img/hd_0075de0c2dfab605.jpg",
+   "data/img/hd_dbcddbb6f682bf70.jpg"
+  ],
+  "videos": [],
+  "updated": 1796572534
+ },
+ {
+  "id": 717,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Tuý",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Bùi Đình Tuý - Bình Thạnh\n2PN FULL NỘI THẤT có ban công giảm 7tr5\nỞ đc 4ng\nbiên: 4k\nNước 100k/ng\nDvu 200k/phòng\nFree 2 xe, xe thứ 3 thêm 100k/chiếc\nMáy giặt chung, phơi bancol\nThang bộ lầu 3",
+  "images": [
+   "data/img/hd_36cae4177a3602c1.jpg",
+   "data/img/hd_42b2a547f6a79e5b.jpg",
+   "data/img/hd_7143daa5218149eb.jpg",
+   "data/img/hd_03512e1e37d6885d.jpg",
+   "data/img/hd_842229be2c5705c4.jpg",
+   "data/img/hd_66fc1179a9acc8f8.jpg",
+   "data/img/hd_c50686867b812976.jpg",
+   "data/img/hd_c2358f9f93ce3091.jpg",
+   "data/img/204e7d03280b95d5.jpg",
+   "data/img/9b84f3feed2ba31c.jpg",
+   "data/img/9b064dcaa86bc1fe.jpg"
+  ],
+  "videos": [],
+  "updated": 1796572465
+ },
+ {
   "id": 716,
   "price": 4000000,
   "price_max": 5200000,
@@ -31973,36 +32184,6 @@
   "src": "kho"
  },
  {
-  "id": 5216,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Đình Tuý",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Hiện trống 2 mã 203 và 403\nChủ nhà: Thiên Thiên",
-  "images": [
-   "data/img/kv_0c189074251435b1.jpg",
-   "data/img/kv_89d49daaa93a6f21.jpg",
-   "data/img/kv_826b3a998af8d825.jpg"
-  ],
-  "videos": [],
-  "updated": 1794891480,
-  "src": "kho"
- },
- {
   "id": 5272,
   "price": 7800000,
   "price_max": 8300000,
@@ -39071,37 +39252,6 @@
   "src": "kho"
  },
  {
-  "id": 5469,
-  "price": 12000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Phan Văn Trị",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "nuôi thú cưng"
-  ],
-  "description": "Các loại phí\nĐiện : 4k/kwh\nNước: 150k/người\nPhí dv : 300k/ 1 phòng\nxe: free 2 xe\nKo nuôi pet, giữ vệ sinh sạch sẽ\nCọc 12 tháng 1,5 tháng\nThời gian giữ phòng tối đa là 7 ngày kể từ ngày phát sinh cọc\nThanh toán tiền nhà tháng đầu và cọc mới giữ phòng\nThanh toán các tháng sau từ ngày 01-05 hằng tháng",
-  "images": [
-   "data/img/kv_246c689ccd9af9b3.jpg",
-   "data/img/kv_027553ed8b948540.jpg",
-   "data/img/kv_b5b1c8cd9378fc0f.jpg"
-  ],
-  "videos": [],
-  "updated": 1794202260,
-  "src": "kho"
- },
- {
   "id": 5735,
   "price": 7500000,
   "price_max": null,
@@ -44762,38 +44912,6 @@
   ],
   "videos": [],
   "updated": 1793507940,
-  "src": "kho"
- },
- {
-  "id": 5213,
-  "price": 7500000,
-  "price_max": 10000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Đình Tuý",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "nuôi thú cưng"
-  ],
-  "description": "Điện: 4k2\nNước: 100k/ng\nQuản lý: 150k/ng\nNuôi PET có phí",
-  "images": [
-   "data/img/kv_1fff0eb77824f678.jpg",
-   "data/img/kv_5052f0f599444adc.jpg",
-   "data/img/kv_e35b51b35c47f876.jpg"
-  ],
-  "videos": [],
-  "updated": 1793507820,
   "src": "kho"
  },
  {
