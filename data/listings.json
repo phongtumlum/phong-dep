@@ -1,5 +1,38 @@
 [
  {
+  "id": 784,
+  "price": 12500000,
+  "price_max": 12500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lý Thái Tô",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "Lý Thái Tô Quận 10\nbên mình trống căn lầu 8 giá 12tr5. Các bạn/anh/chị có khách dẫn giúp mình nhé\nChi phí bao gồm\nĐiện 4.000/kw\nNước 20.000/khối\nDv phòng 200.000/phòng\nXe free tối đa 2 xe\nBên mình ko nhận gửi xe điện . Ko cho xài bếp ga, ko nuôi pet mọi người nhé\nMọi người dẫn khách vui lòng gọi mình trước 30 phút - 1 tiếng nhé\nCảm ơn mọi người",
+  "images": [],
+  "videos": [
+   {
+    "src": "data/vid/v_084e7d2ae9850bc7.mp4",
+    "poster": "data/vid/v_084e7d2ae9850bc7.jpg"
+   }
+  ],
+  "updated": 1796658826
+ },
+ {
   "id": 781,
   "price": 7500000,
   "price_max": 7500000,
