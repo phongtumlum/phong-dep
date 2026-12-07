@@ -1,5 +1,307 @@
 [
  {
+  "id": 773,
+  "price": 4200000,
+  "price_max": 4200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Thiện Thuật",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "4tr2\nFull nội thất\nFree xe\nNguyễn Thiện Thuật Bình Thạnh",
+  "images": [
+   "data/img/hd_45acb8a196984625.jpg",
+   "data/img/hd_eaca124dc73b2315.jpg",
+   "data/img/hd_71a477afedb9e1ea.jpg",
+   "data/img/hd_30b254bac835357a.jpg",
+   "data/img/hd_9cd7c850d51933e6.jpg",
+   "data/img/hd_25ae686125f13a21.jpg",
+   "data/img/hd_8c2126f878d84ff3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796658004
+ },
+ {
+  "id": 772,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đinh Bộ Lĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Đinh Bộ Lĩnh Bình\nThạnh\n4tr5",
+  "images": [],
+  "videos": [],
+  "updated": 1796658003
+ },
+ {
+  "id": 771,
+  "price": 4500000,
+  "price_max": 4700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Mã 102 : giá 4tr7 full nội thất , không lấy giường bay -200k là 4tr5\nĐịa chỉ phạm văn đồng bình thạnh ( bên hông cầu bình lợi )",
+  "images": [
+   "data/img/hd_8ee63ae21e4f6258.jpg",
+   "data/img/hd_d9572b2eb687e362.jpg",
+   "data/img/hd_d86f4fa0cff7a931.jpg",
+   "data/img/hd_3725d0ae68fd73d7.jpg",
+   "data/img/hd_791d6788a40766ea.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_cd3a0a14202e7c3d.mp4",
+    "poster": "data/vid/v_cd3a0a14202e7c3d.jpg"
+   }
+  ],
+  "updated": 1796657946
+ },
+ {
+  "id": 770,
+  "price": 4300000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Địa chỉ phạm văn đồng bình thạnh ( bên hông cầu bình lợi )\nMã ban công trước 401: giá 5tr full nội thất , không lấy giường bay trừ 200k là 4tr8\nĐịa chỉ phạm văn đồng bình thạnh ( bên hông cầu bình lợi )\n42 hoàng hoa thám\nFull đồ\n5tr\nMẫu này giá 4tr3 ở 80 dương quảng hàm ngay cổng sau đại học văn lang cơ sở 3",
+  "images": [
+   "data/img/hd_8ee63ae21e4f6258.jpg",
+   "data/img/hd_d9572b2eb687e362.jpg",
+   "data/img/hd_d86f4fa0cff7a931.jpg",
+   "data/img/hd_3725d0ae68fd73d7.jpg",
+   "data/img/hd_791d6788a40766ea.jpg",
+   "data/img/hd_e3a7350313e9a874.jpg",
+   "data/img/hd_914c486102abfd6b.jpg",
+   "data/img/hd_d69b2e4065ba0b83.jpg",
+   "data/img/ae10a9824fd6c142.jpg",
+   "data/img/c24ff1639d3b4a9f.jpg",
+   "data/img/0e2b5ab6633abf26.jpg",
+   "data/img/453f87a84fd90ad2.jpg",
+   "data/img/349e67f914309461.jpg",
+   "data/img/5acd40695801f9b1.jpg",
+   "data/img/6b3062fbd2b79e81.jpg",
+   "data/img/d9e5492ef797da07.jpg",
+   "data/img/9e549af746017c39.jpg",
+   "data/img/fed1f5f161bc3fd6.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_cd3a0a14202e7c3d.mp4",
+    "poster": "data/vid/v_cd3a0a14202e7c3d.jpg"
+   }
+  ],
+  "updated": 1796657859
+ },
+ {
+  "id": 769,
+  "price": 4500000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "549 XVNT BÌNH THẠNH\n5tr2\nThang máy\nTin nhắn đã được thu hồi\nPhòng cửa số sau : 402. Giá 4tr5 full nội thất ( thêm giường +200k)\nĐiện 3800 nước 100 dv 200/phong",
+  "images": [
+   "data/img/hd_2f5d6bd6478890fa.jpg",
+   "data/img/hd_7c32d72048ff0741.jpg",
+   "data/img/hd_8f0fce2831a60fe7.jpg",
+   "data/img/hd_be75b421288374e0.jpg",
+   "data/img/hd_9cb07882d69c1529.jpg",
+   "data/img/hd_cec589395ca9860c.jpg",
+   "data/img/hd_149b6f25eef82a06.jpg",
+   "data/img/hd_8d080f67236f0a29.jpg",
+   "data/img/08cb199c2dfbd923.jpg",
+   "data/img/9eebdd1e8b083dcf.jpg"
+  ],
+  "videos": [],
+  "updated": 1796657784
+ },
+ {
+  "id": 768,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 22",
+  "street": "Nguyễn Hữu Cảnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Địa chỉ: Nguyễn Hữu Cảnh, phường 22, Bình Thạnh.\nFull nội thất mới 100%\nlau trét : p01\ntrống sẵn\nĐiện 3,800k, nước 100k/người, dịch vụ 150k/phòng, xe 100k/chiếc.\ntầ Mã : 103 thang máy\nfĐia chỉ: 282 Bùi Hữu Nghĩa Bình Thạnh\nENGiá:4tr5 ®#",
+  "images": [
+   "data/img/hd_95e1e87d618c528a.jpg",
+   "data/img/hd_f8e44ef3b87e7aab.jpg",
+   "data/img/hd_aff6005864d66579.jpg",
+   "data/img/hd_e417d09c19b861b0.jpg",
+   "data/img/hd_bcdf47f0722ada29.jpg",
+   "data/img/hd_aea8f4093b1d1df5.jpg",
+   "data/img/hd_a979b4b801b35f86.jpg",
+   "data/img/hd_97a0e582edcbb52d.jpg",
+   "data/img/6a925c11a2c80437.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_cf51a3301435eadf.mp4",
+    "poster": "data/vid/v_cf51a3301435eadf.jpg"
+   }
+  ],
+  "updated": 1796657700
+ },
+ {
+  "id": 767,
+  "price": 4300000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": 28.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "[Trống sẵn (tối đa 3 bạn 3 xe)\nĐiện Biên Phủ (ngay ga metro tân cảng)\nPhòng cửa số 28m2 sẵn máy lạnh/tủ lạnh/tủ bếp/tủ đồ/máy nước nóng\ns8PG02: 4tr8\ns P102 & 303: 5tr2\nĐiện 4k\nNước 25k\nPhí dịch vụ 200\nNhận xe điện ko sạc, nuôi pet mèo.\nGiá:4tr8 giảm 4tr3",
+  "images": [
+   "data/img/hd_e9e5a13855dad1e6.jpg",
+   "data/img/hd_fef9f313ccd8711b.jpg",
+   "data/img/hd_385ba01d1641f2c1.jpg",
+   "data/img/hd_149116f1b292cafd.jpg",
+   "data/img/hd_d33b9b6b1c1baa56.jpg",
+   "data/img/hd_413023ad173f3ab3.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_a1b824b71e755dda.mp4",
+    "poster": "data/vid/v_a1b824b71e755dda.jpg"
+   }
+  ],
+  "updated": 1796657627
+ },
+ {
+  "id": 766,
+  "price": 4300000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Quốc Lộ",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Quốc Lộ 13 Bình Thạnh\n4tr3\nThang máy\nQuốc Lộ 13 Bình Thạnh\n4tr5\nThang máy",
+  "images": [
+   "data/img/hd_a5a3019c2e8520fd.jpg",
+   "data/img/hd_5846cccf6eae4348.jpg",
+   "data/img/hd_e195b29ba2ca9561.jpg",
+   "data/img/320a8446ceb0b7e5.jpg",
+   "data/img/ee7fcfe82e679244.jpg",
+   "data/img/58e91c09a9c275d2.jpg",
+   "data/img/1d8702205c19ab8c.jpg",
+   "data/img/dbd2f76b44757e80.jpg",
+   "data/img/0e4d17446c2c2677.jpg",
+   "data/img/5425651d3ff12fdb.jpg",
+   "data/img/9da51656bf7a1a5e.jpg",
+   "data/img/eb70064aa23163f3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796657316
+ },
+ {
   "id": 763,
   "price": 4200000,
   "price_max": 4200000,
@@ -37840,42 +38142,6 @@
   ],
   "videos": [],
   "updated": 1794282060,
-  "src": "kho"
- },
- {
-  "id": 5391,
-  "price": 4450000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 20.0,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Hữu Cảnh",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt chung",
-   "full nội thất",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp"
-  ],
-  "description": "Phòng 402 (thang bộ)\nDiện tích: 15 – 20m²\nFull nội thất: Giường, nệm, tủ quần áo, kệ bếp, máy lạnh\nĐiện: 4k/kWh\nNước: 100k/người/tháng\nXe: 100k/chiếc/tháng\nDịch vụ: 200k/phòng/tháng (Rác, Wifi, máy giặt chung, vệ sinh, quản lý)\nTủ lạnh: +200k/tháng\nChính sách cọc & giữ phòng: Cọc tối thiểu 2tr, bổ sung đủ cọc trong vòng 3 ngày, giữ phòng tối đa 7 ngày",
-  "images": [
-   "data/img/kv_dc813ff8e10df348.jpg",
-   "data/img/kv_ab5aa9860b18a5c1.jpg",
-   "data/img/kv_7d0093cb73119f53.jpg"
-  ],
-  "videos": [],
-  "updated": 1794282000,
   "src": "kho"
  },
  {
