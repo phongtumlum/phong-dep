@@ -1,5 +1,42 @@
 [
  {
+  "id": 806,
+  "price": 4500000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Cập nhật dự án: Chu Văn An, Bình Thạnh\n5tr\nĐiện: 4k, Nước: 100k/người, Dịch vụ: 200k/phòng, Xe free 2 xe\nNội thất full\nGiặt phơi chung\nTối đa 2 người 2 xe\nChưa có hình sẵn :Phòng\nTƠI - 4tr5",
+  "images": [
+   "data/img/hd_05e071138d247aad.jpg",
+   "data/img/hd_ccfb80a41c02cc01.jpg",
+   "data/img/hd_422c67f919298031.jpg",
+   "data/img/hd_b1ebe044be33b5cd.jpg",
+   "data/img/hd_501547f5980b56b7.jpg",
+   "data/img/hd_a5ce7597d54c0472.jpg",
+   "data/img/hd_70bb02f0b0dc632b.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_a3c2b4f90405a898.mp4",
+    "poster": "data/vid/v_a3c2b4f90405a898.jpg"
+   }
+  ],
+  "updated": 1796685661
+ },
+ {
   "id": 802,
   "price": 7000000,
   "price_max": 7200000,
