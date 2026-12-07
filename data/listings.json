@@ -1,5 +1,32 @@
 [
  {
+  "id": 774,
+  "price": 9300000,
+  "price_max": 9300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Trống",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "Trống\n2PN - 1p khachd bếp - ban công cửa số\nGiá giảm : 9tr3 chốt nha",
+  "images": [],
+  "videos": [],
+  "updated": 1796658158
+ },
+ {
   "id": 773,
   "price": 4200000,
   "price_max": 4200000,
