@@ -1,5 +1,150 @@
 [
  {
+  "id": 802,
+  "price": 7000000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": 35.0,
+  "district": "Bình Thạnh",
+  "ward": "Phường 26",
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công"
+  ],
+  "description": "Địa chỉ: Chu Văn An, P26, Bình Thạnh (gần ngã tư Chu Văn An - Định Bộ Lĩnh)\nGiá: 7tr2 fix 7tr\nTầng 3\nDiện tích: 35m2, ban công rộng, cửa số lớn, view đẹp.\nNội thất: full, mới, MÁY GIẶT RIÊNG, máy hút mùi.\nSố lượng xe: 3 xe, FREE.\nThú cưng: chỉ nhận mèo.\nKHÔNG NHẬN CHÓ, XE ĐIỆN, NGƯỜI NƯỚC NGOÀI.\nTình trạng: NHẬN PHÒNG NGAY\nChi phí: Điện 4k/kw, Nước 150k/người, Dịch vụ 200k/phòng",
+  "images": [
+   "data/img/hd_afc24408e0c626ce.jpg",
+   "data/img/hd_7fddebb53622c51e.jpg",
+   "data/img/hd_9704fd2ef85dd241.jpg",
+   "data/img/hd_7977a80aab18fa99.jpg",
+   "data/img/hd_7922f5a152996063.jpg",
+   "data/img/hd_c9b2d67335f0af87.jpg"
+  ],
+  "videos": [],
+  "updated": 1796685433
+ },
+ {
+  "id": 800,
+  "price": 6400000,
+  "price_max": 6400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Trường Toản",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr4 trệt\n1PN tách bếp\nFull nội thất máy giặt riêng\nVõ Trường Toản Bình Thạnh",
+  "images": [
+   "data/img/hd_9fbba6991c68403a.jpg",
+   "data/img/hd_0b129d94f9925f76.jpg",
+   "data/img/hd_f75ea1897ac8ee60.jpg",
+   "data/img/hd_c8edf3cdbf302e7d.jpg",
+   "data/img/hd_1067af75de067cae.jpg",
+   "data/img/hd_54e7994aa71289bd.jpg",
+   "data/img/hd_8cb26e0c5aa3bc73.jpg",
+   "data/img/hd_f8f56f8c4f4d204c.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_94776712f50032f4.mp4",
+    "poster": "data/vid/v_94776712f50032f4.jpg"
+   }
+  ],
+  "updated": 1796685347
+ },
+ {
+  "id": 799,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Nguyễn Văn Đậu Bình Thạnh\n6tr5 ban công",
+  "images": [
+   "data/img/hd_b800cb4bfc17d269.jpg",
+   "data/img/hd_63cfe62a903d1f6a.jpg",
+   "data/img/hd_c60be72c05486d27.jpg",
+   "data/img/hd_ef90a3ec075ed545.jpg",
+   "data/img/hd_ea3790bc247c8c9f.jpg",
+   "data/img/hd_f0b88eefa549d143.jpg",
+   "data/img/hd_37cda7c2c503305d.jpg",
+   "data/img/hd_882cef6b38b4a35c.jpg",
+   "data/img/9ec3fca185e090c1.jpg",
+   "data/img/42c97d88d811b3d0.jpg",
+   "data/img/8da1ca3081df9010.jpg",
+   "data/img/8504645528bf239e.jpg",
+   "data/img/880539595b8a80ef.jpg",
+   "data/img/5e821157d8d1b1d7.jpg",
+   "data/img/252d34f4c94f6184.jpg",
+   "data/img/5884b45930d469ea.jpg",
+   "data/img/88323dcc8c88f6b5.jpg",
+   "data/img/a7287e364b8f57a9.jpg",
+   "data/img/bd25703d69908772.jpg",
+   "data/img/dc18443f7475dc2e.jpg",
+   "data/img/dd0de93ad701188e.jpg",
+   "data/img/daa998e8bf138feb.jpg",
+   "data/img/d8a95ef26e5efd6d.jpg",
+   "data/img/f5b08b4403ab0b54.jpg",
+   "data/img/5fad740514cc79d2.jpg",
+   "data/img/9ae4d41d6a657f12.jpg",
+   "data/img/cee02df201ffcc6c.jpg",
+   "data/img/fd4ae33558fd2f02.jpg",
+   "data/img/fb310008e28fcf82.jpg",
+   "data/img/217d704b98d5474d.jpg",
+   "data/img/f78ac8d1cafbef41.jpg",
+   "data/img/149da4fe4f0eda4e.jpg",
+   "data/img/fdd626a4f634bff5.jpg",
+   "data/img/3d23bafe98849643.jpg",
+   "data/img/f231c3f470d99567.jpg",
+   "data/img/0a08d2f8d53d0b0f.jpg",
+   "data/img/dfad457fef7489b1.jpg",
+   "data/img/f170741b33a10276.jpg",
+   "data/img/911fa19f34e96238.jpg",
+   "data/img/199e2cfd22b018ae.jpg",
+   "data/img/774dda3ef67c6e8a.jpg",
+   "data/img/8f7278bb6feffb77.jpg"
+  ],
+  "videos": [],
+  "updated": 1796685275
+ },
+ {
   "id": 797,
   "price": 4200000,
   "price_max": 4200000,
