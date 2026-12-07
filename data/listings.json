@@ -1,5 +1,281 @@
 [
  {
+  "id": 763,
+  "price": 4200000,
+  "price_max": 4200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 13",
+  "street": "Lầu 2:phòng 202",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "gác",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Giá 4tr2\nNhà 167 Đặng Thùy Trâm p13 bình thạnh\nVị trí :lầu 2:phòng 202 (duplex)\nnội thất: máy lạnh,tủ lạnh,bếp,\ntrống sẵn\n(@? Cho ở 2 người\nĐiện 3800/kw\nNước 100k / người\nDV: 150k/ phòng\nXe 100/xe\nGiờ tự do ,khoá Vân tay",
+  "images": [
+   "data/img/hd_913806bb13814567.jpg",
+   "data/img/hd_bbe387aa382d1cd6.jpg",
+   "data/img/hd_b5283f1c0bd827cc.jpg",
+   "data/img/hd_7ef68413ffd69afc.jpg",
+   "data/img/hd_1e5770212e3dfae0.jpg",
+   "data/img/hd_f38774cc619a5ee9.jpg",
+   "data/img/bff0c2cf59d923f6.jpg",
+   "data/img/8ab8f48ce33483c3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796657023
+ },
+ {
+  "id": 762,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "4tr5 lầu 1\nFull nội thất\nFree xe\nPhan Văn Trị Gò Vấp",
+  "images": [
+   "data/img/hd_1873b6d64cbb1233.jpg",
+   "data/img/hd_cba1c8814d6d38f6.jpg",
+   "data/img/hd_59eebfbef372d92d.jpg",
+   "data/img/hd_83e93545b217fd25.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656977
+ },
+ {
+  "id": 761,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác",
+   "full nội thất"
+  ],
+  "description": "Địa Chỉ: Xô Viết Nghệ Tĩnh, Bình Thạnh\nPhòng 305 lầu 3, THANG MÁY, có gác, cửa sổ, full nội thất, giá 4tr8 (nhận 2 xe )\nĐANG TRỐNG",
+  "images": [
+   "data/img/hd_34cb7f7d4e6b3d48.jpg",
+   "data/img/hd_20c5a0a9488b186c.jpg",
+   "data/img/hd_cc5323e1a93229c3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656950
+ },
+ {
+  "id": 760,
+  "price": 3800000,
+  "price_max": 4200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bảo vệ"
+  ],
+  "description": "3tr8 4tr2\nNội thất tùy phòng\nCó bảo vệ\nNguyễn Xí Bình Thạnh",
+  "images": [
+   "data/img/hd_075c35654fdda5f3.jpg",
+   "data/img/hd_4a64fe925dad518a.jpg",
+   "data/img/hd_eb3803bb395e9512.jpg",
+   "data/img/hd_d02e06c5897aaa78.jpg",
+   "data/img/hd_f74eb65d49670bcc.jpg",
+   "data/img/hd_071d0ea4872297a2.jpg",
+   "data/img/hd_4b8e2ab352b6805e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656875
+ },
+ {
+  "id": 759,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác"
+  ],
+  "description": "Phan Văn Trị - Bình Thạnh\n7tr duplex\nThang máy\nĐiện 4k\nNước ng\nDịch vụ 150k\nXe free\nT1:05",
+  "images": [
+   "data/img/hd_7388d3a8b8860d00.jpg",
+   "data/img/hd_8189596a6e674586.jpg",
+   "data/img/hd_c6a3eb1b4c50abc8.jpg",
+   "data/img/hd_f3d118c20e82d9b8.jpg",
+   "data/img/hd_d10a8f4ff7405497.jpg",
+   "data/img/hd_0c0bf2866e29193b.jpg",
+   "data/img/hd_c44112a7976b0efc.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656804
+ },
+ {
+  "id": 758,
+  "price": 4700000,
+  "price_max": 4700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": null,
+  "street": "Nguyễn Bỉnh Khiêm",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "4tr7 trệt\nFull nội thất\nMáy giặt riêng\nNguyễn Bỉnh Khiêm Gò Vấp\n1/16 dc",
+  "images": [
+   "data/img/hd_22a409220d91d167.jpg",
+   "data/img/hd_7b0941f7e0ba40a2.jpg",
+   "data/img/hd_67248c15b20b5fce.jpg",
+   "data/img/hd_38b511a1ac9c598d.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_4820b56072b9bef1.mp4",
+    "poster": "data/vid/v_4820b56072b9bef1.jpg"
+   }
+  ],
+  "updated": 1796656753
+ },
+ {
+  "id": 757,
+  "price": 4000000,
+  "price_max": 4000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 25",
+  "street": "Tân Cảng - Phường Thạnh Mỹ Tây",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 20/12",
+  "available_date": "2026-12-20",
+  "amenities": [],
+  "description": "Địa chỉ: Tân Cảng - phường Thạnh Mỹ Tây(p25 cũ)\nTrống phòng 301 - 4tr\nmã search 20301",
+  "images": [
+   "data/img/hd_9a89463315544ac0.jpg",
+   "data/img/hd_c452b74cee1c117f.jpg",
+   "data/img/hd_9d72024c5e9e44dc.jpg",
+   "data/img/hd_ea7f87e2095bb632.jpg",
+   "data/img/hd_ca32024431ff3da8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656707
+ },
+ {
+  "id": 756,
+  "price": 4200000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "ban công",
+   "gác",
+   "máy lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Mã Phòng:trống sẵn mã 203\nĐịa chỉ: Nơ Trang Long\nÑ Giá: 4tr2 /tháng.\nTình trạng phòng: Máy lạnh mới.\nKệ bếp.Ban công riêng.\nPhòng thoáng\nGác cao\ns5 khnuoi thú cưng\nChi phí\nĐiện 3.8k/Kwh; Nuớc: 120k /người; Dịch vụ: 200k/phòng\nXÍ{Ở tối đa 3 người 2 xe\nGiờ giấc tự do, ra vào vân tay. Thẻ từ , không chung chủ, máy giặt chung\nphòng 305 ngày 20/12 trống\nGiá 4tr8\ntình trạng phòng: Lầu 3 + máy lạnh + gác + bếp + cửa số hành lang",
+  "images": [
+   "data/img/hd_4aa6a55a344571da.jpg",
+   "data/img/hd_b930a7c3661502a5.jpg",
+   "data/img/hd_f2579c260abaa1ae.jpg",
+   "data/img/hd_6aa892b7aeda72e0.jpg",
+   "data/img/hd_de87093cac475ba7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796656661
+ },
+ {
   "id": 755,
   "price": 7000000,
   "price_max": 7000000,
