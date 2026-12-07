@@ -1,5 +1,42 @@
 [
  {
+  "id": 788,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 6",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "2PN Đường Q6 gần Q5\nGiá 9tr5 thương lượng mạnh chốt\nMã căn hộ: T06086301",
+  "images": [
+   "data/img/hd_5235a1d2a77abeec.jpg",
+   "data/img/hd_159c09d1e0e88f02.jpg",
+   "data/img/hd_145ab91f0c278921.jpg",
+   "data/img/hd_a5a7d81297debab0.jpg",
+   "data/img/hd_e8ae77dbe52d9a3f.jpg",
+   "data/img/hd_cf626f3f254eee6b.jpg",
+   "data/img/hd_1bb3887d49030a7f.jpg",
+   "data/img/hd_515c4f3cc683468a.jpg",
+   "data/img/462f63b3ccf11a3d.jpg",
+   "data/img/7796f203319b01ec.jpg",
+   "data/img/69a2ec96499f6bb4.jpg",
+   "data/img/ce62d18f2100f544.jpg"
+  ],
+  "videos": [],
+  "updated": 1796658975
+ },
+ {
   "id": 784,
   "price": 12500000,
   "price_max": 12500000,
