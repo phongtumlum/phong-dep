@@ -1,5 +1,42 @@
 [
  {
+  "id": 843,
+  "price": 6100000,
+  "price_max": 6100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Trương Quốc Dung",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Trống sẵn - Checkin Ngay\nMã 102 : 6.100.000\nTrương Quốc Dung, quận Phú Nhuận , TP HCm\nÝ' Tiện ích nổi bật\nChi phí rẻ: Điện 4k - Nước 100k - DV 200k\nNhận tối đa 3 người / 2 xe\nAII",
+  "images": [
+   "data/img/hd_24ed759b822a421f.jpg",
+   "data/img/hd_a828f78896a29fae.jpg",
+   "data/img/hd_afc5134ac277a50b.jpg",
+   "data/img/hd_ba906a3dce25f076.jpg",
+   "data/img/hd_184e2046974b902d.jpg",
+   "data/img/hd_f6d49ebb8470d979.jpg",
+   "data/img/hd_18c6a5e8473a8434.jpg",
+   "data/img/hd_d634ce44a5245b55.jpg",
+   "data/img/8e21d89f505ec192.jpg",
+   "data/img/d90def719e6f57f5.jpg",
+   "data/img/9e75510ca459496f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745962
+ },
+ {
   "id": 842,
   "price": 16000000,
   "price_max": 16000000,
