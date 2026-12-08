@@ -1,5 +1,250 @@
 [
  {
+  "id": 832,
+  "price": 13800000,
+  "price_max": 13800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Nguyễn Xí, bình thạnh\nPhòng 202, 2PN cửa sổ, lầu 2 thang máy\nGiá 13tr8, 31.12 trống (có thể thương lượng trả sớm)\nĐiện 4k, nước 150k/1ng, phí dv 200k/1ph",
+  "images": [
+   "data/img/hd_60ac5acce0b24518.jpg",
+   "data/img/hd_6e03bd746d3c91c4.jpg",
+   "data/img/hd_30a8b61bce4fdaee.jpg",
+   "data/img/hd_6a1c895978fd5d6a.jpg",
+   "data/img/hd_8008151f7bf0c263.jpg",
+   "data/img/hd_149ae504efd6196d.jpg",
+   "data/img/hd_67f0eceae4de9e19.jpg",
+   "data/img/hd_af967240809629bf.jpg",
+   "data/img/4289df5692155ef8.jpg",
+   "data/img/4b6254553c60d2b5.jpg",
+   "data/img/95fd0c3cd3595fc2.jpg",
+   "data/img/63ea5a7bb7eb3550.jpg",
+   "data/img/896be398de02c3ee.jpg",
+   "data/img/97c1eb424826e7f9.jpg",
+   "data/img/f677227b8d850af4.jpg",
+   "data/img/01bc49d36d30006b.jpg",
+   "data/img/8b476b9372318aac.jpg",
+   "data/img/9e4856a1921e8c65.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_0df28dcf7f376607.mp4",
+    "poster": "data/vid/v_0df28dcf7f376607.jpg"
+   }
+  ],
+  "updated": 1796744966
+ },
+ {
+  "id": 831,
+  "price": 14900000,
+  "price_max": 14900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Cửu Vân",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "14tr9 ban công\n2PN 2WC\nFull nội thất\nMáy giặt sấy riêng\nNguyễn Cửu Vân Bình Thạnh",
+  "images": [
+   "data/img/hd_4e8c6d9411568fc2.jpg",
+   "data/img/hd_455a19d857afb219.jpg",
+   "data/img/hd_2dde941a51c8e285.jpg",
+   "data/img/hd_a207f0893b584d6d.jpg",
+   "data/img/hd_42c5ae2e8d060479.jpg",
+   "data/img/hd_408156b9b3587a98.jpg",
+   "data/img/hd_b511952c5e438568.jpg",
+   "data/img/hd_bbab20735e79f8f9.jpg",
+   "data/img/7528ebaf10c9930f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744896
+ },
+ {
+  "id": 830,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Chu Văn An",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Địa chỉ: Chu Văn An, Bình Thạnh\nPhòng Tầng Trệt 001,rộng 40m2 có 2 phòng ngủ,sân sau, giá 7tr2, có chỗ đậu xe oto free (nhận 4 xe)\nĐANG TRỐNG",
+  "images": [
+   "data/img/hd_9ae930bf97a9c632.jpg",
+   "data/img/hd_5d8efbdb0b8846d7.jpg",
+   "data/img/hd_a679bdbdadd82529.jpg",
+   "data/img/hd_5205a32f5b7d4b95.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_4910cf6fb0ab9608.mp4",
+    "poster": "data/vid/v_4910cf6fb0ab9608.jpg"
+   }
+  ],
+  "updated": 1796744848
+ },
+ {
+  "id": 829,
+  "price": 10000000,
+  "price_max": 11500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "tế P101 (trệt) trống sẵn\nGiá 11,5tr chốt 10tr8\n[Nội Thất: full\nlếj Chi phí\nĐiện 4k, nước 100k, dv 200k/p, xe 100k.\nTối đa 6 người - 6 xe (Nhiều xe hơn gửi bãi gần nhà). Nhà có thang máy hầm xe pccc đạt\n10tr ban công ở dc\n2PN riêng biệt\nFull nội thất",
+  "images": [
+   "data/img/hd_11323ef9a3794f42.jpg",
+   "data/img/hd_875b17b669ad5ac8.jpg",
+   "data/img/hd_078b614d44babb40.jpg",
+   "data/img/hd_d82d62d5afc5e7b7.jpg",
+   "data/img/hd_a005d67af6b5f60e.jpg",
+   "data/img/hd_fc2a3e39aa1dc339.jpg",
+   "data/img/hd_5ebc0dc234c9386e.jpg",
+   "data/img/hd_1b032330ff4b0fa9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744781
+ },
+ {
+  "id": 828,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": 50.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đường Số T1",
+  "type": null,
+  "layout": "2PN / 3PN",
+  "layouts": [
+   "2PN",
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Địa chỉ: đường số T1 Bình Thạnh ( cách mặt tiền PXL 50m, đường 2 xe tải chánh nhau )\ntrạng thái: trống sẵn\nGiá: 10tr ( full nội thất, máy giặt riêng )\nlầu 2 thang bộ thoải, có thang hàng để chuyển đồ lầu cao\nĐiện: 4k\nnước: 120k/ng\npdv: 200k/phòng\nXe free 2c\n[ đội 153 Quốc Lộ 13 - Bình thạnh.",
+  "images": [
+   "data/img/hd_189a6f1dd6d29e7e.jpg",
+   "data/img/hd_eb6558ca5876dbb1.jpg",
+   "data/img/hd_9588929566d215bd.jpg",
+   "data/img/hd_2c7d5e82a6b2674d.jpg",
+   "data/img/hd_2f78ff80a43832d8.jpg",
+   "data/img/hd_abb8156546e7bef3.jpg",
+   "data/img/hd_802fef35392245dd.jpg",
+   "data/img/hd_4038824a10c76ae1.jpg",
+   "data/img/29819600cf98cf63.jpg",
+   "data/img/18bdd87bdc63ad76.jpg",
+   "data/img/d7ebab5ad2cda24a.jpg",
+   "data/img/580ed8fc7ba9883c.jpg",
+   "data/img/8680388388eafacd.jpg",
+   "data/img/c945d85db6139928.jpg",
+   "data/img/4cbb19bcdf2958a9.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_9e0788a4551f1cda.mp4",
+    "poster": "data/vid/v_9e0788a4551f1cda.jpg"
+   }
+  ],
+  "updated": 1796744697
+ },
+ {
+  "id": 827,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": 90.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Thạnh Giá",
+  "type": "căn hộ dịch vụ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Penhouse L6 90m 2pn 2wc Thang Máy CHDV View Lmark Bình Thạnh Giá 12tr Cọc †1\nBình Thạnh\n3 3Ý Y{2pn ban công lớn ngay Phan Xích Long",
+  "images": [
+   "data/img/hd_7b076fdd67fb37ad.jpg",
+   "data/img/hd_4011d7e19309e679.jpg",
+   "data/img/hd_82eea35c3222a921.jpg",
+   "data/img/hd_a63fc7cd288dbaef.jpg",
+   "data/img/hd_fc1a69909dec7156.jpg",
+   "data/img/hd_c040b3cb4a219591.jpg",
+   "data/img/hd_0629faa2d23cf1c7.jpg",
+   "data/img/hd_b2ebfb957145afff.jpg",
+   "data/img/b92262008aa86ab5.jpg",
+   "data/img/f7617dc1c75425bc.jpg",
+   "data/img/32b88a5fe442f614.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744635
+ },
+ {
   "id": 826,
   "price": 4700000,
   "price_max": 5700000,
