@@ -1,5 +1,113 @@
 [
  {
+  "id": 885,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "55 lê văn duyệt bình thạnh\nPhòng 202\nGiá 6tr5\nĐiện 4k/kWh\nNước 120k/người\nXe 100k/chiếc\nPQL 150k/phòng",
+  "images": [
+   "data/img/hd_6c1b8e8533640c04.jpg",
+   "data/img/hd_3ab4a594ecd5875c.jpg",
+   "data/img/hd_66e4402d52eb07d3.jpg",
+   "data/img/hd_9576e19a0e244ed2.jpg",
+   "data/img/hd_a5f95cc8b68ba402.jpg",
+   "data/img/hd_06dca6282e9eca82.jpg",
+   "data/img/hd_a6073a453d496daf.jpg",
+   "data/img/hd_2a6a4b6738a1f30b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796771680
+ },
+ {
+  "id": 884,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 17",
+  "street": "Phan Văn Hân",
+  "type": "căn hộ",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Phan Văn Hân, phường 17, Bình Thạnh\nphòng lầu 5, thang máy, dạng một phòng ngủ ban công\nGiá 12triệu",
+  "images": [
+   "data/img/hd_6124156a1f039b52.jpg",
+   "data/img/hd_ee8ef9fadf04c8a9.jpg",
+   "data/img/hd_eb27796ba8ddc109.jpg",
+   "data/img/hd_b2da007bdbae0f38.jpg",
+   "data/img/hd_7979faec2bf5cd8b.jpg",
+   "data/img/hd_3fa1a14eeaa48dbc.jpg",
+   "data/img/hd_ccf60bd7c1a0a02a.jpg",
+   "data/img/hd_899847fe6ab97bf5.jpg",
+   "data/img/4dcf3263f9cf2289.jpg",
+   "data/img/1322e6e0da81eff8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796771610
+ },
+ {
+  "id": 883,
+  "price": 3750000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "7tr5 ban công\nFull nội thất\nXô Viết Nghệ Tĩnh\nGiảm 3 tháng đầu 3tr750\n5tr9 6tr3\nFull nội thất\nXô Viết Nghệ Tĩnh Bình Thạnh",
+  "images": [
+   "data/img/hd_fc1065434e499b0c.jpg",
+   "data/img/hd_136d655f16cbf419.jpg",
+   "data/img/hd_df362d7e6c7da878.jpg",
+   "data/img/hd_b9f0a482ad331a95.jpg",
+   "data/img/hd_83eee3191291f453.jpg",
+   "data/img/hd_9f0288a6a0a2166e.jpg",
+   "data/img/hd_269340de7cc12d54.jpg",
+   "data/img/hd_fc670f25f14f6fea.jpg",
+   "data/img/d234343f926f1756.jpg",
+   "data/img/a3fa36767cda9faa.jpg"
+  ],
+  "videos": [],
+  "updated": 1796771542
+ },
+ {
   "id": 882,
   "price": 3000000,
   "price_max": 3500000,
