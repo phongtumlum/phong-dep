@@ -1,5 +1,1996 @@
 [
  {
+  "id": 819,
+  "price": 6300000,
+  "price_max": 6300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nơ Trang Long Bình Thạnh\n6tr3\nThang máy",
+  "images": [
+   "data/img/hd_2a0f31a7c8e89aff.jpg",
+   "data/img/hd_9819e4a3049f8f6d.jpg",
+   "data/img/hd_3d5a79f2c445cc6b.jpg",
+   "data/img/hd_16bbfc2e88ebc96e.jpg",
+   "data/img/hd_7c89ce25819e5c08.jpg",
+   "data/img/hd_8771493488ddf843.jpg",
+   "data/img/hd_e5a8b2f56b1e74ca.jpg",
+   "data/img/hd_9fdadad8bfae5ba3.jpg",
+   "data/img/542ac498a4a665f9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743739
+ },
+ {
+  "id": 817,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "6tr cửa sổ\nFull nội thất\nFree xe\nXô Viết Nghệ Tĩnh Bình Thạnh\n1/16 dc",
+  "images": [
+   "data/img/hd_92aa90ec81b92b19.jpg",
+   "data/img/hd_0eabe1e8136098a1.jpg",
+   "data/img/hd_6590030ba075fbab.jpg",
+   "data/img/hd_ba6aa1649cd990d7.jpg",
+   "data/img/hd_d51ebef0201694ed.jpg",
+   "data/img/hd_e1a98e6ccb3673f7.jpg",
+   "data/img/hd_18acc0f7df30c857.jpg",
+   "data/img/hd_aed3e536942139a5.jpg",
+   "data/img/b961f2c433662990.jpg",
+   "data/img/1d1cc4ce888848e3.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_f80c9027213c0d56.mp4",
+    "poster": "data/vid/v_f80c9027213c0d56.jpg"
+   }
+  ],
+  "updated": 1796743641
+ },
+ {
+  "id": 816,
+  "price": 5900000,
+  "price_max": 5900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Oanh",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác"
+  ],
+  "description": "Võ Oanh Bình Thạnh\nDuplex ban công 5tr9\nThang máy",
+  "images": [
+   "data/img/hd_60c1e0a1cb757706.jpg",
+   "data/img/hd_d1cce50bf59b66de.jpg",
+   "data/img/hd_b897cc16dc9bd1f3.jpg",
+   "data/img/81eddb5a39e62ea6.jpg",
+   "data/img/hd_2da26d2996fc383c.jpg",
+   "data/img/hd_97154c5e67e0e07d.jpg",
+   "data/img/hd_0298882d52f330cf.jpg",
+   "data/img/dfc50b47e8664124.jpg",
+   "data/img/84b3760af7733fbc.jpg",
+   "data/img/92d07279c43c6f76.jpg",
+   "data/img/fdf2fdb6fa1ae846.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743572
+ },
+ {
+  "id": 815,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Oanh",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác"
+  ],
+  "description": "Võ Oanh Bình Thạnh\nDuplex 5tr8\nThang máy",
+  "images": [
+   "data/img/8b8ad802f50ac7ac.jpg",
+   "data/img/hd_59dec5b433cea52e.jpg",
+   "data/img/hd_c3d7c87077c15c0f.jpg",
+   "data/img/hd_4bd706370100a688.jpg",
+   "data/img/hd_fa469096d269a84c.jpg",
+   "data/img/hd_e76c863703545ff5.jpg",
+   "data/img/hd_16b7efff6204157f.jpg",
+   "data/img/hd_3a23ecce01136cbd.jpg",
+   "data/img/588407741223ef9c.jpg",
+   "data/img/2c030170413c4050.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743502
+ },
+ {
+  "id": 814,
+  "price": 6400000,
+  "price_max": 6400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Oanh",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác"
+  ],
+  "description": "Võ Oanh Bình Thạnh\nDuplex ban công 6tr4\nThang máy",
+  "images": [
+   "data/img/hd_0a512154e0259531.jpg",
+   "data/img/hd_bd9a2d8991b5f57c.jpg",
+   "data/img/hd_e158400dbb6673a6.jpg",
+   "data/img/hd_aae8362e0a66a98c.jpg",
+   "data/img/hd_3a0ab718510a9523.jpg",
+   "data/img/hd_39d1fd6d3d771020.jpg",
+   "data/img/hd_582e93a3a4b94a0e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743440
+ },
+ {
+  "id": 813,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Điện Biên Phủ\nNhà thang máy\nFull nội thất 6tr8 máy giặt riêng\nĐiện 4k\nNước 120k/ người\nDv 200k/ phòng\nXe 150k/ chiếc",
+  "images": [
+   "data/img/hd_7283d5a948a6a588.jpg",
+   "data/img/hd_8f488dca291ef21d.jpg",
+   "data/img/hd_ebdd8c8efef652b7.jpg",
+   "data/img/hd_7087a84ac2985479.jpg",
+   "data/img/hd_c2ea0cf227186384.jpg",
+   "data/img/hd_4b474a4a62d4f534.jpg",
+   "data/img/hd_a95b7e45b0c59a76.jpg",
+   "data/img/hd_72ca5e6501f3860b.jpg",
+   "data/img/e4f0822b2bde03cc.jpg",
+   "data/img/15e33d27195fe9b8.jpg",
+   "data/img/a66af48238cf6638.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743372
+ },
+ {
+  "id": 812,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": 30.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ung Văn Khiêm",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "Ung Văn Khiêm, Bình Thạnh\nP.201 - TRỐNG 5tr8\nDiện tích 30m2 - Studio - Ở 3 người\nKo nhận xe ĐIỆN - Ko nhận nuôi PET.\nĐiện : 4k — Nước 100k/người - DV 200k/phòng - Xe 120k/xe.\nThang máy",
+  "images": [
+   "data/img/6bf25d842347a072.jpg",
+   "data/img/a8dd6c073031272f.jpg",
+   "data/img/e7ca900c9d6f38ca.jpg",
+   "data/img/5d972729cb9d1ba9.jpg",
+   "data/img/c96a379a1129597c.jpg",
+   "data/img/a7636e0b8e1bcf13.jpg"
+  ],
+  "videos": [],
+  "updated": 1796742958
+ },
+ {
+  "id": 811,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ung Văn Khiêm",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [],
+  "description": "xv Ung Văn Khiêm, Bình Thạnh\nP.405 - TRỐNG\n6tr\nThang máy",
+  "images": [
+   "data/img/b7c8d71d3284500e.jpg",
+   "data/img/61b746535b273a8d.jpg",
+   "data/img/0ac0ed9596c49bc5.jpg",
+   "data/img/hd_48358a038b7137d7.jpg",
+   "data/img/hd_c56f4d020dd62d02.jpg"
+  ],
+  "videos": [],
+  "updated": 1796742698
+ },
+ {
+  "id": 810,
+  "price": 6100000,
+  "price_max": 6100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Thích Quảng Đức",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Thích Quảng Đức Phú Nhuận\n6tr 1/1 ở đc",
+  "images": [
+   "data/img/hd_bed1c456cc3962f7.jpg",
+   "data/img/hd_dac7a77fb153cb22.jpg",
+   "data/img/hd_e280814d4d3b9f2c.jpg",
+   "data/img/hd_68c63375df8bd640.jpg",
+   "data/img/hd_1b23af6005f9b3cf.jpg",
+   "data/img/hd_9529bcad61dcc12e.jpg",
+   "data/img/hd_e60281bbf95773ab.jpg",
+   "data/img/hd_d3acca787e851f05.jpg",
+   "data/img/b676cbbb6c0cfe6d.jpg",
+   "data/img/987a7177ed3beef9.jpg",
+   "data/img/841796773e693f57.jpg"
+  ],
+  "videos": [],
+  "updated": 1796742621
+ },
+ {
+  "id": 809,
+  "price": 7800000,
+  "price_max": 7800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Thạnh Mỹ",
+  "street": "Nguyễn Ngọc Phương",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Ban công\nChỉ còn\nNguyễn Ngọc Phương, p. Thạnh Mỹ Tây\nTRỐNG SẴN\n202 - 7tr8\nĐiện 4k2, Nước 100, Dv 200\nThang máy",
+  "images": [
+   "data/img/hd_91253e618c018907.jpg",
+   "data/img/hd_3d83e8b930c90908.jpg",
+   "data/img/hd_ec0873b095f51e73.jpg",
+   "data/img/hd_6def48619bc6fedf.jpg",
+   "data/img/hd_ac6f70203c3685bf.jpg",
+   "data/img/hd_186d77243bec5448.jpg",
+   "data/img/hd_a541de3ac025e02b.jpg",
+   "data/img/hd_1eff687d3bbe52ef.jpg",
+   "data/img/cf8a393356e2d5f4.jpg",
+   "data/img/f7e2c0c99d9588d8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796742545
+ },
+ {
+  "id": 808,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Trung Trực",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống cuối tháng 12",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Địa chỉ: Nguyễn Trung Trực, Bình Thạnh\nPhòng †T01A - cuối tháng 12 trống: 7tr5\nPCCC đầy đủ\nGiờ giấc tự do , ra vào vân tay máy giặt riêng\nĐiện: 4k , nước 100k/ng, phí dịch vụ 150k/ng (bao gồm xe, rác, máy giặt,wifi)",
+  "images": [
+   "data/img/hd_e7486ccc4cfa0a97.jpg",
+   "data/img/hd_fe569ecd2b6c6b90.jpg",
+   "data/img/hd_58e243ee0401e9f2.jpg"
+  ],
+  "videos": [],
+  "updated": 1796742520
+ },
+ {
+  "id": 6382,
+  "price": 5700000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Đồng Đen",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "",
+  "images": [
+   "data/img/kv_854a64aeef40f8f9.jpg",
+   "data/img/kv_842da894b34ee704.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728680,
+  "src": "kho"
+ },
+ {
+  "id": 6383,
+  "price": 5000000,
+  "price_max": 6900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Đồng Đen",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Điện 4k/Kwh\nNước 100k/người\nDịch vụ 150k/phòng\nXe free 1 xe (Xe gửi bãi đối diện)\nPhòng full nội thất từ A-Z, máy giặt riêng trong phòng",
+  "images": [
+   "data/img/kv_dd2b72862c724d64.jpg",
+   "data/img/kv_41b20aa6564a22d2.jpg",
+   "data/img/kv_403bfe788363b0d7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728680,
+  "src": "kho"
+ },
+ {
+  "id": 6386,
+  "price": 6000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Trần Bình Trọng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Free 1 chỗ để xe\nCửa kính lớn, phòng sáng thoáng, có ban công, wc mới sạch đẹp\nGiường, nệm, máy lạnh, tủ lạnh, bếp, nước nóng đầy đủ\nThang máy\nMáy giặt & sấy\nHầm xe\nKhóa cổng vân tay\nCamera 24/7\nĐiện 4k/kWh\nNước 100k/người\nDV 150k/người",
+  "images": [
+   "data/img/kv_e991171ed521e085.jpg",
+   "data/img/kv_8bb6fce96454e03c.jpg",
+   "data/img/kv_ef82d352402c0094.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728380,
+  "src": "kho"
+ },
+ {
+  "id": 6384,
+  "price": 16000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Ngọc Phương",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Ban công siêu rộng\nTrống sẵn",
+  "images": [
+   "data/img/kv_9635554368ebcf05.jpg",
+   "data/img/kv_edd9adbea79bbe38.jpg",
+   "data/img/kv_ed96455f153907c5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728320,
+  "src": "kho"
+ },
+ {
+  "id": 5664,
+  "price": 6500000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "P 302 trống sẵn",
+  "images": [
+   "data/img/kv_3d0460cd76127263.jpg",
+   "data/img/kv_0e3545f61a067eeb.jpg",
+   "data/img/kv_0e3394b602d4f64d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728200,
+  "src": "kho"
+ },
+ {
+  "id": 6395,
+  "price": 7000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 8",
+  "ward": null,
+  "street": "Dương Bá Trạc",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "giảm giá đặc biệt tới Tết\nban công",
+  "images": [
+   "data/img/kv_d1c7689f28afdcf0.jpg",
+   "data/img/kv_1d7d206b7b939ebe.jpg",
+   "data/img/kv_182d0b113527e695.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728140,
+  "src": "kho"
+ },
+ {
+  "id": 6355,
+  "price": 6800000,
+  "price_max": 8800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Đường 3/2",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "Thang máy\nHầm xe\nKhoá phòng vân tay\nBan công\n2 Cửa sổ trời\nLầu 2 và Lầu 3",
+  "images": [
+   "data/img/kv_43e0e45f7587dc18.jpg",
+   "data/img/kv_b0ff17a9247e154a.jpg",
+   "data/img/kv_ac2fdb6852b317e8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796728080,
+  "src": "kho"
+ },
+ {
+  "id": 5312,
+  "price": 7000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": 30.0,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Hồng Hà",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Trống sẵn 103 lầu 1\nBan công thoáng mát\nNhà mới 30m2 full nội thất\nMáy giặt riêng",
+  "images": [
+   "data/img/kv_a63b350c1c021d19.jpg",
+   "data/img/kv_83f05f6bcef535cc.jpg",
+   "data/img/kv_26a276247fc50004.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727960,
+  "src": "kho"
+ },
+ {
+  "id": 5768,
+  "price": 5300000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Võ Văn Tần",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Mã phòng 302 - full nội thất, máy giặt riêng, cửa sổ lớn, thang bộ\nFree 2 xe (KO NHẬN XE ĐIỆN)\nĐiện 4k\nNước 100k/ng\nDv phòng",
+  "images": [
+   "data/img/kv_da2b3946a323a74d.jpg",
+   "data/img/kv_ff3537a1f7394bc3.jpg",
+   "data/img/kv_e78dd81bbbf5144a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727960,
+  "src": "kho"
+ },
+ {
+  "id": 6363,
+  "price": 4100000,
+  "price_max": 4900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 11",
+  "ward": null,
+  "street": "Lạc Long Quân",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Full nội thất (100% như hình)\nTiện ích: gần Đầm Sen (sân thượng ngắm pháo hoa full view), gần các trường ĐH, chợ, hẻm xe tải, bước chân ra là có đồ ăn sáng\nĐiện 4K\nNước 100k/người\nDịch vụ 150k/phòng",
+  "images": [
+   "data/img/kv_c32c38e023bcbbfb.jpg",
+   "data/img/kv_f4a5f73da92e9060.jpg",
+   "data/img/kv_68360d204dcc8171.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727600,
+  "src": "kho"
+ },
+ {
+  "id": 6400,
+  "price": 6000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nguyễn Thị Huỳnh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ",
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "Nhà chỉ nhận 2 người 1 xe/phòng (bãi xe nhỏ)\nĐiện 4k\nNước 100k/người\nDịch vụ 200k\nFree xe\nGiặt sấy sân thượng\nTrệt: cửa sổ, full nội thất, sơn trắng sạch sẽ, có sofa nhỏ\n202: cửa sổ lớn, ban công hành lang, sofa, thoáng mát, thang bộ lầu thấp",
+  "images": [
+   "data/img/kv_0406c4f326fdf3b5.jpg",
+   "data/img/kv_3979c4ac4d1532c5.jpg",
+   "data/img/kv_8d32b961931a1f4a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727540,
+  "src": "kho"
+ },
+ {
+  "id": 6003,
+  "price": 7000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Ngô Gia Tự",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Có sân thượng: Giặt Sấy\nFull Nội thất\nĐiện 4k, nước 100k, phí dv 150k\nXe free 2 chiếc\nVị trí: gần đại học Kinh tế, Y Dược\nCheckin 1/1",
+  "images": [
+   "data/img/kv_3ec3c5c9626d66e6.jpg",
+   "data/img/kv_8a9e0263857fbb78.jpg",
+   "data/img/kv_3f0bf50392aa189d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727420,
+  "src": "kho"
+ },
+ {
+  "id": 5410,
+  "price": 6200000,
+  "price_max": 7300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Thượng Hiền",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "Máy giặt riêng\nNội thất gỗ cao cấp: Máy lạnh, tủ lạnh, tủ áo, giường nệm, bàn ghế, bàn trang điểm, kệ bếp, bếp từ\nChi phí: Điện 4k, nước 100k/người, dịch vụ 150k/phòng\nFree xe\nTối đa 3 người\nHỗ trợ mở cửa 24/24",
+  "images": [
+   "data/img/kv_c04f0a41a5984913.jpg",
+   "data/img/kv_0928483b5bf95d36.jpg",
+   "data/img/kv_0bc3c6e427d3df3e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727360,
+  "src": "kho"
+ },
+ {
+  "id": 5817,
+  "price": 6700000,
+  "price_max": 7700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Phan Huy Chú",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Cửa sổ",
+  "images": [
+   "data/img/kv_26b535f5f10fc9e0.jpg",
+   "data/img/kv_43429fe105fcb214.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727300,
+  "src": "kho"
+ },
+ {
+  "id": 6389,
+  "price": 6900000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "Phòng tầng 2\nFull Nội thất mới\nKhu vực trung tâm di chuyển thuận lợi\nGần chợ, siêu thị, quán hàng ăn\nPhí: điện 4k/kwh, nước 100k/người, dịch vụ 150k/phòng, xe, rác wifi 100k/người\nTình trạng nội thất: Full nội thất\nCó nước nóng lạnh, bộ chăn ra - gối nệm\nGiờ tự do\nCamera an ninh 24/7, wifi tốc độ cao\nCó máy giặt sân thượng\nLiên hệ xem phòng 24/7\nHỗ trợ khách hàng hợp đồng 12 tháng cọc 1 tháng",
+  "images": [
+   "data/img/kv_454d42b271130d45.jpg",
+   "data/img/kv_afb98e5bcef69652.jpg",
+   "data/img/kv_f508eda27c28c541.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727240,
+  "src": "kho"
+ },
+ {
+  "id": 6390,
+  "price": 4500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Điện 3k8\nNước 100k\nDịch vụ 200k\nFree 1 xe (ở 2 người + 1 xe)\nNội thất: Nệm, Máy lạnh, Kệ bếp, Tủ lạnh\nTiện ích: Ra vào vân tay, giờ giấc tự do không chung chủ, thang máy, máy giặt chung",
+  "images": [
+   "data/img/kv_878ef9d4dcab03df.jpg",
+   "data/img/kv_7efee4ccc92f3743.jpg",
+   "data/img/kv_d0982a3ec8515a5e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727240,
+  "src": "kho"
+ },
+ {
+  "id": 5876,
+  "price": 5000000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Đường 3/2",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Điện 4k\nNước 100k\nDvu 200k\nP06: 5.000.000 (trống sẵn)",
+  "images": [
+   "data/img/kv_acca8cf63e6e1f37.jpg",
+   "data/img/kv_0b3e95731144ecf1.jpg",
+   "data/img/kv_77832d7517b1a2f5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727180,
+  "src": "kho"
+ },
+ {
+  "id": 6378,
+  "price": 10900000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Đinh Tiên Hoàng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "vân tay"
+  ],
+  "description": "Full nội thất + Máy giặt riêng New 100%\nPhòng: Lầu 3, 1PN Ban công lớn\nRa vào vân tay 2 lớp\nTrống sẵn\nĐiện 4k\nNước 150k/Người\nPDV 200k/ Phòng\nXe Free 1 xe, xe thứ 2 = 200K/Xe",
+  "images": [
+   "data/img/kv_349402d2f90b8fce.jpg",
+   "data/img/kv_ca1c5d607255a8b7.jpg",
+   "data/img/kv_ba68c1cfbc1a65dc.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727120,
+  "src": "kho"
+ },
+ {
+  "id": 6379,
+  "price": 13000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Hoàng Sa",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "nuôi thú cưng",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Toà nhà thang bộ, 4 lầu\nCửa cổng vân tay, thẻ từ, Camera hành lang, bãi xe rộng, vệ sinh hành lang, trong phòng 1l/ tuần, có máy giặt riêng và máy sấy chung\nKhu vực trí thức, an ninh, yên tĩnh.\nNội thất bao gồm: Giường Nệm, kệ bếp, bàn ghế, tủ áo, máy hút mùi, tủ lạnh, máy lạnh, máy chiếu, máy giặt riêng và máy sấy chung.\nĐiện: 4000/kwh\nNước: 150k/người\nWifi, Quản lý: 300k/phòng\nFree 1 xe\nKhông nuôi Pet\nCọc 1.5 tháng\nCọc full giữ 7 ngày\nThanh toán chuyển khoản, không qua 5 n",
+  "images": [
+   "data/img/kv_de9def4b18b48021.jpg",
+   "data/img/kv_ab26e814ad2a6bdd.jpg",
+   "data/img/kv_47362daf6ef33f71.jpg"
+  ],
+  "videos": [],
+  "updated": 1796727060,
+  "src": "kho"
+ },
+ {
+  "id": 6393,
+  "price": 4500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Trần Hưng Đạo",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex) / 1PN",
+  "layouts": [
+   "Gác (duplex)",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Full nội thất\nBan công",
+  "images": [],
+  "videos": [],
+  "updated": 1796727000,
+  "src": "kho"
+ },
+ {
+  "id": 5545,
+  "price": 5000000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ung Văn Khiêm",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Ban công giả\nFull nội thất\nĐiện 4k/số\nNước 100/người\nDịch vụ 200/phòng\nXe free 2 chiếc",
+  "images": [
+   "data/img/kv_e6d9048d70400208.jpg",
+   "data/img/kv_b3b8cf5dd96293a3.jpg",
+   "data/img/kv_a2f090503106f3e5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726880,
+  "src": "kho"
+ },
+ {
+  "id": 6392,
+  "price": 16500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trường Sa",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "Căn hộ thiết kế 2 phòng ngủ cửa sổ to thoáng mát\nNội thất cao cấp, hiện đại, sang trọng\nKhông gian sống riêng tư, tiện nghi\nTòa nhà thang máy\nCamera an ninh 24/7\nGiờ giấc tự do\nĐiện: 4k / kwh\nNước: 150k / ng\nPhí dịch vụ : 300k/ phòng\nGửi xe: Free xe đầu tiên\nHợp đồng 6 tháng: cọc 1 tháng\nHợp đồng 12 tháng: cọc 1,5 tháng",
+  "images": [
+   "data/img/kv_618a211a2d904ceb.jpg",
+   "data/img/kv_df5e2c18b2abed47.jpg",
+   "data/img/kv_47584472ac97d38c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726820,
+  "src": "kho"
+ },
+ {
+  "id": 6394,
+  "price": 5600000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 8",
+  "ward": null,
+  "street": "Âu Dương Lân",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Quận 8 - 5.000 - 6.000 - ban công",
+  "images": [
+   "data/img/kv_898f98a0c4c759ac.jpg",
+   "data/img/kv_ac1e68d491a29a18.jpg",
+   "data/img/kv_067a642271c15639.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726820,
+  "src": "kho"
+ },
+ {
+  "id": 6385,
+  "price": 5500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": null,
+  "street": "Đường Số 20",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "điện 3k460/kwh\nnước 100k/ người\ndv chung 250k/phòng",
+  "images": [
+   "data/img/kv_db37af3fe0173107.jpg",
+   "data/img/kv_1375b3cd9420ea6a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726700,
+  "src": "kho"
+ },
+ {
+  "id": 5786,
+  "price": 10500000,
+  "price_max": 10800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 4",
+  "ward": null,
+  "street": "Tôn Thất Thuyết",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Xe: 2 xe (không nhận xe điện)\nPhòng trống sẵn, xem và ở được liền",
+  "images": [
+   "data/img/kv_3fbc777ab32ec1c0.jpg",
+   "data/img/kv_192b4dd7cf3ae3a8.jpg",
+   "data/img/kv_111016659c9f8b01.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726700,
+  "src": "kho"
+ },
+ {
+  "id": 6397,
+  "price": 6500000,
+  "price_max": 6700000,
+  "price_deal": null,
+  "area": 30.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Hồ Bá Kiện",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh"
+  ],
+  "description": "Căn hộ VIP, full nội thất 30m2\nCó ban công riêng\nNội thất cơ bản: Giường, tủ áo, tủ lạnh, máy lạnh\nThời hạn hợp đồng: 14 tháng, 18 tháng, 24 tháng\nGiá thuê theo thời hạn hợp đồng\nMã 301, A002 - VIP (31/12 trống)",
+  "images": [
+   "data/img/kv_ae836da3f085fb88.jpg",
+   "data/img/kv_5c11c3ef0f932667.jpg",
+   "data/img/kv_2b67dcae9e91e34a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726640,
+  "src": "kho"
+ },
+ {
+  "id": 6398,
+  "price": 6500000,
+  "price_max": 6700000,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lý Thường Kiệt",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Căn hộ Luxury siêu rộng 40m², có bồn tắm riêng\nPhòng Khách tách riêng rộng rãi\nThiết kế cao cấp, ở cực kỳ thoải mái\nGiá thuê giảm sâu rất hợp lý theo hợp đồng dài hạn (14, 18, 24 tháng)",
+  "images": [
+   "data/img/kv_1a163c57ac84298c.jpg",
+   "data/img/kv_3f9b7820e0434e13.jpg",
+   "data/img/kv_d2c298a52bddd06d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726640,
+  "src": "kho"
+ },
+ {
+  "id": 6401,
+  "price": 8800000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nhiêu Tứ",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Full nội thất\nMáy giặt riêng\nBan công",
+  "images": [
+   "data/img/kv_2d35289fa5555b44.jpg",
+   "data/img/kv_58224b8f89158626.jpg",
+   "data/img/kv_8cb2d1aa9dfd9b56.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726580,
+  "src": "kho"
+ },
+ {
+  "id": 5353,
+  "price": 6800000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Cửa sổ\nThang máy\nLầu 2\nĐiện 4k\nNước 150k\nXe 150k\nDịch vụ 150k\nNgắn hạn\nCho người nước ngoài\nTrống từ 15/12",
+  "images": [
+   "data/img/kv_8c339ba2358ec37d.jpg",
+   "data/img/kv_ee5eabd8a5e5e067.jpg",
+   "data/img/kv_19d63ce0a6998869.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726460,
+  "src": "kho"
+ },
+ {
+  "id": 5442,
+  "price": 6000000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Ni Sư Huỳnh",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "bếp"
+  ],
+  "description": "Tách bếp\nCó cửa sổ trời\nMáy giặt riêng\nLầu 2\nTrống sẵn",
+  "images": [
+   "data/img/kv_0a71975cc00c5d9b.jpg",
+   "data/img/kv_db14ca19f0051fab.jpg",
+   "data/img/kv_14190f8bf19fc13c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726460,
+  "src": "kho"
+ },
+ {
+  "id": 5233,
+  "price": 9000000,
+  "price_max": 10900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Cách Mạng Tháng 8",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "vân tay"
+  ],
+  "description": "1Pk\nHiên Giếng Trời Thoáng cửa sổ\nFull nội thất ngay trệt cửa vân tay\nGiặt sấy chung trệt\nXem 24/24",
+  "images": [
+   "data/img/kv_99723c9cfa638381.jpg",
+   "data/img/kv_be9fbb157a36a9ae.jpg",
+   "data/img/kv_e9c709d377c81fca.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726400,
+  "src": "kho"
+ },
+ {
+  "id": 6402,
+  "price": 6900000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Phan Đình Phùng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "p102",
+  "images": [
+   "data/img/kv_e2922f3c3808a280.jpg",
+   "data/img/kv_e5f6c5491914327b.jpg",
+   "data/img/kv_d61a732fbade7f9e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726400,
+  "src": "kho"
+ },
+ {
+  "id": 5504,
+  "price": 4200000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Tân Cảng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "máy lạnh",
+   "tủ lạnh",
+   "vân tay"
+  ],
+  "description": "Nội thất: máy lạnh, tủ lạnh, máy giặt chung, bàn ghế\nSố lượng: 2 người\nThú cưng: không\nLầu 1 mã 102\nRa vào vân tay\nNước: 100k/người\nXe: 150k/chiếc\nPhí dịch vụ: 150k/phòng\nĐiện: 4kw",
+  "images": [
+   "data/img/kv_e74d05192186f243.jpg",
+   "data/img/kv_27c9164073ff7774.jpg",
+   "data/img/kv_89d1cd53bdefbd76.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726340,
+  "src": "kho"
+ },
+ {
+  "id": 5316,
+  "price": 6500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Huỳnh Tịnh Của",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống 20/12",
+  "available_date": "2026-12-20",
+  "amenities": [],
+  "description": "Phòng P101\nTrống từ 20/12",
+  "images": [
+   "data/img/kv_a3a987977d78ad57.jpg",
+   "data/img/kv_b467837e3f5dffc8.jpg",
+   "data/img/kv_1f70b05624170f8a.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726280,
+  "src": "kho"
+ },
+ {
+  "id": 5333,
+  "price": 7500000,
+  "price_max": 7600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "giờ giấc tự do",
+   "nuôi thú cưng",
+   "bảo vệ"
+  ],
+  "description": "Mã phòng P.201\nFull nội thất như hình\nPCCC tốt, camera an ninh\nGiờ giấc tự do, không chung chủ\nĐiện 4k, nước 100k, dịch vụ 200k\nKhông cho xe điện, không nuôi thú cưng",
+  "images": [
+   "data/img/kv_67f98585c2f788f3.jpg",
+   "data/img/kv_e63048a5df166f09.jpg",
+   "data/img/kv_a4498c39ef3a00ce.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726280,
+  "src": "kho"
+ },
+ {
+  "id": 6399,
+  "price": 8000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lý Thường Kiệt",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Có nhận khách nước ngoài",
+  "images": [
+   "data/img/kv_d5f5492a803443ab.jpg",
+   "data/img/kv_c090b4f2afeb6095.jpg",
+   "data/img/kv_c580e87a7b5df201.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726220,
+  "src": "kho"
+ },
+ {
+  "id": 6071,
+  "price": 6000000,
+  "price_max": 12500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Tô Hiến Thành",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Có nhận khách nước ngoài\nBan công",
+  "images": [
+   "data/img/kv_a6673453fc6e406d.jpg",
+   "data/img/kv_8dc723859f7865cc.jpg",
+   "data/img/kv_5150bcc7e09273b1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726220,
+  "src": "kho"
+ },
+ {
+  "id": 6381,
+  "price": 12000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Full nội thất gồm: máy lạnh, tủ quần áo, giường, nệm, bộ bàn + ghế học, 1 bộ bàn ghế ăn, tủ lạnh, máy giặt riêng, máy nước nóng, kệ bếp trên dưới, cây nước nóng, wifi riêng tầng, khoá vân tay...\nCó Bảo vệ 24/24. An ninh tốt, miễn phí quản lý, bảo trì....\nKhu vực trung tâm quận, thuận tiện di chuyển các quận khác.\nGiờ giấc tự do, không chung chủ\nĐiện 4k, nước 100k/người, DV 200k\nCọc 1.5th",
+  "images": [
+   "data/img/kv_a4f639bad0ce0555.jpg",
+   "data/img/kv_9d38415e534e92c9.jpg",
+   "data/img/kv_7df357072f77aef5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726100,
+  "src": "kho"
+ },
+ {
+  "id": 6387,
+  "price": 7300000,
+  "price_max": null,
+  "price_deal": null,
+  "area": 40.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Oanh",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Diện tích 40m2\nTách bếp\nBancol, cửa sổ rộng ánh sáng nắng tự nhiên\nĐiện 4k/Kwh\nNước 100k/người\nDịch vụ 150k\nFull nội thất: Giường + nệm, tủ lạnh, tủ bếp trên dưới, tủ quần áo, máy giặt, máy lạnh, máy tắm nước nóng, rèm, khoá vân tay\nKhu vực sầm uất, cạnh ĐH GTVT, tiện di chuyển Metro, Q2, Q1\nHẻm xe hơi đậu tận cửa\nAn ninh tốt, dân trí cao",
+  "images": [
+   "data/img/kv_732be87f915a110f.jpg",
+   "data/img/kv_66e9b34c20ce4dc0.jpg",
+   "data/img/kv_4f2a6ed5a1aab67d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726100,
+  "src": "kho"
+ },
+ {
+  "id": 6388,
+  "price": 6500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": 30.0,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Cách Mạng Tháng 8",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Lầu 2 thang bộ\nMã phòng 301\nĐiện tính theo nhà nước\nNước 100k/ng\nPhí dịch vụ 150k/phòng\nFree 1 xe\nPhòng rộng 30m2\nFull nội thất, máy giặt riêng\nNhà xe\nRa vào vân tay\nGiờ giấc tự do",
+  "images": [
+   "data/img/kv_a0a27a5917de3ab3.jpg",
+   "data/img/kv_b5acb27953f1b420.jpg",
+   "data/img/kv_acd641b0b314a08d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796726040,
+  "src": "kho"
+ },
+ {
+  "id": 6396,
+  "price": 6200000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Cách Mạng Tháng 8",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Ban Công\nFull nội thất\nĐiện 4k\nNước 100k/người\nPhí dv 200k/1phòng\nXe 100k/xe, miễn phí 1 xe, ko xe điện\nCọc 1th",
+  "images": [
+   "data/img/kv_536af578f0d77b4a.jpg",
+   "data/img/kv_edd9f577fba0c7ff.jpg",
+   "data/img/kv_5e8cfaec8ae806e1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725980,
+  "src": "kho"
+ },
+ {
+  "id": 6380,
+  "price": 8500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "chỗ để xe",
+   "giờ giấc tự do",
+   "bảo vệ"
+  ],
+  "description": "Tòa nhà thang máy 7 lầu\nCamera an ninh\nGiờ giấc tự do\nCó hầm xe lớn\nNội thất full\nNhận khách nước ngoài ngắn hạn, kí HD theo thời hạn visa của khách, có xuất VAT nếu khách yêu cầu\nĐiện: 4k/kwh\nNước: 100k/ng\nDịch vụ: 200k/phòng\nGửi xe: free 2 chiếc\nSố người ở: không giới hạn\nSố xe: tối đa 2 xe\nChính sách cọc: 6 tháng cọc 1 tháng, 12 tháng cọc 1,5 tháng",
+  "images": [
+   "data/img/kv_c41631a9ba429741.jpg",
+   "data/img/kv_e432bda916bb5d5b.jpg",
+   "data/img/kv_b5203d1143372288.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725920,
+  "src": "kho"
+ },
+ {
+  "id": 5296,
+  "price": 6500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Hoàng Hoa Thám",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp",
+   "vân tay"
+  ],
+  "description": "Full nội thất\nPhòng 3PN có máy giặt riêng + bếp điện âm\nĐiện: 4.000đ/kWh\nNước: 120K/người\nPhí dịch vụ: 200K/phòng\nXe: FREE (không giới hạn)\nCửa vân tay",
+  "images": [
+   "data/img/kv_f2adc3995d97738e.jpg",
+   "data/img/kv_b58319a0f68cd0ff.jpg",
+   "data/img/kv_76ee8099741d23bf.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725920,
+  "src": "kho"
+ },
+ {
+  "id": 5603,
+  "price": 5500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Cao Thắng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": "Trống đầu tháng 12",
+  "available_date": null,
+  "amenities": [],
+  "description": "Điện: 4k/số\nNước: 100k/ng\nPhí dịch vụ: 150k/phòng\nCọc: 1 tháng (HĐ 12 tháng)\nLiên hệ: Trung\nĐầu tháng 12 trống",
+  "images": [],
+  "videos": [],
+  "updated": 1796725920,
+  "src": "kho"
+ },
+ {
+  "id": 5434,
+  "price": 5000000,
+  "price_max": 6700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Thương",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "Điện 4k\nNước 100k/người\nDV 200k/phòng\nXe FREE 1-2 chiếc\nKhông xe điện, bếp gas\nKhông nhận người nước ngoài\nNT: nệm, tủ lạnh, tủ đồ, bàn,ghế, kệ bếp, máy lạnh\ncửa sổ trời",
+  "images": [
+   "data/img/kv_4f514af176803384.jpg",
+   "data/img/kv_5ff552882bb001f6.jpg",
+   "data/img/kv_dd030b8e43e6323f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725860,
+  "src": "kho"
+ },
+ {
+  "id": 6391,
+  "price": 6800000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Lý Chính Thắng",
+  "type": "studio",
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh"
+  ],
+  "description": "Ban công\nFull nội thất\nMáy giặt riêng\nMáy nước nóng\nTủ lạnh\nMáy lạnh\nTủ quần áo\nGiường nệm, ga, gối\nDịch vụ: 200k\nNước: 100k/người\nĐiện: 4k\nĐể được 2 xe, free 1 xe\nSale riêng: 500k cho hợp đồng 6 tháng, 1 triệu cho hợp đồng 1 năm",
+  "images": [
+   "data/img/kv_a04d93fb810a3f2a.jpg",
+   "data/img/kv_00e75210353c8b0d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725800,
+  "src": "kho"
+ },
+ {
+  "id": 6357,
+  "price": 5000000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Nguyễn Tiểu La",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Điện: 4.000/Kwh\nNước 120.000đ/Người\nDịch vụ: 150.000đ/Phòng\nSấy đồ: 50.000đ/Người\nFree 1 xe",
+  "images": [
+   "data/img/kv_9b1c5afda64c2fd6.jpg",
+   "data/img/kv_675828477cbdfcd5.jpg",
+   "data/img/kv_125b3af5fdd9aec2.jpg"
+  ],
+  "videos": [],
+  "updated": 1796725800,
+  "src": "kho"
+ },
+ {
+  "id": 5240,
+  "price": 7500000,
+  "price_max": null,
+  "price_deal": null,
+  "area": 35.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "cửa sổ"
+  ],
+  "description": "Tầng 3\nDiện tích 35m2, ban công rộng, cửa sổ lớn, view đẹp\nNội thất full, mới, máy giặt riêng, máy hút mùi\nSố lượng xe: 3 xe, miễn phí\nThú cưng: chỉ nhận mèo\nKhông nhận chó, xe điện, người nước ngoài\nTình trạng: nhận phòng ngay\nChi phí: điện 4k/kw, nước 150k/người, dịch vụ 200k/phòng",
+  "images": [
+   "data/img/kv_49e56cd619b44d3a.jpg",
+   "data/img/kv_5b8880a9cc9c8d41.jpg",
+   "data/img/kv_4d501cd36f586f7f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796702700,
+  "src": "kho"
+ },
+ {
+  "id": 5557,
+  "price": 8000000,
+  "price_max": null,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Vạn Kiếp",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": "Căn hộ dịch vụ",
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng",
+   "vân tay"
+  ],
+  "description": "xe 100k/chiếc\nđiện 4k\nnước 150k/người\ndịch vụ 200k/phòng (rác, lao dọn hành lang, wifi, thang máy…)\nthang máy\nnhà xe\nkhông giới hạn\nđược nuôi pet\nra vào vân tay\ncọc 1 tháng, thanh toán 1 tháng\nphòng nuôi pet cọc 1,5 tháng\nMã 601 (trống sẵn)",
+  "images": [
+   "data/img/kv_90fa70809c8a3796.jpg",
+   "data/img/kv_b333dcdd9db290d3.jpg",
+   "data/img/kv_6704178bc5a297d8.jpg"
+  ],
+  "videos": [],
+  "updated": 1796702700,
+  "src": "kho"
+ },
+ {
   "id": 806,
   "price": 4500000,
   "price_max": 5000000,
@@ -1832,39 +3823,6 @@
   ],
   "videos": [],
   "updated": 1796642460,
-  "src": "kho"
- },
- {
-  "id": 5768,
-  "price": 5300000,
-  "price_max": 6000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Võ Văn Tần",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất"
-  ],
-  "description": "Mã phòng P301 - full nội thất, máy giặt riêng, thang bộ\nFree 2 xe (KO NHẬN XE ĐIỆN)\nĐiện 4k\nNước 100k/ng\nDv phòng",
-  "images": [
-   "data/img/kv_07d1a18760e4d81b.jpg",
-   "data/img/kv_8ce79576a9edf5d3.jpg",
-   "data/img/kv_dc05e8725cb83b42.jpg"
-  ],
-  "videos": [],
-  "updated": 1796642400,
   "src": "kho"
  },
  {
@@ -9112,37 +11070,6 @@
   "src": "kho"
  },
  {
-  "id": 6355,
-  "price": 8800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Đường 3/2",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công"
-  ],
-  "description": "Giá thuê tham khảo 8.000 - 9.000\nCó ban công",
-  "images": [
-   "data/img/kv_ef3556cdf60a56fa.jpg",
-   "data/img/kv_c747eddc02f6b717.jpg"
-  ],
-  "videos": [],
-  "updated": 1796288640,
-  "src": "kho"
- },
- {
   "id": 6358,
   "price": 9000000,
   "price_max": null,
@@ -9235,9 +11162,9 @@
   ],
   "description": "Có nhận người nước ngoài\nNội thất: Máy giặt riêng, Giường, Tủ quần áo, Kệ bếp, Máy lạnh, Tủ lạnh\nDịch vụ: Điện 4K/kWh, Nước người, Phí dịch vụ 150k/phòng\nXe máy: free 1 chiếc (không xe điện)\nTiện ích: Cổng vân tay, Giờ giấc tự do, Camera 24/24, Vệ sinh hành lang\nỞ tối đa 2 người\nChính sách cọc và thanh toán: Cọc 1 tháng, giữ phòng tối đa 7 ngày kể từ ngày phát sinh cọc, thanh toán đủ tiền cọc và tiền nhà 1 tháng",
   "images": [
-   "data/img/kv_909592727aaaec2e.jpg",
-   "data/img/kv_b31e1670920cea7e.jpg",
-   "data/img/kv_54dfc1ce55ea0ae0.jpg"
+   "data/img/kv_13951bc3ccc32cec.jpg",
+   "data/img/kv_3ea4df0e39d7289f.jpg",
+   "data/img/kv_442d70aa63543b76.jpg"
   ],
   "videos": [],
   "updated": 1796288220,
@@ -9531,7 +11458,7 @@
  },
  {
   "id": 5536,
-  "price": 6000000,
+  "price": 5800000,
   "price_max": null,
   "price_deal": null,
   "area": null,
@@ -10276,38 +12203,6 @@
   "src": "kho"
  },
  {
-  "id": 5233,
-  "price": 9200000,
-  "price_max": 10900000,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Cách Mạng Tháng 8",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "vân tay"
-  ],
-  "description": "1 phòng khách\nHiên giếng trời thoáng\nFull nội thất\nNgay trệt cửa vân tay\nGiặt sấy chung trệt",
-  "images": [
-   "data/img/kv_cb39dabacbcb6974.jpg",
-   "data/img/kv_b3723f16bf950471.jpg",
-   "data/img/kv_f5954e2c204615e9.jpg"
-  ],
-  "videos": [],
-  "updated": 1796286480,
-  "src": "kho"
- },
- {
   "id": 6338,
   "price": 6000000,
   "price_max": null,
@@ -10824,40 +12719,6 @@
   "src": "kho"
  },
  {
-  "id": 5410,
-  "price": 6200000,
-  "price_max": 7300000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Thượng Hiền",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp"
-  ],
-  "description": "Máy giặt riêng\nNội thất gỗ cao cấp: Máy lạnh, tủ lạnh, tủ áo, giường nệm, bàn ghế, bàn trang điểm, kệ bếp, bếp từ\nChi phí: Điện 4k, nước 100k/người, dịch vụ 150k/phòng\nFree xe\nTối đa 3 người\nHỗ trợ mở cửa 24/24",
-  "images": [
-   "data/img/kv_6d320e8d9bce675c.jpg",
-   "data/img/kv_6e941a986e8bd719.jpg",
-   "data/img/kv_5e169bf3eab39bd6.jpg"
-  ],
-  "videos": [],
-  "updated": 1796283780,
-  "src": "kho"
- },
- {
   "id": 6004,
   "price": 5800000,
   "price_max": 7000000,
@@ -11205,38 +13066,6 @@
   ],
   "videos": [],
   "updated": 1796282220,
-  "src": "kho"
- },
- {
-  "id": 6357,
-  "price": 5000000,
-  "price_max": 5300000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Nguyễn Tiểu La",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": "Trống 5/12",
-  "available_date": "2026-12-05",
-  "amenities": [
-   "tủ lạnh"
-  ],
-  "description": "Điện: 4.000/Kwh\nNước 120.000đ/Người\nDịch vụ: 150.000đ/Phòng\nSấy đồ: 50.000đ/Người\nFree 1 xe\nLầu 2 thang bộ\nCó tủ lạnh, rèm cửa\n5/12 trống",
-  "images": [
-   "data/img/kv_11806e028826cfc8.jpg",
-   "data/img/kv_ec323947225d388a.jpg",
-   "data/img/kv_f43f34146deebc96.jpg"
-  ],
-  "videos": [],
-  "updated": 1796282160,
   "src": "kho"
  },
  {
@@ -11595,38 +13424,6 @@
   ],
   "videos": [],
   "updated": 1796280540,
-  "src": "kho"
- },
- {
-  "id": 6363,
-  "price": 4100000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 11",
-  "ward": null,
-  "street": "Lạc Long Quân",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "Full nội thất (100% như hình)\nTiện ích: gần Đầm Sen (sân thượng ngắm pháo hoa full view)\nGần các trường ĐH, chợ, hẻm xe tải\nBước chân ra là có đồ ăn sáng\nĐiện 4K\nNước 100k/người\nDịch vụ 150k/phòng",
-  "images": [
-   "data/img/kv_19130d75a752d8ba.jpg",
-   "data/img/kv_b93e0570080db26a.jpg",
-   "data/img/kv_7b0f26ba9236240c.jpg"
-  ],
-  "videos": [],
-  "updated": 1796280480,
   "src": "kho"
  },
  {
@@ -18767,7 +20564,7 @@
  },
  {
   "id": 5692,
-  "price": 8600000,
+  "price": 8200000,
   "price_max": null,
   "price_deal": null,
   "area": 30.0,
@@ -19098,36 +20895,6 @@
   ],
   "videos": [],
   "updated": 1795840440,
-  "src": "kho"
- },
- {
-  "id": 5876,
-  "price": 5200000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Đường 3/2",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Điện 4k\nNước 100k\nDvu 200k",
-  "images": [
-   "data/img/kv_84b3c0d6d9d48d7f.jpg",
-   "data/img/kv_a12c6a575c19abc1.jpg",
-   "data/img/kv_30ce66d94ce96608.jpg"
-  ],
-  "videos": [],
-  "updated": 1795840380,
   "src": "kho"
  },
  {
@@ -32976,40 +34743,6 @@
   "src": "kho"
  },
  {
-  "id": 5296,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Hoàng Hoa Thám",
-  "type": "căn hộ",
-  "layout": "3PN",
-  "layouts": [
-   "3PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất",
-   "bếp",
-   "vân tay"
-  ],
-  "description": "Full nội thất\nPhòng 3PN có máy giặt riêng + bếp điện âm\nĐiện: 4.000đ/kWh\nNước: 120K/người\nPhí dịch vụ: 200K/phòng\nXe: FREE (không giới hạn)\nCửa vân tay",
-  "images": [
-   "data/img/kv_80ae221f35029b93.jpg",
-   "data/img/kv_df58a33e1e21c18a.jpg",
-   "data/img/kv_6c3d4d006b043a8e.jpg"
-  ],
-  "videos": [],
-  "updated": 1795147020,
-  "src": "kho"
- },
- {
   "id": 6116,
   "price": 6500000,
   "price_max": 7000000,
@@ -33576,40 +35309,6 @@
   ],
   "videos": [],
   "updated": 1795145700,
-  "src": "kho"
- },
- {
-  "id": 5333,
-  "price": 7600000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Lê Quang Định",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "giờ giấc tự do",
-   "bảo vệ"
-  ],
-  "description": "Mã phòng P.201\nFull nội thất như hình\nPCCC tốt, camera an ninh\nGiờ giấc tự do, không chung chủ\nĐiện 4k, nước 100k, dịch vụ 200k\nKhông xe điện, không thú cưng",
-  "images": [
-   "data/img/kv_2aac59e65e6ead04.jpg",
-   "data/img/kv_f0e6033de7121754.jpg",
-   "data/img/kv_d1a919fc28a15ad7.jpg"
-  ],
-  "videos": [],
-  "updated": 1795145640,
   "src": "kho"
  },
  {
@@ -36093,36 +37792,6 @@
   "src": "kho"
  },
  {
-  "id": 5664,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Lê Văn Sỹ",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 30/11",
-  "available_date": "2026-11-30",
-  "amenities": [],
-  "description": "Phòng trống ngày 30/11\nXem phòng báo trước 30 phút",
-  "images": [
-   "data/img/kv_fcf92d0c5fa29c76.jpg",
-   "data/img/kv_2a149c0366e69f1d.jpg",
-   "data/img/kv_9dc8a9d524b06430.jpg"
-  ],
-  "videos": [],
-  "updated": 1794726960,
-  "src": "kho"
- },
- {
   "id": 5266,
   "price": 6200000,
   "price_max": null,
@@ -38215,37 +39884,6 @@
   "src": "kho"
  },
  {
-  "id": 6003,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Ngô Gia Tự",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "Có sân thượng: Giặt phơi\nFull Nội thất\nĐiện 4k, nước 100k, phí dv 150k\nXe free 1 chiếc\nVị trí: gần đại học Kinh tế, Y Dược\nCheckin liền",
-  "images": [
-   "data/img/kv_596a6f85b7d00af3.jpg",
-   "data/img/kv_29fbb05126ee8dd7.jpg",
-   "data/img/kv_5eae1eb93666ede1.jpg"
-  ],
-  "videos": [],
-  "updated": 1794536400,
-  "src": "kho"
- },
- {
   "id": 5715,
   "price": 30000000,
   "price_max": null,
@@ -38307,7 +39945,7 @@
  },
  {
   "id": 5396,
-  "price": 5800000,
+  "price": 5500000,
   "price_max": null,
   "price_deal": null,
   "area": null,
@@ -38427,64 +40065,6 @@
   ],
   "videos": [],
   "updated": 1794368880,
-  "src": "kho"
- },
- {
-  "id": 6071,
-  "price": 6000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Tô Hiến Thành",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Thang máy\nCó nhận khách nước ngoài",
-  "images": [
-   "data/img/kv_5c446010039988aa.jpg",
-   "data/img/kv_8866238ba44692ad.jpg",
-   "data/img/kv_c2b815c7917062a0.jpg"
-  ],
-  "videos": [],
-  "updated": 1794368700,
-  "src": "kho"
- },
- {
-  "id": 5316,
-  "price": 13500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Huỳnh Tịnh Của",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 31/12",
-  "available_date": "2026-12-31",
-  "amenities": [],
-  "description": "P203\nNgày 31/12 trống\nGiá 6.500.000",
-  "images": [
-   "data/img/kv_682d0b0f268239de.jpg",
-   "data/img/kv_d840059e1bd67b82.jpg",
-   "data/img/kv_4e522538e52023d2.jpg"
-  ],
-  "videos": [],
-  "updated": 1794368640,
   "src": "kho"
  },
  {
@@ -39003,35 +40583,6 @@
   ],
   "videos": [],
   "updated": 1794281160,
-  "src": "kho"
- },
- {
-  "id": 5786,
-  "price": 10800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 4",
-  "ward": null,
-  "street": "Tôn Thất Thuyết",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [],
-  "description": "Hướng gần cầu Tân Thuận\nMã phòng 301 (lầu 3 thang bộ)\nPhòng trống sẵn, xem và ở được liền",
-  "images": [
-   "data/img/kv_a37d5a8a5099d237.jpg",
-   "data/img/kv_84e5beb89ba52eec.jpg",
-   "data/img/kv_9c3aeba27a38a166.jpg"
-  ],
-  "videos": [],
-  "updated": 1794281040,
   "src": "kho"
  },
  {
@@ -39622,9 +41173,9 @@
   ],
   "description": "Không có tủ lạnh\nPhòng siêu rộng, có giếng trời\nĐiện 4k\nNước 100k/người\nDịch vụ 200k/phòng (ở từ 3 người 300k)\nSấy 50k/người\nXe miễn phí",
   "images": [
-   "data/img/kv_144a069710b840cb.jpg",
-   "data/img/kv_4ed4d54f9e31b76a.jpg",
-   "data/img/kv_ff070fed63bdc7f3.jpg"
+   "data/img/kv_a226b6da4ff1f526.jpg",
+   "data/img/kv_a588ac5ca6f8cd16.jpg",
+   "data/img/kv_36583cd15a7b8bd7.jpg"
   ],
   "videos": [],
   "updated": 1794278700,
@@ -42656,9 +44207,9 @@
   ],
   "description": "Phòng 301, ban công, máy giặt riêng\nLầu 3, thang bộ\nĐiện 4k\nNước 100k/1ng\nXe 150k/1xe\nPhí dịch vụ 200k/1ph (có bảo vệ)\nXem phòng sau 19h30\nTrống 30.11",
   "images": [
-   "data/img/kv_84c034eaaa080bf3.jpg",
-   "data/img/kv_1fc7c94463cb22af.jpg",
-   "data/img/kv_e66af9392baa9d30.jpg"
+   "data/img/kv_747f3502b6624335.jpg",
+   "data/img/kv_a74730864452c2f0.jpg",
+   "data/img/kv_242562c2c7421443.jpg"
   ],
   "videos": [],
   "updated": 1793967600,
@@ -43319,9 +44870,9 @@
   "amenities": [],
   "description": "Trống sẵn\nNgắn hạn 14tr5\nDài hạn 12tr5",
   "images": [
-   "data/img/kv_785438cf50bdaf8d.jpg",
-   "data/img/kv_35ae5c3931f02749.jpg",
-   "data/img/kv_7e872335b5d3a22f.jpg"
+   "data/img/kv_d10833c3f88cea3f.jpg",
+   "data/img/kv_d2bcad1e5c063236.jpg",
+   "data/img/kv_9815b9b6ec9bd4b2.jpg"
   ],
   "videos": [],
   "updated": 1793964780,
@@ -43449,8 +45000,9 @@
   ],
   "description": "Full nội thất\nCó khách thuê",
   "images": [
-   "data/img/kv_ac4511a641f47c3f.jpg",
-   "data/img/kv_29481980354d1392.jpg"
+   "data/img/kv_8b2fd3b09cb5a3e4.jpg",
+   "data/img/kv_7dd616846ce45649.jpg",
+   "data/img/kv_dfd9c64e02c4f199.jpg"
   ],
   "videos": [],
   "updated": 1793964300,
@@ -43550,36 +45102,6 @@
   ],
   "videos": [],
   "updated": 1793964000,
-  "src": "kho"
- },
- {
-  "id": 5603,
-  "price": 5500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Cao Thắng",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống đầu tháng 12",
-  "available_date": null,
-  "amenities": [],
-  "description": "Điện: 4k/số\nNước: 100k/ng\nPhí dịch vụ: 150k/phòng\nCọc: 1 tháng (HĐ 12 tháng)\nTrống đầu tháng 12",
-  "images": [
-   "data/img/kv_5470e3630550424b.jpg",
-   "data/img/kv_5c17a2f4feb28f6d.jpg",
-   "data/img/kv_a14879f8db40e351.jpg"
-  ],
-  "videos": [],
-  "updated": 1793963940,
   "src": "kho"
  },
  {
@@ -44135,9 +45657,9 @@
   "amenities": [],
   "description": "Phòng 201\n4.000₫/kwh\n120.000₫/Người\nDịch vụ : 200.000₫/Phòng (Rác - Wifi - Giặt chung)\nMiễn Phí 2 xe\nTiện Nghi : Cách Bệnh Viện Từ Dũ 300m, Phố đi bộ Bùi Viện 500m và Siêu thị tiện nghi gần nhà\nNhận phòng ngay",
   "images": [
-   "data/img/kv_ebb65eafb3cdb9d8.jpg",
-   "data/img/kv_b7763d30b838f438.jpg",
-   "data/img/kv_5710e4687e64d07b.jpg"
+   "data/img/kv_bf4ebee49084f653.jpg",
+   "data/img/kv_b5a522ec243c634b.jpg",
+   "data/img/kv_f301301a1a5f6354.jpg"
   ],
   "videos": [],
   "updated": 1793961000,
@@ -44487,9 +46009,9 @@
   ],
   "description": "Điện 4k/Kwh\nNước 100k/Người\nPhí DV 200k/Phòng\nBãi xe rộng rãi\nMáy giặt chung và sân phơi riêng\nCửa vân tay, giờ giấc tự do\nNội thất: Giường Nệm, Máy Lạnh, Tủ Lạnh, Tủ Quần Áo, Tủ Bếp Trên Dưới, Bàn Làm Việc 2 Ghế\nQuy định: Tối đa 3 người, 3 xe\nCho nuôi thú cưng, có cam kết giữ vệ sinh\nKhông sử dụng bếp ga",
   "images": [
-   "data/img/kv_f22521fec55efd1e.jpg",
-   "data/img/kv_381ef9288d80faf0.jpg",
-   "data/img/kv_33ed3b9d3683974d.jpg"
+   "data/img/kv_e1405bd4aee69651.jpg",
+   "data/img/kv_51242a4219d567a4.jpg",
+   "data/img/kv_7b619e34fd95dc52.jpg"
   ],
   "videos": [],
   "updated": 1793704140,
@@ -48219,39 +49741,6 @@
   "src": "kho"
  },
  {
-  "id": 5434,
-  "price": 5000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Văn Thương",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp"
-  ],
-  "description": "Điện 4k\nNước 100k/người\nDịch vụ 200k/phòng\nXe FREE 1-2 chiếc\nKhông xe điện\nKhông bếp gas\nKhông nhận người nước ngoài\nNội thất: nệm, tủ lạnh, tủ đồ, bàn, kệ bếp, máy lạnh",
-  "images": [
-   "data/img/kv_1a224b7dc4271534.jpg",
-   "data/img/kv_fabd39e0e1e2d1ea.jpg",
-   "data/img/kv_65b7e92a6f59df61.jpg"
-  ],
-  "videos": [],
-  "updated": 1793430120,
-  "src": "kho"
- },
- {
   "id": 5174,
   "price": 6700000,
   "price_max": null,
@@ -48339,35 +49828,6 @@
   ],
   "videos": [],
   "updated": 1793429760,
-  "src": "kho"
- },
- {
-  "id": 5545,
-  "price": 5000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Ung Văn Khiêm",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Điện 4k/số\nNước 100/người\nDịch vụ 200/phòng\nXe free 2 chiếc",
-  "images": [
-   "data/img/kv_d261b1b1bf218c3f.jpg",
-   "data/img/kv_4f264e6877afea0b.jpg",
-   "data/img/kv_2784da0e2d44370b.jpg"
-  ],
-  "videos": [],
-  "updated": 1793429580,
   "src": "kho"
  },
  {
@@ -48464,41 +49924,6 @@
   ],
   "videos": [],
   "updated": 1793429220,
-  "src": "kho"
- },
- {
-  "id": 5504,
-  "price": 4200000,
-  "price_max": 6000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Tân Cảng",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt chung",
-   "máy lạnh",
-   "tủ lạnh",
-   "vân tay"
-  ],
-  "description": "Nội thất: máy lạnh, tủ lạnh, máy giặt chung, bàn ghế\nSố lượng: 2 người\nThú cưng: không\nLầu 2, thang bộ\nRa vào vân tay\nNước: 100k/người\nXe: 150k/chiếc\nPhí dịch vụ: 150k/phòng\nĐiện: 4kw",
-  "images": [
-   "data/img/kv_dd1142626f738e72.jpg",
-   "data/img/kv_95ea8980ef4ee1da.jpg",
-   "data/img/kv_4f76e2f3a29c32f6.jpg"
-  ],
-  "videos": [],
-  "updated": 1793429040,
   "src": "kho"
  },
  {
@@ -49920,9 +51345,9 @@
   "amenities": [],
   "description": "Điện 4k\nNước 120k/ng\nQuản lý 250k/phòng\nXe 100k/xe\nThang máy, giặt sấy",
   "images": [
-   "data/img/kv_79ddec521ed7073c.jpg",
-   "data/img/kv_dbe837a2e8fbc6e3.jpg",
-   "data/img/kv_40f0665a1976ab58.jpg"
+   "data/img/kv_c4247df891f41704.jpg",
+   "data/img/kv_feebd26997a41f42.jpg",
+   "data/img/kv_147b7cc3f52b04bd.jpg"
   ],
   "videos": [],
   "updated": 1793417040,
@@ -54292,7 +55717,7 @@
  },
  {
   "id": 6260,
-  "price": 7500000,
+  "price": 7200000,
   "price_max": null,
   "price_deal": null,
   "area": null,
@@ -54389,8 +55814,8 @@
  },
  {
   "id": 5256,
-  "price": 7600000,
-  "price_max": null,
+  "price": 3000000,
+  "price_max": 7000000,
   "price_deal": null,
   "area": null,
   "district": "Tân Bình",
@@ -54503,9 +55928,9 @@
   ],
   "description": "Tổng 70m²\nTách Bếp\nSân vườn 25m²\nBồn tắm ngoài trời\nVườn cây xanh mát\nP.Ngủ Master siêu rộng 30m²/vách kính\nWC khô/ướt\nNội thất cao cấp\nMáy giặt\nChỉ xách vali\n1 tuần nữa trống",
   "images": [
-   "data/img/kv_d5b5c94b9947dd17.jpg",
-   "data/img/kv_2a9300e4a02948ff.jpg",
-   "data/img/kv_30f6b064dec68805.jpg"
+   "data/img/kv_1e33fa4c4d5e4d32.jpg",
+   "data/img/kv_4f467483d632ff62.jpg",
+   "data/img/kv_94432ead264b5066.jpg"
   ],
   "videos": [],
   "updated": 1793248080,
@@ -55221,39 +56646,6 @@
   "src": "kho"
  },
  {
-  "id": 5442,
-  "price": 6000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Ni Sư Huỳnh",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "cửa sổ",
-   "bếp"
-  ],
-  "description": "Tách bếp\nMã P04 đã hoàn thiện, ở liền được\nMáy giặt riêng\nCửa sổ\nMới 100%",
-  "images": [
-   "data/img/kv_0579c33d04755345.jpg",
-   "data/img/kv_99ab15cd4a39ac09.jpg",
-   "data/img/kv_5ad1b60e499cbbc5.jpg"
-  ],
-  "videos": [],
-  "updated": 1793181480,
-  "src": "kho"
- },
- {
   "id": 5295,
   "price": 6900000,
   "price_max": null,
@@ -55764,9 +57156,9 @@
   ],
   "description": "điện 4k\nnước 100k/ng\nphí 200k/p\nxe freee 2 xe tối đa 3 người\nmáy giặt riêng",
   "images": [
-   "data/img/kv_9e59e41b2c6c9012.jpg",
-   "data/img/kv_1bdaa8e9c65544d5.jpg",
-   "data/img/kv_117df71f20fffa91.jpg"
+   "data/img/kv_2b31ec73e3b1f5d6.jpg",
+   "data/img/kv_a8808c1fcf913868.jpg",
+   "data/img/kv_237933c92983c8fe.jpg"
   ],
   "videos": [],
   "updated": 1792830000,
@@ -57130,9 +58522,9 @@
   ],
   "description": "Phòng 101, ban công\nDiện tích 22m2\nMáy giặt riêng\nĐiện 4k\nNước 120k\nDịch vụ 200\nĐang trống",
   "images": [
-   "data/img/kv_3a4958f0f0c8333a.jpg",
-   "data/img/kv_86ce3e07865256a7.jpg",
-   "data/img/kv_3321681b1d2b76d5.jpg"
+   "data/img/kv_49507fdbb1847199.jpg",
+   "data/img/kv_f9d6913f541c94a0.jpg",
+   "data/img/kv_a662a7e374280411.jpg"
   ],
   "videos": [],
   "updated": 1792507980,
@@ -59390,9 +60782,9 @@
   "amenities": [],
   "description": "Điện 4k\nNước 100k/người (1PN-2PN 150k/ng)\nGiặt sấy free\nXe 100k/Chiếc\nDịch vụ 200k/phòng",
   "images": [
-   "data/img/kv_b10bcb93846cd997.jpg",
-   "data/img/kv_b4fd5fc6908cece0.jpg",
-   "data/img/kv_47e9cdb6249e5943.jpg"
+   "data/img/kv_8b5832e18e0a4133.jpg",
+   "data/img/kv_ac1e738f0a6de946.jpg",
+   "data/img/kv_3e4e34f063048a7e.jpg"
   ],
   "videos": [],
   "updated": 1792330560,
@@ -60350,9 +61742,9 @@
   ],
   "description": "Điện: 3460 đ/kwh\nNước: 100k/người\nDịch vụ: 200k/phòng, gồm\nWifi\nPhí rác\nMáy giặt chung\nFree vệ sinh khu vực chung mỗi tuần\nXe để miễn phí tối đa 2 chiếc",
   "images": [
-   "data/img/kv_e9b7bd86da8c9517.jpg",
-   "data/img/kv_6bcd7855cf93c8f9.jpg",
-   "data/img/kv_4ba5075093754deb.jpg"
+   "data/img/kv_fa7d5306171a361d.jpg",
+   "data/img/kv_bdd50833a460f4f5.jpg",
+   "data/img/kv_9f17b3c444ef453c.jpg"
   ],
   "videos": [],
   "updated": 1792051320,
@@ -61255,9 +62647,9 @@
   ],
   "description": "Điện: 3,900/ w\nCó khu giặt sấy chung (ko tốn tiền điện cho giặt sấy đồ)\nDọn vệ sinh 50k/lần (tuỳ khách)\nNước: 100k/ người\nNội thất đầy đủ\nHệ thống PCCC đầy đủ\nHợp đồng thuê 6T hoặc 12T",
   "images": [
-   "data/img/kv_d261e65e91b3aa5f.jpg",
-   "data/img/kv_4908d9d5281060d9.jpg",
-   "data/img/kv_724decb61cf266e6.jpg"
+   "data/img/kv_7902e8c570b0b186.jpg",
+   "data/img/kv_c1c30b960eda7277.jpg",
+   "data/img/kv_25878fa45e00a0ff.jpg"
   ],
   "videos": [],
   "updated": 1792037280,
@@ -61472,73 +62864,6 @@
   ],
   "videos": [],
   "updated": 1792012080,
-  "src": "kho"
- },
- {
-  "id": 5557,
-  "price": 8500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Vạn Kiếp",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "nuôi thú cưng",
-   "vân tay"
-  ],
-  "description": "xe 100k/chiếc\nđiện 4k\nnước 150k/người\ndịch vụ 200k/phòng (rác, lao dọn hành lang, wifi, thang máy…)\nthang máy\nnhà xe\nkhông giới hạn\nđược nuôi pet\nra vào vân tay\ncọc 1 tháng, thanh toán 1 tháng\nphòng nuôi pet cọc 1,5 tháng",
-  "images": [
-   "data/img/kv_90fa70809c8a3796.jpg",
-   "data/img/kv_b333dcdd9db290d3.jpg",
-   "data/img/kv_6704178bc5a297d8.jpg"
-  ],
-  "videos": [],
-  "updated": 1792011480,
-  "src": "kho"
- },
- {
-  "id": 5240,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 35.0,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Chu Văn An",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "ban công",
-   "cửa sổ"
-  ],
-  "description": "Tầng 3\nDiện tích 35m2, ban công rộng, cửa sổ lớn, view đẹp\nNội thất full, mới, máy giặt riêng, máy hút mùi\nSố lượng xe: 3 xe, miễn phí\nThú cưng: chỉ nhận mèo\nKhông nhận chó, xe điện, người nước ngoài\nTình trạng: nhận phòng ngay\nChi phí: điện 4k/kw, nước 150k/người, dịch vụ 200k/phòng",
-  "images": [
-   "data/img/kv_49e56cd619b44d3a.jpg",
-   "data/img/kv_5b8880a9cc9c8d41.jpg",
-   "data/img/kv_4d501cd36f586f7f.jpg"
-  ],
-  "videos": [],
-  "updated": 1792010880,
   "src": "kho"
  },
  {
@@ -62359,40 +63684,6 @@
   "src": "kho"
  },
  {
-  "id": 5312,
-  "price": 7000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 20.0,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Hồng Hà",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "ban công",
-   "cửa sổ",
-   "full nội thất"
-  ],
-  "description": "Trống sẵn 203 lầu 2\nDạng studio ban công cửa sổ\nNhà mới 20m2 full nội thất\nMáy giặt riêng",
-  "images": [
-   "data/img/kv_63517fba5a7feaf9.jpg",
-   "data/img/kv_9519b20bf1a1cb50.jpg",
-   "data/img/kv_89cf9d794d797881.jpg"
-  ],
-  "videos": [],
-  "updated": 1791907200,
-  "src": "kho"
- },
- {
   "id": 5235,
   "price": 5600000,
   "price_max": null,
@@ -62875,37 +64166,6 @@
   ],
   "videos": [],
   "updated": 1791881400,
-  "src": "kho"
- },
- {
-  "id": 5353,
-  "price": 9000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Lê Văn Sỹ",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "cửa sổ"
-  ],
-  "description": "2 cửa sổ trời lớn\nThang máy lầu 2\nĐiện 4k\nNước 150k\nXe 150k\nDịch vụ 150k\nNhận ngắn hạn",
-  "images": [
-   "data/img/kv_efa82ef54db4e8a3.jpg",
-   "data/img/kv_ce7ed2cae943a01d.jpg",
-   "data/img/kv_323156280425189d.jpg"
-  ],
-  "videos": [],
-  "updated": 1791881340,
   "src": "kho"
  },
  {
@@ -63967,9 +65227,8 @@
   "amenities": [],
   "description": "Toà nhà: Trệt + 1 lầu, Thang bộ\nĐiện: 4.000/kWh\nNước: 100.000/người\nDịch vụ: 100.000/tháng\nXe: free\nChính sách cọc: HĐ 6 tháng cọc 1 tháng, HĐ 12 tháng cọc 1 tháng",
   "images": [
-   "data/img/kv_6212f8415246266e.jpg",
-   "data/img/kv_bf32fb9d76c9df46.jpg",
-   "data/img/kv_79d9b86465e9cf62.jpg"
+   "data/img/kv_909bd42cf60a1f73.jpg",
+   "data/img/kv_9f57cd5f5d13a3ad.jpg"
   ],
   "videos": [],
   "updated": 1791869880,
@@ -66376,35 +67635,6 @@
   "src": "kho"
  },
  {
-  "id": 5817,
-  "price": 7700000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 5",
-  "ward": null,
-  "street": "Phan Huy Chú",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Còn bàn ăn 2 ghế",
-  "images": [
-   "data/img/kv_7a78823321345dea.jpg",
-   "data/img/kv_fe9bc1e130f28449.jpg"
-  ],
-  "videos": [],
-  "updated": 1791693720,
-  "src": "kho"
- },
- {
   "id": 5806,
   "price": 8700000,
   "price_max": 9100000,
@@ -66426,9 +67656,9 @@
   "amenities": [],
   "description": "Mã phòng 301 giá 8.700.000đ\nMã phòng 101 giá 9.100.000đ\nCuối tháng 10 trống",
   "images": [
-   "data/img/kv_a70a8c53a1076b37.jpg",
-   "data/img/kv_577c140fc1111e24.jpg",
-   "data/img/kv_aabec8a9998b4225.jpg"
+   "data/img/kv_0c16cd083bf88529.jpg",
+   "data/img/kv_d1ac92a2d2fbb2a8.jpg",
+   "data/img/kv_843abca2c0338ad0.jpg"
   ],
   "videos": [],
   "updated": 1791693660,
@@ -66581,9 +67811,9 @@
   "amenities": [],
   "description": "Phòng 306 trống sẵn",
   "images": [
-   "data/img/kv_130bd76537e00c4d.jpg",
-   "data/img/kv_fff8cdba01f668e6.jpg",
-   "data/img/kv_bae648ebf85d6864.jpg"
+   "data/img/kv_753b247de8fc65d8.jpg",
+   "data/img/kv_6b3f2dfd68b7b82a.jpg",
+   "data/img/kv_4c12367fc141ca94.jpg"
   ],
   "videos": [],
   "updated": 1791692220,
