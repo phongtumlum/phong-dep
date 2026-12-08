@@ -1,5 +1,62 @@
 [
  {
+  "id": 886,
+  "price": 4700000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Thạnh",
+  "street": "Phan Đăng Lưu",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "5tr2 trệt\nFull nội thất\nPhòng mới\nFree xe\nPhan Đăng Lưu Bình Thạnh\nIBMN 2:o phan văn Trị, Phường Bình Thạnh.\ntở đđy tê - Duplex Ban Công Lầu 1.\nNội Thất: tủ đồ, tủ lạnh, máy lạnh, kệ bếp..\nGiá 4tr7 cuối Tháng Trống.\nHmHca phí : Điện 4k/kwc nước 100k/ng, dv chung 200k/p, Free 2xe",
+  "images": [
+   "data/img/hd_c80a01dbd929feb5.jpg",
+   "data/img/hd_c343de643a1f018c.jpg",
+   "data/img/hd_5b114e9b4ee577d0.jpg",
+   "data/img/662246a54b0dbbb4.jpg",
+   "data/img/5468026d86fd9345.jpg",
+   "data/img/hd_93440f0d82b00bf5.jpg",
+   "data/img/hd_48307f43510be39c.jpg",
+   "data/img/hd_9c9a32e347b2e8d8.jpg",
+   "data/img/f018d77020f2e88e.jpg",
+   "data/img/b5be8ff166d48baa.jpg",
+   "data/img/82d21d68debdf32f.jpg",
+   "data/img/8a610256ec806c5c.jpg",
+   "data/img/2e2738a85017692a.jpg",
+   "data/img/08ff32f9e9620f69.jpg",
+   "data/img/3e7ad272f9fdcd2f.jpg",
+   "data/img/82efaa239431e450.jpg",
+   "data/img/9e5c6f74b16af499.jpg",
+   "data/img/ab1f9243dff79617.jpg",
+   "data/img/bd3e9b716de933ae.jpg",
+   "data/img/80a04954110819df.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d2e5fa7129daf690.mp4",
+    "poster": "data/vid/v_d2e5fa7129daf690.jpg"
+   }
+  ],
+  "updated": 1796771928
+ },
+ {
   "id": 885,
   "price": 6500000,
   "price_max": 6500000,
