@@ -1,5 +1,280 @@
 [
  {
+  "id": 867,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 11",
+  "street": "Thưởng Sale",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "THƯỞNG SALE 1 $ 3>\nNguyễn Văn Đậu P11 Bình Thạnh\nMã 201 : 6.500.000đ - SẴN\nCọc 1 tháng\nFull nội thất\nKhông xe điện, nước ngoài\nPet : mèo",
+  "images": [
+   "data/img/hd_e3c30268cdcf7821.jpg",
+   "data/img/hd_aa2319d2b1ee9c65.jpg",
+   "data/img/hd_b3205d0180548cff.jpg",
+   "data/img/hd_fe90b376697aea78.jpg",
+   "data/img/hd_75a3092338d71d72.jpg",
+   "data/img/hd_12ba86975a7420eb.jpg",
+   "data/img/hd_6e3aca5ee9b08f07.jpg"
+  ],
+  "videos": [],
+  "updated": 1796749012
+ },
+ {
+  "id": 866,
+  "price": 11500000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Hoàng Việt",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [],
+  "description": "Hoàng Việt Tân Bình\nCập nhật danh sách phòng sắp trống\n10T : 12tr ( 15/12 trống )\n104: 11tr5 (15/12 trống )\n202:12tr (15/12 trống )",
+  "images": [
+   "data/img/hd_f8962fabfb560512.jpg",
+   "data/img/hd_b260f09f94e3a259.jpg",
+   "data/img/hd_5a41b7c7ab9a4ebe.jpg",
+   "data/img/hd_7e5946005baf618c.jpg",
+   "data/img/hd_4ba2b79a770fc7e2.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748961
+ },
+ {
+  "id": 865,
+  "price": 10500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": 45.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng Bình Thạnh Giáp Quận 1 Chợ",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp"
+  ],
+  "description": "giảm giá kịch trần\ngiá về 10tr5\nQuy mô: Thang máy mới ,lầu 2 phòng 45m2 ! 1 phòng ngủ tách bếp\nĐiện 4k, nước 100k / người, dịch vụ 250k/ phòng , bao gồm rác, wife , dọn dẹp vệ sinh , thang máy!!!\nGửi xe 2 chiếc / phòng\nKhông nuôi ped\nĐịa chỉ bạch đằng bình thạnh giáp quận 1 chợ bà chiều",
+  "images": [
+   "data/img/hd_7e66ee3bfa13cbf5.jpg",
+   "data/img/hd_a474fb69124a6dff.jpg",
+   "data/img/hd_dc9b473ed4b73317.jpg",
+   "data/img/hd_93cbd9c0e18bd776.jpg",
+   "data/img/hd_3a2456502ef0f141.jpg",
+   "data/img/hd_50c68e6b8683cda8.jpg",
+   "data/img/hd_91b88e07c1c03392.jpg",
+   "data/img/hd_6da058e94459deae.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748888
+ },
+ {
+  "id": 864,
+  "price": 12010000,
+  "price_max": 12010000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [],
+  "description": "EE47/2/45 Bùi Đình Tuý, P Bình Thạnh\n401: 12tr trống\nGiá vẫn còn điều chỉnh cho khách thiện chí\nLiên hệ xem phòng",
+  "images": [
+   "data/img/hd_2956739657dc0a45.jpg",
+   "data/img/hd_53d757a29ff8a19f.jpg",
+   "data/img/hd_3bb5f65379f505ef.jpg",
+   "data/img/hd_b39bff3d00e2ce29.jpg",
+   "data/img/hd_fe0505194ad422f2.jpg",
+   "data/img/hd_e646017b0e7e0733.jpg",
+   "data/img/hd_4feb698d8e6d1b9d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748812
+ },
+ {
+  "id": 863,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": 35.0,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Bình Giã",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "NHÀ MỚI !! Bình Giã, Tân Bình HOT HOT HOT 3 4% 4%;\nPhòng 35m2 ban công tách bếp - giá 9.000.000 (101 + 201)",
+  "images": [
+   "data/img/hd_2c3c9228a0f7ca2e.jpg",
+   "data/img/hd_67ffce86b54700b4.jpg",
+   "data/img/hd_d990a399ad6a52d7.jpg",
+   "data/img/hd_310e63cee4958009.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748775
+ },
+ {
+  "id": 862,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Thưởng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "đÌ730/15/24 lạc long quân Tân Bình\nMã 101\nGiá 6tr500\nĐiện 4k\nNước 120/1ng\nDv 200\nXe 100/1chiec",
+  "images": [
+   "data/img/hd_202e4148bfde254e.jpg",
+   "data/img/hd_51c3757c37e087b1.jpg",
+   "data/img/hd_3456376dbb8f731f.jpg",
+   "data/img/hd_fd84822258d32482.jpg",
+   "data/img/hd_390dbf0e62ec8bfe.jpg",
+   "data/img/hd_7dc038375c7e5b5e.jpg",
+   "data/img/hd_14b2e80d4886ce81.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748709
+ },
+ {
+  "id": 861,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lam Sơn",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "Lam Sơn - Tân Bình\n6.800.000\nĐiện 4k\nNước 100k\nPhí dv 200k\nThang bộ lầu 2\nGiặt phơi\nCó tv\nĐc nuôi pet",
+  "images": [
+   "data/img/hd_430a1f3b7e9fb083.jpg",
+   "data/img/hd_d67a3f7955da0d5f.jpg",
+   "data/img/hd_2b8a1dcc8ea47118.jpg",
+   "data/img/hd_45b607554a744a48.jpg",
+   "data/img/hd_91bd5aaa8d97a541.jpg",
+   "data/img/hd_5e43c70275f4cbbf.jpg",
+   "data/img/hd_68e86084a14a7d41.jpg",
+   "data/img/hd_adc2ad689d908528.jpg",
+   "data/img/0cb211a824e99fcd.jpg",
+   "data/img/4c92a64cefa88021.jpg",
+   "data/img/99f044ead3630b02.jpg",
+   "data/img/b3605909efb1f7e7.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748641
+ },
+ {
+  "id": 859,
+  "price": 6200000,
+  "price_max": 7200000,
+  "price_deal": 5800000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Chu Trinh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ"
+  ],
+  "description": "Dự án Phan Chu Trinh Bình Thạnh\nCọc 1 tháng\nĐiện 4k\nNước 100k/ng\nDịch vụ 200k/phòng\nXe ban công 2 xe\nCửa sổ 1xe\nBan công 7tr2 chốt 6tr8\nCửa số 6tr2 chốt 5tr8",
+  "images": [
+   "data/img/hd_44298b7cd1a69e43.jpg",
+   "data/img/hd_437f942c4a982f24.jpg",
+   "data/img/hd_32d1a4902cf59a40.jpg",
+   "data/img/hd_f784d2e1d7123436.jpg",
+   "data/img/hd_6363560227c0cf2d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748592
+ },
+ {
   "id": 857,
   "price": 1000000,
   "price_max": 1000000,
@@ -47952,38 +48227,6 @@
   ],
   "videos": [],
   "updated": 1793617560,
-  "src": "kho"
- },
- {
-  "id": 5327,
-  "price": 6800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Lam Sơn",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "nuôi thú cưng"
-  ],
-  "description": "Điện 4k\nNước 100k\nPhí dv 200k\nThang bộ lầu 2\nGiặt phơi\nCó tv\nĐc nuôi pet",
-  "images": [
-   "data/img/kv_dbad20f2471b62e3.jpg",
-   "data/img/kv_742b9934735d9ad8.jpg",
-   "data/img/kv_b6de28d351bf6742.jpg"
-  ],
-  "videos": [],
-  "updated": 1793617320,
   "src": "kho"
  },
  {
