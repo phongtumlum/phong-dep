@@ -1,5 +1,47 @@
 [
  {
+  "id": 820,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "gác",
+   "chỗ để xe",
+   "bảo vệ"
+  ],
+  "description": "Lê Quang Định Bình Thạnh\n7tr5 chốt\nDuplex ban công máy giặt riêng\nThang máy hầm xe bảo vệ\nĐiện 3.7k\nCòn lại free tấc cả",
+  "images": [
+   "data/img/hd_932b5b39b78b6f8d.jpg",
+   "data/img/hd_2e332f43d8b69ab9.jpg",
+   "data/img/hd_6dfb527495b97579.jpg",
+   "data/img/hd_03f28c36f877a692.jpg",
+   "data/img/hd_28ec84b38ad11f07.jpg",
+   "data/img/hd_200362c819df1e53.jpg",
+   "data/img/hd_e02844a405debe5e.jpg",
+   "data/img/hd_be51ca8915d30c10.jpg",
+   "data/img/37b57d5646a83eff.jpg",
+   "data/img/1de753d2ed792291.jpg",
+   "data/img/c1f1ad1e18e66221.jpg"
+  ],
+  "videos": [],
+  "updated": 1796743878
+ },
+ {
   "id": 819,
   "price": 6300000,
   "price_max": 6300000,
@@ -1490,41 +1532,6 @@
    "data/img/kv_a3a987977d78ad57.jpg",
    "data/img/kv_b467837e3f5dffc8.jpg",
    "data/img/kv_1f70b05624170f8a.jpg"
-  ],
-  "videos": [],
-  "updated": 1796726280,
-  "src": "kho"
- },
- {
-  "id": 5333,
-  "price": 7500000,
-  "price_max": 7600000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Lê Quang Định",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "giờ giấc tự do",
-   "nuôi thú cưng",
-   "bảo vệ"
-  ],
-  "description": "Mã phòng P.201\nFull nội thất như hình\nPCCC tốt, camera an ninh\nGiờ giấc tự do, không chung chủ\nĐiện 4k, nước 100k, dịch vụ 200k\nKhông cho xe điện, không nuôi thú cưng",
-  "images": [
-   "data/img/kv_67f98585c2f788f3.jpg",
-   "data/img/kv_e63048a5df166f09.jpg",
-   "data/img/kv_a4498c39ef3a00ce.jpg"
   ],
   "videos": [],
   "updated": 1796726280,
@@ -50260,40 +50267,6 @@
   ],
   "videos": [],
   "updated": 1793426880,
-  "src": "kho"
- },
- {
-  "id": 5335,
-  "price": 7500000,
-  "price_max": 7900000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Lê Quang Định",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "cửa sổ",
-   "full nội thất"
-  ],
-  "description": "Phòng 204 (cửa sổ trời)\nLầu 1 Thang Máy: 01/11/2026\nMáy giặt Riêng, Sân phơi Full nội thất\nMiễn phí xe, hẻm xe hơi\nCó nhận khách ngắn hạn",
-  "images": [
-   "data/img/kv_65d50707fb6416f5.jpg",
-   "data/img/kv_57481ed73e61ca10.jpg",
-   "data/img/kv_bd8adfb8b034c3be.jpg"
-  ],
-  "videos": [],
-  "updated": 1793426760,
   "src": "kho"
  },
  {
