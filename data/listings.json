@@ -1,5 +1,37 @@
 [
  {
+  "id": 890,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": "nhà nguyên căn",
+  "layout": "2PN / 3PN",
+  "layouts": [
+   "2PN",
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nhà nguyên căn (hẻm xe tải 2 chiều) giảm giá sâu còn 12tr\nđịa chỉ Nơ Trang Long, P Gia Định.",
+  "images": [
+   "data/img/hd_ec24e8ab57ec316d.jpg",
+   "data/img/hd_f9f13ccbb8f51af7.jpg",
+   "data/img/hd_86574c7fec8164fa.jpg",
+   "data/img/hd_165359ea11d44fb8.jpg",
+   "data/img/hd_cbf1c306e96393fd.jpg",
+   "data/img/hd_705a06a01b2666f5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796772226
+ },
+ {
   "id": 886,
   "price": 4700000,
   "price_max": 5200000,
