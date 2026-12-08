@@ -1,5 +1,208 @@
 [
  {
+  "id": 853,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 3",
+  "street": null,
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Trống 1p\nMã phòng: p03 lầu 2\nGiá thuê : 6tr5\nĐc : 05 ngô thị thu minh- f2 tân bình\nphòng STUDIO có ban công riêng.\nFull nội thất\nĐiện 4k - nước 100k\nGiờ giấc tự do, không chung chủ\nKhoá vân tay, an ninh",
+  "images": [
+   "data/img/hd_eb1ba3555d09410c.jpg",
+   "data/img/hd_b993f898cff9d097.jpg"
+  ],
+  "videos": [],
+  "updated": 1796746771
+ },
+ {
+  "id": 852,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 12",
+  "street": "Trường Sa",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "8.000.000",
+  "images": [
+   "data/img/hd_d8a8fa36393c4e2e.jpg",
+   "data/img/hd_26bc9b7e2923a11e.jpg",
+   "data/img/hd_ed4265e18439c247.jpg",
+   "data/img/hd_598128c58eaa0a3e.jpg",
+   "data/img/hd_378be554688e6f7d.jpg",
+   "data/img/hd_b07362ae21c15ae6.jpg",
+   "data/img/hd_df5954452e8282a5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796746705
+ },
+ {
+  "id": 850,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "chỗ để xe",
+   "giờ giấc tự do"
+  ],
+  "description": "Địa chỉ : Lê Văn Sỹ, F1, Tân Bình\nCó sân để xe, cổng chính dùng khóa điện tử , giờ giấc tự do\nMã căn: 301\nStudio\nGIÁ: 7.500.000\nThang máy\nTrống sẵn\nAII",
+  "images": [
+   "data/img/hd_5cbb051db2ff9a8b.jpg",
+   "data/img/hd_16f608dfc84f493e.jpg",
+   "data/img/hd_993dd36f4e047585.jpg",
+   "data/img/hd_3782d6538c71d9d4.jpg",
+   "data/img/hd_f4725e38051e7beb.jpg",
+   "data/img/hd_82ca96c511774813.jpg",
+   "data/img/hd_c4f715f5698755a0.jpg",
+   "data/img/hd_2a4a5748f6305a75.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_ba100739540c42d9.mp4",
+    "poster": "data/vid/v_ba100739540c42d9.jpg"
+   }
+  ],
+  "updated": 1796746531
+ },
+ {
+  "id": 848,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường 15",
+  "street": "Cách Mạng Tháng 8",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "IIEHHIRR hình & video trên ý ý ý ý ý ý\nPHÒNG: P03\nCMT8, PHƯỜNG 15, QUẬN 10, HCM\nNgay chợ Hoà Hưng\nGiá: 9.000.000 VNĐ\nNgày trống: khách chốt là trống sẵn",
+  "images": [],
+  "videos": [],
+  "updated": 1796746487
+ },
+ {
+  "id": 847,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lý",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Lý thường kiệt quận tân bình\nTrống sẵn: P. 402 & P. 406 - Đồng giá 7.5 tr. / 12 tháng.\nKhách chốt trong tháng 12, giảm 300k x 3 tháng nha cả nhà!\nHẹn cả nhà sớm viết cọc ạ. @",
+  "images": [
+   "data/img/hd_4b5776beb65db0ef.jpg",
+   "data/img/hd_c8b8fb595c96daaf.jpg",
+   "data/img/hd_bb75134a7228eb32.jpg",
+   "data/img/hd_a2a15f613304c49f.jpg",
+   "data/img/hd_6626be6c362097f9.jpg",
+   "data/img/hd_f9456d1aa230c380.jpg",
+   "data/img/hd_c37b337cf89aac98.jpg",
+   "data/img/hd_18b9bfb1b6009b05.jpg",
+   "data/img/4b008195dbd39190.jpg",
+   "data/img/6f04b52224ba993d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796746412
+ },
+ {
+  "id": 845,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": "Phường 15",
+  "street": "Số 3",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "AIl Trống sẵn P002 giá 7tr lầu 1 thang bộ.\nĐịa chỉ: Số 3, Lô B, Trường Sơn, P.15, Quận 10.\nKhông nhận xe điện nha các bạn.\nĐiện 4k và Nước 100k/người/tháng.\nt~ Miễn phí Dịch vụ: xe, wifi, rác, giặt , sấy...\nMiễn phí dịch vụ dọn phòng 2 lần/tuần.",
+  "images": [
+   "data/img/hd_3779559efecf9925.jpg",
+   "data/img/hd_1ed5b955811e0b6b.jpg",
+   "data/img/hd_a57a397ef3c94a76.jpg",
+   "data/img/hd_0590cad4e6a260f5.jpg",
+   "data/img/hd_f290e2c70c6e29c4.jpg",
+   "data/img/hd_3b91b2c961688703.jpg",
+   "data/img/hd_07e84094af4c7345.jpg"
+  ],
+  "videos": [],
+  "updated": 1796746264
+ },
+ {
   "id": 843,
   "price": 6100000,
   "price_max": 6100000,
@@ -36713,36 +36916,6 @@
   ],
   "videos": [],
   "updated": 1794983400,
-  "src": "kho"
- },
- {
-  "id": 5346,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Lê Văn Sỹ",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Điện 4.000\nNước 100.000/ng\nDịch vụ 200.000/tháng",
-  "images": [
-   "data/img/kv_07f64351ba570935.jpg",
-   "data/img/kv_764626ba1a4352bc.jpg",
-   "data/img/kv_40ade705fcbc71a3.jpg"
-  ],
-  "videos": [],
-  "updated": 1794983340,
   "src": "kho"
  },
  {
