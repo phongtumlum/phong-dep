@@ -1,5 +1,143 @@
 [
  {
+  "id": 826,
+  "price": 4700000,
+  "price_max": 5700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ngô Đức Kế",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Ngô Đức Kế Bình Thạnh\nMã 40I : 5.700.000 chốt 5tr5\nĐiện : 4k\nNước : 100.000/người\nDịch vụ : 200.000\n4tr7\nFull nội thất\nFree xe",
+  "images": [
+   "data/img/hd_40535207300a9ee0.jpg",
+   "data/img/hd_1b16e7900b38428f.jpg",
+   "data/img/hd_e7486ccc4cfa0a97.jpg",
+   "data/img/hd_fe569ecd2b6c6b90.jpg",
+   "data/img/hd_58e243ee0401e9f2.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744410
+ },
+ {
+  "id": 825,
+  "price": 4500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "ấy Dự án mới\n5tr5 cửa số\nFull nội thất\nĐiênk 3,5k, free xe\nT14 Dương Quảng Hàm Gò Vấp\n267. Nơ trang long\n4tr5",
+  "images": [
+   "data/img/hd_f7679c80a117bd89.jpg",
+   "data/img/hd_77b7050fdcca4d57.jpg",
+   "data/img/hd_adc308c487584b9b.jpg",
+   "data/img/hd_8e9447d0c13580ee.jpg",
+   "data/img/hd_14e046e6be63de5c.jpg",
+   "data/img/hd_cb4daa29190352a6.jpg",
+   "data/img/hd_1d50a4788b981093.jpg",
+   "data/img/hd_4900f049076781fa.jpg",
+   "data/img/ff2a14fe6eb59e17.jpg",
+   "data/img/89d8ae9dcda2381a.jpg",
+   "data/img/c19c327a23accfcf.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_cd4f4bc749b3f7e9.mp4",
+    "poster": "data/vid/v_cd4f4bc749b3f7e9.jpg"
+   }
+  ],
+  "updated": 1796744322
+ },
+ {
+  "id": 822,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Thanh Đa - Bình Thạnh. Thang Máy",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "chỗ để xe",
+   "nuôi thú cưng"
+  ],
+  "description": "CẬP NHẬT DANH SÁCH PHÒNG TRỐNG\nĐịa chỉ Thanh Đa - Bình Thạnh. Thang máy, hầm xe, cho nuôi pet.\nMã phòng: 204:Giá phòng: 5tr5. trống sẵn\nĐiện: 4000/kWh\nNước: 100k/ng\nDịch vụ: 100k/ng\nKhông giới hạn người ở.",
+  "images": [
+   "data/img/hd_ac7b6d75ee15d1f5.jpg",
+   "data/img/hd_bde3d00b0e7cc30d.jpg",
+   "data/img/hd_64dc647c61562651.jpg",
+   "data/img/hd_f590dcd26e309e83.jpg",
+   "data/img/hd_c6f9001b898c30b7.jpg",
+   "data/img/hd_bfcd01d136ecbb47.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744253
+ },
+ {
+  "id": 821,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Định Bộ Lĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Định Bộ Lĩnh Bình Thạnh\n5tr5 ban công\nThang máy",
+  "images": [
+   "data/img/3257df62be12e59e.jpg",
+   "data/img/ce66e8ae594fec5b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796744137
+ },
+ {
   "id": 820,
   "price": 7500000,
   "price_max": 7500000,
