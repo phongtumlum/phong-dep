@@ -1,5 +1,178 @@
 [
  {
+  "id": 874,
+  "price": 10500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Quang Diệu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "10tr5 2PN Trần Quang Diệu Q3 gần Q10",
+  "images": [],
+  "videos": [],
+  "updated": 1796749676
+ },
+ {
+  "id": 873,
+  "price": 14000000,
+  "price_max": 14000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Quốc Toản",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "14tr 2PN Trần Quốc Toản Q3 gần Q10\nMã căn hộ: T03257L0I",
+  "images": [
+   "data/img/hd_5fa995b58494af8b.jpg",
+   "data/img/hd_527fa71d2b07bb4b.jpg",
+   "data/img/hd_3ab31c7ecc04e748.jpg",
+   "data/img/hd_60503ac815ace209.jpg",
+   "data/img/hd_9718e4b08efd93d3.jpg",
+   "data/img/hd_8e198791b7cc7bf5.jpg",
+   "data/img/hd_330f653405540bea.jpg",
+   "data/img/hd_636f3571793cc179.jpg",
+   "data/img/4dcda137141202e3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796749602
+ },
+ {
+  "id": 872,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Quang Diệu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "8tr 2PN Trần Quang Diệu Q3 gần Q10\nMã căn hộ: T03256",
+  "images": [
+   "data/img/hd_e68661baca553d3e.jpg",
+   "data/img/hd_4c2a68f78604442f.jpg",
+   "data/img/hd_f0813a3d73ce32a3.jpg",
+   "data/img/hd_5d889171e287a09e.jpg",
+   "data/img/hd_c4105312c49ed13a.jpg",
+   "data/img/hd_83fae25de7a1e191.jpg"
+  ],
+  "videos": [],
+  "updated": 1796749548
+ },
+ {
+  "id": 871,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 8",
+  "ward": null,
+  "street": "Kdc Hiệp Ân",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "9tr 2PN Đường KDC Hiệp Ân Q8 gần Q5\nMã căn hộ: T08220",
+  "images": [
+   "data/img/hd_dc9cb274113b9d02.jpg",
+   "data/img/hd_aaac49a83a276d6c.jpg",
+   "data/img/hd_fa95215fda072d3f.jpg",
+   "data/img/hd_b710de84ac1524be.jpg",
+   "data/img/hd_8f3fb11c4b311897.jpg",
+   "data/img/hd_8754dce595b399f8.jpg",
+   "data/img/hd_6469f4b303b45cf7.jpg",
+   "data/img/hd_b7315170dc3f8048.jpg",
+   "data/img/9c1e267ba749d04c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796749474
+ },
+ {
+  "id": 868,
+  "price": 7000000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 4",
+  "ward": null,
+  "street": "Kdc Trung Sơn",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "7tr 2PN đường KDC Trung Sơn gần cầu Nguyễn Văn Cừ Q5, Q4, Q1\nthang máy\nTrống sẵn\nMã căn hộ: T00011302\n7tr5 2PN Tôn Thất Thuyết Q4 gần Q5, Q1\nmáy giặt riêng\nLưu ý: Lầu 5 thang bộ\nTrống sẵn\nMã căn hộ: T04009501",
+  "images": [
+   "data/img/hd_c4bec0efd7e093d0.jpg",
+   "data/img/hd_5bc517bd57b2a893.jpg",
+   "data/img/hd_18754a750ebb3553.jpg",
+   "data/img/hd_492fd07277ee0e65.jpg",
+   "data/img/hd_82b6e904c28a760e.jpg",
+   "data/img/hd_ffa3e155c4f2937a.jpg",
+   "data/img/hd_ae960eaf582e6baf.jpg",
+   "data/img/hd_aadea8b018ead51e.jpg",
+   "data/img/302f5be8e75c3808.jpg",
+   "data/img/bf94ae80d0113a34.jpg",
+   "data/img/d1acf2c68d8d0ce6.jpg",
+   "data/img/4ce644e64ff7b703.jpg",
+   "data/img/1001c1c1253dfd22.jpg",
+   "data/img/4c12077955fda85b.jpg",
+   "data/img/6957da994b00e3d8.jpg",
+   "data/img/f55a55fd4bcf1f86.jpg",
+   "data/img/dabad5d9b2a84c3b.jpg",
+   "data/img/71b7f84091e46a40.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_96c4bd4d00d95f14.mp4",
+    "poster": "data/vid/v_96c4bd4d00d95f14.jpg"
+   }
+  ],
+  "updated": 1796749289
+ },
+ {
   "id": 867,
   "price": 6500000,
   "price_max": 6500000,
