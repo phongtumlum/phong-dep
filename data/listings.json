@@ -1,5 +1,372 @@
 [
  {
+  "id": 842,
+  "price": 16000000,
+  "price_max": 16000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "ấy Dự án mới\n16tr ban công\n1PN tách bếp\nThang máy\nFull nội thất\nMáy giặt riêng\nNguyễn Văn Đậu",
+  "images": [
+   "data/img/hd_1ec1c94a0b330a12.jpg",
+   "data/img/hd_b4e818eea813cc85.jpg",
+   "data/img/hd_a9c44bab5b8bdae1.jpg",
+   "data/img/hd_5199cc86fe7bf63e.jpg",
+   "data/img/hd_aeecc4f40c6044ab.jpg",
+   "data/img/hd_a792d70fb24caddb.jpg",
+   "data/img/hd_06e6158b7136aef3.jpg",
+   "data/img/81b9f03c7d8a4400.jpg",
+   "data/img/fee33c25eb64e47f.jpg",
+   "data/img/db75031095c8c002.jpg",
+   "data/img/aadc3031ddc750e8.jpg",
+   "data/img/e1801fdfcc3916e7.jpg",
+   "data/img/012c7e483f70a683.jpg",
+   "data/img/285abaef9c34c14e.jpg",
+   "data/img/e0a740ba4514e7f0.jpg",
+   "data/img/66aa7ffd459884c9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745836
+ },
+ {
+  "id": 841,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thùy Trâm",
+  "type": null,
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh"
+  ],
+  "description": "4tr5\n2 khu vực ngủ\nMáy lạnh, tủ đồ\nFree xe\nĐặng Thùy Trâm",
+  "images": [
+   "data/img/hd_e55dfb65eec62fb7.jpg",
+   "data/img/hd_ed4efcc34c909556.jpg",
+   "data/img/hd_f426b878f2cfca02.jpg",
+   "data/img/hd_c223e3c49e362ea6.jpg",
+   "data/img/hd_e0f1608523dcebc1.jpg",
+   "data/img/hd_5e17450d81f829cf.jpg",
+   "data/img/hd_3582867b7b3d4dcf.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_6c53538778c27128.mp4",
+    "poster": "data/vid/v_6c53538778c27128.jpg"
+   }
+  ],
+  "updated": 1796745749
+ },
+ {
+  "id": 840,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "5tr5 ban công\n1PN tách bếp\nFull nội thất\nT12 Nguyên Hồng",
+  "images": [
+   "data/img/hd_fdc10073bec23a3c.jpg",
+   "data/img/hd_3a514ceef3ad6ac0.jpg",
+   "data/img/hd_45b21c69986a2fbe.jpg",
+   "data/img/hd_9444babb3b451f27.jpg",
+   "data/img/hd_39ad708bb7cdc6cd.jpg",
+   "data/img/hd_c1fcdfb243d1ef67.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745695
+ },
+ {
+  "id": 839,
+  "price": 6400000,
+  "price_max": 6400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Trường Toản",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr4 trệt\n1PN tách bếp\nFull nội thất\nVõ Trường Toản",
+  "images": [
+   "data/img/hd_742ccbee5c074a06.jpg",
+   "data/img/hd_44c2789e070b4343.jpg",
+   "data/img/hd_d5568205f6442b2d.jpg",
+   "data/img/hd_0f79a8273e38506f.jpg",
+   "data/img/hd_8740ed7bac2d4050.jpg",
+   "data/img/hd_e69f754ce7d57a57.jpg",
+   "data/img/hd_03ddac15057c5dff.jpg",
+   "data/img/hd_aaf2f5ffe7324a62.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745623
+ },
+ {
+  "id": 838,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 31/12",
+  "available_date": "2026-12-31",
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "8tr ban công\n1PN tách bếp\nFull nội thất\nĐể được 4 xe\nĐiện Biên Phủ\n31/12 trống lầu 1",
+  "images": [
+   "data/img/hd_42e14c670fa6a72f.jpg",
+   "data/img/hd_5aae73361c6b1aa2.jpg",
+   "data/img/hd_7b812c76ccc7bffd.jpg",
+   "data/img/hd_91bfd6ed98628266.jpg",
+   "data/img/hd_99c8ddfb68d93cbd.jpg",
+   "data/img/hd_dea57b3fd25c8e81.jpg",
+   "data/img/hd_29d55ce4ca1c71cc.jpg",
+   "data/img/hd_9849bec7651ed903.jpg",
+   "data/img/e435919cd60cbda9.jpg",
+   "data/img/5ae768ca14721595.jpg",
+   "data/img/d48d15dcb435b808.jpg",
+   "data/img/8bb08dcf4f5e0d02.jpg",
+   "data/img/8ca0dbb224dc78ce.jpg",
+   "data/img/497d5081f6f05aef.jpg",
+   "data/img/59a558fa4839fd6c.jpg",
+   "data/img/eb970fa9a1e1214c.jpg",
+   "data/img/cf25a280e62ceb1f.jpg",
+   "data/img/ac2978f6fcef8d91.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_1c57422872e02b5f.mp4",
+    "poster": "data/vid/v_1c57422872e02b5f.jpg"
+   }
+  ],
+  "updated": 1796745537
+ },
+ {
+  "id": 837,
+  "price": 10500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Ủng Văn Khiêm",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp",
+   "bảo vệ"
+  ],
+  "description": "10tr5 ban công\n1PN tách bếp\nThang máy, bảo vệ\nFull nội thất\nMáy giặt riêng\nỦng Văn Khiêm",
+  "images": [
+   "data/img/hd_9999dd3c4e95690b.jpg",
+   "data/img/hd_05f79e147c091a00.jpg",
+   "data/img/hd_b8dc29eed7423879.jpg",
+   "data/img/hd_ab0e11ff1a0c1b7d.jpg",
+   "data/img/hd_5d3bc9b99bc6af4b.jpg",
+   "data/img/hd_d04325c35f789bb9.jpg",
+   "data/img/hd_eb03f6f84b6d4a16.jpg",
+   "data/img/hd_00845bfca851b834.jpg",
+   "data/img/cd0168e1493ea58d.jpg",
+   "data/img/f40f995504bce2d2.jpg",
+   "data/img/9be98568fe441b32.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745470
+ },
+ {
+  "id": 836,
+  "price": 1000000,
+  "price_max": 1000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "T1tr cửa số\n1PN tách bếp\nThang máy\nFull nội thất\nMáy giặt riêng\nLê Quang Định",
+  "images": [
+   "data/img/hd_60981fc16133987f.jpg",
+   "data/img/hd_8721a22070feb613.jpg",
+   "data/img/hd_84effbf3e8461a59.jpg",
+   "data/img/hd_b19bafe03c6775a8.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_4f3fc8b587efbf07.mp4",
+    "poster": "data/vid/v_4f3fc8b587efbf07.jpg"
+   }
+  ],
+  "updated": 1796745420
+ },
+ {
+  "id": 835,
+  "price": 7300000,
+  "price_max": 7300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Oanh",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "7tr3 ban công\n1PN tách bếp\nFull nội thất\nFree xe\nVõ Oanh",
+  "images": [
+   "data/img/hd_57df53f1c63e6d5b.jpg",
+   "data/img/hd_bc0ad1216715a2d3.jpg",
+   "data/img/hd_3aac376d9c5ab9c9.jpg",
+   "data/img/hd_66caaefed6bfaf52.jpg",
+   "data/img/hd_e734686613c8bf5a.jpg",
+   "data/img/hd_e5efb4d6ff4860a5.jpg",
+   "data/img/hd_229a5ae2c028eb16.jpg"
+  ],
+  "videos": [],
+  "updated": 1796745357
+ },
+ {
+  "id": 834,
+  "price": 10100000,
+  "price_max": 10100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Bội Châu",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "ấy Dự án mới\n10tr1 cửa sổ\n1PN tách bếp\nFull nội thất\nPhan Bội Châu",
+  "images": [
+   "data/img/hd_a75932e53cbd0a01.jpg",
+   "data/img/hd_0a85bdc4e3309e13.jpg",
+   "data/img/hd_33d75910cabd6d3e.jpg",
+   "data/img/hd_64ccc2cc13820dba.jpg",
+   "data/img/hd_f5a96e06e9a42ca7.jpg",
+   "data/img/hd_eb29a3a2eb9018b2.jpg",
+   "data/img/hd_8f21920bf97d71aa.jpg",
+   "data/img/hd_9d2aa31743f35823.jpg",
+   "data/img/3ed0e2b5c1344245.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_30da750027793883.mp4",
+    "poster": "data/vid/v_30da750027793883.jpg"
+   }
+  ],
+  "updated": 1796745266
+ },
+ {
   "id": 832,
   "price": 13800000,
   "price_max": 13800000,
@@ -2013,43 +2380,6 @@
    "data/img/kv_a4f639bad0ce0555.jpg",
    "data/img/kv_9d38415e534e92c9.jpg",
    "data/img/kv_7df357072f77aef5.jpg"
-  ],
-  "videos": [],
-  "updated": 1796726100,
-  "src": "kho"
- },
- {
-  "id": 6387,
-  "price": 7300000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 40.0,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Võ Oanh",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "cửa sổ",
-   "full nội thất",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "bảo vệ",
-   "vân tay"
-  ],
-  "description": "Diện tích 40m2\nTách bếp\nBancol, cửa sổ rộng ánh sáng nắng tự nhiên\nĐiện 4k/Kwh\nNước 100k/người\nDịch vụ 150k\nFull nội thất: Giường + nệm, tủ lạnh, tủ bếp trên dưới, tủ quần áo, máy giặt, máy lạnh, máy tắm nước nóng, rèm, khoá vân tay\nKhu vực sầm uất, cạnh ĐH GTVT, tiện di chuyển Metro, Q2, Q1\nHẻm xe hơi đậu tận cửa\nAn ninh tốt, dân trí cao",
-  "images": [
-   "data/img/kv_732be87f915a110f.jpg",
-   "data/img/kv_66e9b34c20ce4dc0.jpg",
-   "data/img/kv_4f2a6ed5a1aab67d.jpg"
   ],
   "videos": [],
   "updated": 1796726100,
