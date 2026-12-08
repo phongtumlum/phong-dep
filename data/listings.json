@@ -1,5 +1,111 @@
 [
  {
+  "id": 857,
+  "price": 1000000,
+  "price_max": 1000000,
+  "price_deal": null,
+  "area": 300.0,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Ngô Gia Tự",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Địa chỉ: Ngô Gia Tự, Quận 5 (nay thuộc phường An Đông, giáp cạnh Quận 10)\nCách khoảng 100-300 m\nNguyễn Tri Phương\nTrường Đại học Kinh tế TP.HCM (cơ sở Nguyễn Tri Phương)\nT1.000.000\nCách khoảng 500-800 m\nĐại học Y Dược TP.HCM\nBệnh viện Chợ Rẫy\nBệnh viện Đại học Y Dược TP.HCM\nCách khoảng 1-2 km\nChợ An Đông\nNowZone Fashion Mall\nBệnh viện Hùng Vương\nBệnh viện Nguyễn Tri Phương\nGần đại học Y Dược TP.HCM, Đại học Kinh tế (cơ sở Nguyễn Tri Phương), Đại học Sư phạm\nTiện ích: Thang máy, nhà xe lớn, mặt tiền đường thoáng mát\nỆCHÍNH SÁCH SALE\nĐiện 4k/kw\nNước 150k/ người\nDịch vụ 200k/ người\nXe 100k/ chiếc",
+  "images": [
+   "data/img/ac201f6e7ad21c5e.jpg",
+   "data/img/hd_358b7b25d2ccc3cb.jpg",
+   "data/img/hd_09fd5c1399cdc121.jpg",
+   "data/img/hd_8a2cbb6982af0a6b.jpg",
+   "data/img/hd_c5bcf632c98f5915.jpg",
+   "data/img/hd_a8eab9594e33875a.jpg",
+   "data/img/hd_21d9fd15ed1ed228.jpg"
+  ],
+  "videos": [],
+  "updated": 1796748170
+ },
+ {
+  "id": 856,
+  "price": 13000000,
+  "price_max": 13000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 14",
+  "street": "Trân Quang Diệu",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "13.000.000 1Phòng ngủ",
+  "images": [
+   "data/img/10f030f68fd78481.jpg",
+   "data/img/94d00b150d9dc53d.jpg",
+   "data/img/2cd95f0a72deee8b.jpg",
+   "data/img/7bc29452ea53e944.jpg",
+   "data/img/b0a3d71b14407d3f.jpg",
+   "data/img/9bf94f317e014fd5.jpg",
+   "data/img/25f2f042a7f422fa.jpg",
+   "data/img/bff6f7cf78e8280b.jpg",
+   "data/img/10d71996c0e36ece.jpg"
+  ],
+  "videos": [],
+  "updated": 1796747776
+ },
+ {
+  "id": 854,
+  "price": 7500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Bến Thành",
+  "street": "Võ Văn Kiệt - Phường Bến Thành - Quậ",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "Địa chỉ : Võ Văn Kiệt - Phường Bến Thành - Quận 1\nStudio Giặt Riêng Không Bếp 101 : 7,500,000 VND\nStudio 301 : 13,500,000 VND\nStudio Tách Bếp 402 : 9,500,000 VND\nChính sách\nĐiện 4.000/kwh\nNước 150.000/người\nDịch vụ 200.000/phòng\nXe máy : Free 1-2 xe / phòng\nCho nuôi pet (có cam kết)\nCọc 1.5 tháng cho hợp đồng 06 tháng - 12 tháng",
+  "images": [
+   "data/img/3a6a90bba1bf0f9e.jpg",
+   "data/img/f0431b9b1e46f002.jpg",
+   "data/img/1f3595f31a1210cf.jpg",
+   "data/img/ee832041b220473c.jpg",
+   "data/img/6cd3e27f0059aaab.jpg",
+   "data/img/8fc58826b299befe.jpg",
+   "data/img/1c62d745f2dbecbe.jpg",
+   "data/img/698ec32dcea0c636.jpg",
+   "data/img/94c9b9890acee120.jpg"
+  ],
+  "videos": [],
+  "updated": 1796746978
+ },
+ {
   "id": 853,
   "price": 6500000,
   "price_max": 6500000,
@@ -38628,36 +38734,6 @@
   ],
   "videos": [],
   "updated": 1794727260,
-  "src": "kho"
- },
- {
-  "id": 5725,
-  "price": 13000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Trần Quang Diệu",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công"
-  ],
-  "description": "mã 801\nban công",
-  "images": [
-   "data/img/kv_7d1d725a8cc58810.jpg",
-   "data/img/kv_6bd371d1ae35d644.jpg"
-  ],
-  "videos": [],
-  "updated": 1794727200,
   "src": "kho"
  },
  {
