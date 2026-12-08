@@ -420,7 +420,10 @@
   "available_date": null,
   "amenities": [],
   "description": "10tr5 2PN Trần Quang Diệu Q3 gần Q10",
-  "images": [],
+  "images": [
+   "data/img/hd_330f653405540bea.jpg",
+   "data/img/hd_bb538eeb7987c011.jpg"
+  ],
   "videos": [],
   "updated": 1796749676
  },
