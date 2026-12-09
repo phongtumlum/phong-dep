@@ -1,5 +1,330 @@
 [
  {
+  "id": 915,
+  "price": 9600000,
+  "price_max": 9600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Văn Duyệt",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "9tr6 ban công\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nLê Văn Duyệt",
+  "images": [
+   "data/img/hd_5e34d5e2f66a22a4.jpg",
+   "data/img/hd_df665832fff8ee7b.jpg",
+   "data/img/hd_729989a1f9e78431.jpg",
+   "data/img/hd_7c61879860ca38d1.jpg",
+   "data/img/hd_d760cf439eb07607.jpg",
+   "data/img/hd_9af67f2bbf937431.jpg",
+   "data/img/hd_9b3eaea60c7bc97b.jpg",
+   "data/img/hd_a88a76488bb7543c.jpg",
+   "data/img/2fbaba341096708d.jpg",
+   "data/img/7fd71138694c2f33.jpg",
+   "data/img/93dfc5903265a4b5.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830947
+ },
+ {
+  "id": 914,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Tân Cảng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Khánh - Apex Saigon Living\n10tr lầu 1\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nTân Cảng",
+  "images": [
+   "data/img/hd_73fbc43dde9c1d47.jpg",
+   "data/img/hd_25666cf592ad3543.jpg",
+   "data/img/hd_fa08b260265c20a5.jpg",
+   "data/img/hd_f7b4fb3deb418d3a.jpg",
+   "data/img/hd_f767d0a40caa1542.jpg",
+   "data/img/hd_873b5c9aa496b586.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830889
+ },
+ {
+  "id": 913,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Túy",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "9tr5 cửa sổ\n1PN tách bếp\nFull nội thất\nMáy giặt sấy riêng\nBùi Đình Túy",
+  "images": [
+   "data/img/hd_6d736019579b2969.jpg",
+   "data/img/hd_e43b8c23d668636f.jpg",
+   "data/img/hd_7460cee951a15d6d.jpg",
+   "data/img/hd_8ee6f5118cd5f30d.jpg",
+   "data/img/hd_5af0f756776347ea.jpg",
+   "data/img/hd_d5961050fd227956.jpg",
+   "data/img/hd_93a042497a19c609.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830825
+ },
+ {
+  "id": 912,
+  "price": 13000000,
+  "price_max": 17000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Huỳnh Mẫn Đạt",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "15tr ban công\n1/1 trống\n13tr ban công\n7/1 trống\n17tr cửa số\n25/12 trống\n1PN tách bếp\nThang máy\nFull nội thất\nMáy giặt sấy riêng\nHuỳnh Mẫn Đạt",
+  "images": [
+   "data/img/hd_fb8c5c7577831661.jpg",
+   "data/img/hd_2766d563f3877f2d.jpg",
+   "data/img/hd_8575031040b4fdc8.jpg",
+   "data/img/hd_d32208d8a8d4ceb6.jpg",
+   "data/img/hd_a07d837ac26c422c.jpg",
+   "data/img/hd_4932e3cab8da6796.jpg",
+   "data/img/44d270d66cfe667e.jpg",
+   "data/img/hd_77a20c417cef3691.jpg",
+   "data/img/ac1b260941a8374d.jpg",
+   "data/img/98ceb037e29f3138.jpg",
+   "data/img/4589247a84054024.jpg",
+   "data/img/877f9bca00bbb503.jpg",
+   "data/img/6f5039cf329c076d.jpg",
+   "data/img/f2c79c0270dd0128.jpg",
+   "data/img/84e510e21fd7dfe9.jpg",
+   "data/img/4c6a7a23a274e7d4.jpg",
+   "data/img/8e597f9e6e2f6ca2.jpg",
+   "data/img/2b60c50210f00295.jpg",
+   "data/img/a60209203327615d.jpg",
+   "data/img/ef835b3c107c62cb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830710
+ },
+ {
+  "id": 911,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "8tr5\n1PN tách bếp\nFull nội thất\nNơ Trang Long",
+  "images": [],
+  "videos": [
+   {
+    "src": "data/vid/v_a59f6fb613ff08b7.mp4",
+    "poster": "data/vid/v_a59f6fb613ff08b7.jpg"
+   }
+  ],
+  "updated": 1796830694
+ },
+ {
+  "id": 910,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Gia Trí",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "10tr ban công\n1PN tách bếp\nThang máy\nFull nội thất\nMáy giặt riêng\nNguyễn Gia Trí",
+  "images": [
+   "data/img/hd_4183d998a69e6036.jpg",
+   "data/img/hd_5cf2a9c80c27b845.jpg",
+   "data/img/hd_93fc88127f403abf.jpg",
+   "data/img/hd_b35987d3114c68c4.jpg",
+   "data/img/hd_c70922f4af1d4398.jpg",
+   "data/img/hd_7cc2eef954f2bf87.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830631
+ },
+ {
+  "id": 909,
+  "price": 13500000,
+  "price_max": 14500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "13tr5 cửa sổ\n14tr5 cửa sổ\nTách bếp\nThang máy\nFull nội thất\nMáy giặt riêng\nXô Viết Nghệ Tĩnh",
+  "images": [
+   "data/img/hd_89dbd8699ea02e0a.jpg",
+   "data/img/hd_b45d8f5010122ceb.jpg",
+   "data/img/hd_3e3278d74e6c28e6.jpg",
+   "data/img/hd_521eb645978eda7a.jpg",
+   "data/img/a7a15bc73765bb4d.jpg",
+   "data/img/161243956fa3444e.jpg",
+   "data/img/e2c434c2b4d186ed.jpg",
+   "data/img/hd_9d91e9ca1a36399f.jpg",
+   "data/img/84ee05e8b44380e8.jpg",
+   "data/img/66eaacd2c7947efd.jpg",
+   "data/img/0fa4b0f6e8365d9e.jpg",
+   "data/img/1993337d13b09de5.jpg",
+   "data/img/3697199878c3c33a.jpg",
+   "data/img/260dcc782f96ad65.jpg",
+   "data/img/213e429937d55bab.jpg",
+   "data/img/700b0fbb505dd3b9.jpg",
+   "data/img/a063641ff80b52c3.jpg",
+   "data/img/0665fb26ac22fa47.jpg",
+   "data/img/e6d02cf790cb6055.jpg",
+   "data/img/49297832d935f64a.jpg",
+   "data/img/45be11639fffd863.jpg",
+   "data/img/e90b78df7db1417a.jpg",
+   "data/img/18f8f0e57aa0ba0c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830406
+ },
+ {
+  "id": 908,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr cửa số\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nLầu 4 thang bộ\nPhạm Văn Đồng\n1/1 trống",
+  "images": [
+   "data/img/hd_7fdcef2509f485b8.jpg",
+   "data/img/hd_60c9b00abf823c9a.jpg",
+   "data/img/hd_7a6384a2250d9085.jpg",
+   "data/img/hd_04eaf29cc9110430.jpg",
+   "data/img/hd_82b955542140a239.jpg",
+   "data/img/hd_eac9f37b997e42a6.jpg",
+   "data/img/hd_abdd57673295fba9.jpg",
+   "data/img/hd_3ecfb3b540d65565.jpg",
+   "data/img/87e6b2c32a93b753.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_50f9a3af6aaee042.mp4",
+    "poster": "data/vid/v_50f9a3af6aaee042.jpg"
+   }
+  ],
+  "updated": 1796830321
+ },
+ {
   "id": 907,
   "price": 8600000,
   "price_max": 8600000,
