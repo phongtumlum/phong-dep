@@ -1,5 +1,291 @@
 [
  {
+  "id": 934,
+  "price": 6700000,
+  "price_max": 6700000,
+  "price_deal": null,
+  "area": 45.0,
+  "district": "Quận 5",
+  "ward": "Phường 6",
+  "street": null,
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 24/7",
+  "available_date": "2027-07-24",
+  "amenities": [],
+  "description": "Trống lại 1pn mã P06. 45m2. giảm còn 6,7tr. Ở liền đc . Xem 24/7",
+  "images": [
+   "data/img/hd_0fe2bf74463586af.jpg",
+   "data/img/hd_c0f91e8330a902bf.jpg",
+   "data/img/hd_e649cfe24c563845.jpg",
+   "data/img/hd_4695c2baf8022459.jpg",
+   "data/img/hd_913c8f9324b22e59.jpg",
+   "data/img/hd_6c6f3d4fc48ff4fe.jpg",
+   "data/img/hd_52542c817b58dbee.jpg",
+   "data/img/hd_5f95c48d75462beb.jpg",
+   "data/img/78111ee5e445043d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832551
+ },
+ {
+  "id": 933,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 5",
+  "street": "Nguyễn Thị Minh Khai .",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "CẬP NHẬT PHÒNG TRỐNG 09/12/2026\nĐịa chỉ: Nguyễn Thị Minh Khai . Phường 5 . Quận 3\nĐiện: 4k\nNước: 100K/ 1 người\nPhí Dịch Vụ : 200k/ 1 phòng\nCho nuôi pet ( có cam kết )\nP402 ( trống sẵn )\nGiá : 8.000.000",
+  "images": [
+   "data/img/hd_2ef40c33f159fc5b.jpg",
+   "data/img/hd_3f67cb35aaa9a26f.jpg",
+   "data/img/hd_58f66da777986afa.jpg",
+   "data/img/hd_19ecd7c454bf764e.jpg",
+   "data/img/hd_6e72dda391c48fd0.jpg",
+   "data/img/hd_c3247a3e29a7a5a9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832495
+ },
+ {
+  "id": 932,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 5",
+  "street": "Nguyễn Đình Chiểu",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "101 - NĐC TẠI NGUYỄN ĐÌNH CHIỂU, P.5, Q.3 (THANG BỘ)\nĐIỆN: 4000/1KW\nNƯỚC: BẠN\nPD.VỤ: PHÒNG\nGiá 7tr5",
+  "images": [
+   "data/img/hd_43c5f2fd8e3d4a8c.jpg",
+   "data/img/hd_362534655eb138f4.jpg",
+   "data/img/hd_6aaa1462ee4dc936.jpg",
+   "data/img/hd_96701412ff83884b.jpg",
+   "data/img/hd_f67acf72fe734ef2.jpg",
+   "data/img/hd_e25de24603f8a1bb.jpg",
+   "data/img/hd_45661109a5c504af.jpg",
+   "data/img/hd_088228b74d8e9eec.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832421
+ },
+ {
+  "id": 931,
+  "price": 7900000,
+  "price_max": 7900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Đakao",
+  "street": "Mtl",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Tin nhắn chưa đọc\n401 - MTL tại 95A MAI THỊ LỰU, P.ĐAKAO, Q.1 (THANG MÁY)\nĐiện: 4k\nNước: bạn\np.dịch vụ: phòng (tối đa 2 bạn)\n7tr9",
+  "images": [
+   "data/img/hd_338b48a84ba468f1.jpg",
+   "data/img/hd_7c1d862abd786455.jpg",
+   "data/img/hd_bb3943289ba8a18b.jpg",
+   "data/img/hd_c8e4c1b177e5502c.jpg",
+   "data/img/hd_247c62d959fd415d.jpg",
+   "data/img/hd_5f52363ceb9c78ee.jpg",
+   "data/img/hd_027860fed9cdf129.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832357
+ },
+ {
+  "id": 930,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": 32.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "TT6A Tam Đảo Cư Xá Bắc Hải Quận 10 Phòng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ"
+  ],
+  "description": "Trống sẵn phòng 32m2 cửa sổ, ban công rộng thoáng\nĐịa chỉ: TT6A Tam Đảo cư xá Bắc Hải Quận 10 phòng 201 (lầu 2 phòng phía trước)\nphòng 2 người tối đa 2 xe\nđiện 4k\nnước 150k/ng\nphí dịch vụ 150k\nhợp đồng thuê 12 tháng\ncọc 1.5 tháng\nkhông nhận xe điện và vật nuôi\nGiá 7.5tr",
+  "images": [
+   "data/img/hd_9f857de0aeb451f4.jpg",
+   "data/img/hd_6b1e8ff862af958e.jpg",
+   "data/img/hd_1944108fd25c5889.jpg",
+   "data/img/hd_84808cf8551a9d1c.jpg",
+   "data/img/hd_cb25d4eb02ef24b3.jpg",
+   "data/img/hd_1be17c5b09042f16.jpg",
+   "data/img/hd_54ca2be065665349.jpg",
+   "data/img/hd_9f8062bd80831a89.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832283
+ },
+ {
+  "id": 929,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Nguyễn Đình Chiều",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Gửi ace sale\nNhà: Nguyễn Đình Chiều, Q3 cũ, TpHCM\nTrống PHÒNG P301: 1pn, tách bếp, Ban Công, Full nội thất, _ Giá 6.5tr_ Trống sẵn\nĐiện 4k\nNước 100k/người\nPhí dv 200k/1phòng\nXe 100k/xe, miễn phí 1 xe,\nCọc 1th\nCảm ơn các bạn @AII",
+  "images": [
+   "data/img/hd_0db5d7196bc9bc9a.jpg",
+   "data/img/hd_652371a17b2d0b63.jpg",
+   "data/img/hd_95bc7dd76f68a63b.jpg",
+   "data/img/hd_10e70ee2c2f8792c.jpg",
+   "data/img/hd_7b82915f738e522a.jpg",
+   "data/img/hd_4c434a5254816ece.jpg",
+   "data/img/bb5a27c83893036e.jpg",
+   "data/img/829a38c5aecea269.jpg",
+   "data/img/a2f058207e0a598a.jpg",
+   "data/img/113a6ab1bc9b1148.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832209
+ },
+ {
+  "id": 928,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 7",
+  "street": "Bành Văn Trân",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Bành Văn Trân, P07, Tân Bình\n1PN giá 7.5 triệu, thang máy lầu 2\nTình trạng: TRỐNG SĂN (ĐANG BẢO TRÌ)",
+  "images": [
+   "data/img/hd_9baba865d4139307.jpg",
+   "data/img/hd_5bd9a3232d895a1a.jpg",
+   "data/img/hd_a7214f1c54fc8798.jpg",
+   "data/img/hd_3edbcb759a34cf79.jpg",
+   "data/img/hd_3f56a33cbd11a7cd.jpg",
+   "data/img/hd_a83cb34b8568a20c.jpg",
+   "data/img/hd_35440fb3a1627e69.jpg",
+   "data/img/hd_55a82b8047a3408a.jpg",
+   "data/img/4e9f728fae12f904.jpg",
+   "data/img/fb3be6fdd3f0dcbd.jpg",
+   "data/img/a66d346a548a1d0a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_1c16e9e6194c8ba7.mp4"
+   }
+  ],
+  "updated": 1796832125
+ },
+ {
+  "id": 927,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": null,
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "đào duy anh Phú nhuận trống studio cửa số trời giá 6tr5\nDién 4.000d\nNước 100k/ng\nPhí dv 200k/p\nCọc 1-1.5tháng\nThưởng nóng 500-†1tr",
+  "images": [
+   "data/img/hd_d04663ea29ec5f6b.jpg",
+   "data/img/hd_9074b681da0a3aab.jpg",
+   "data/img/hd_0ae5e08402f78ab9.jpg",
+   "data/img/hd_d11764244b435879.jpg",
+   "data/img/hd_43c672de5a6e4276.jpg",
+   "data/img/hd_350030b263a6730d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832069
+ },
+ {
   "id": 925,
   "price": 6200000,
   "price_max": 6200000,
@@ -51479,37 +51765,6 @@
   "src": "kho"
  },
  {
-  "id": 5696,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": "Phường Bàn Cờ",
-  "street": "Nguyễn Đình Chiểu",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [
-   "ban công"
-  ],
-  "description": "Trống sẵn\nBan công\nLầu 1 Mã 101\nĐiện 3k5/kW\nNước 100k/ng\nDv 150k\nGiặt 50k/ng\nFree 2 xe",
-  "images": [
-   "data/img/kv_70936ef09bbd8b83.jpg",
-   "data/img/kv_c9f1a828fb263f62.jpg",
-   "data/img/kv_44284a799daf0913.jpg"
-  ],
-  "videos": [],
-  "updated": 1793509740,
-  "src": "kho"
- },
- {
   "id": 6172,
   "price": 7900000,
   "price_max": null,
@@ -56573,39 +56828,6 @@
   "src": "kho"
  },
  {
-  "id": 5201,
-  "price": 7500000,
-  "price_max": 11000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Bành Văn Trân",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": "Trống 1/12",
-  "available_date": "2026-12-01",
-  "amenities": [
-   "full nội thất",
-   "bảo vệ"
-  ],
-  "description": "Thang máy\nCamera an ninh\nRa vào tự do\nFull nội thất\nĐiện 4k/kwh\nNước 100k/người\nPhí dịch vụ 100k/phòng\nXe 150k/chiếc (có bảo vệ 24/24)\nKhách nhượng phòng, trống 1/12, hỗ trợ xem phòng từ 8h-17h hoặc sau 19h\nKhách có thể dọn sớm 1/11",
-  "images": [
-   "data/img/kv_69e03d5f23541ac3.jpg",
-   "data/img/kv_857b6a998186c99c.jpg",
-   "data/img/kv_420ac4ac080c6f3f.jpg"
-  ],
-  "videos": [],
-  "updated": 1793342820,
-  "src": "kho"
- },
- {
   "id": 5985,
   "price": 6500000,
   "price_max": 10000000,
@@ -61062,37 +61284,6 @@
   "src": "kho"
  },
  {
-  "id": 5195,
-  "price": 7700000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Bành Văn Trân",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công"
-  ],
-  "description": "Ban công\nThang máy\nĐiện 4k\nNước 150k\nXe 150k\nDịch vụ 150k\nNhận ngắn hạn",
-  "images": [
-   "data/img/kv_973404317563b758.jpg",
-   "data/img/kv_868b761eadfa8b65.jpg",
-   "data/img/kv_96bb7c7439e771d6.jpg"
-  ],
-  "videos": [],
-  "updated": 1792601100,
-  "src": "kho"
- },
- {
   "id": 6233,
   "price": 7200000,
   "price_max": null,
@@ -62199,41 +62390,6 @@
   ],
   "videos": [],
   "updated": 1792417200,
-  "src": "kho"
- },
- {
-  "id": 6318,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Nguyễn Đình Chiểu",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "nuôi thú cưng"
-  ],
-  "description": "Điện 4K5\nNc 150k/người\nNỘI THẤT: giường nệm, gối, máy lạnh, máy nc nóng, kệ bếp, tủ lạnh 90L\nCọc 1 tháng\nHợp đồng 6th-12th\nCho nuôi pet cam kết vệ sinh",
-  "images": [
-   "data/img/kv_be24f92405f3f59b.jpg",
-   "data/img/kv_d7c86afb5c3c164b.jpg",
-   "data/img/kv_989a1056386ff445.jpg"
-  ],
-  "videos": [],
-  "updated": 1792417080,
   "src": "kho"
  },
  {
