@@ -1,5 +1,309 @@
 [
  {
+  "id": 950,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Định Bộ Lĩnh",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Định Bộ Lĩnh Bình Thạnh\nKhách cãi nhau với người iu bỏ cọc trống lại P102 dạng 1PN bancol giá 7tr5\nCọc 1-1.5tháng\nThưởng nóng †triệu",
+  "images": [
+   "data/img/hd_f216c2dd4e1e5352.jpg",
+   "data/img/hd_de6944203bd6dbb6.jpg",
+   "data/img/hd_dbbb4c9993e71660.jpg",
+   "data/img/hd_3b665814694903fe.jpg",
+   "data/img/hd_5b3e55be0b69c341.jpg",
+   "data/img/hd_9dee5c0379c95a34.jpg",
+   "data/img/hd_fba9f401f3bf9b55.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_454a100b64bbde8e.mp4",
+    "poster": "data/vid/v_454a100b64bbde8e.jpg"
+   }
+  ],
+  "updated": 1796833860
+ },
+ {
+  "id": 949,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Ni",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "bếp"
+  ],
+  "description": "P201 ban công, tách bếp. Ni sư hùynh liên quận tân Bình , 5tr5, nhận 1 xe.",
+  "images": [
+   "data/img/hd_2a5f9829fb53632b.jpg",
+   "data/img/hd_e1a4b59d43152907.jpg",
+   "data/img/hd_d96ffbcd58634243.jpg",
+   "data/img/hd_09ef4d9e46b98cba.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_91ab0a61d261aa20.mp4",
+    "poster": "data/vid/v_91ab0a61d261aa20.jpg"
+   }
+  ],
+  "updated": 1796833807
+ },
+ {
+  "id": 948,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công"
+  ],
+  "description": "p101 ban công, máy giặt riêng 5tr5, trống sẵn tại lạc long quân Quận Tân Bình Giáp q10. Ace kéo khách\nquận 10 là quá rẻ luôn",
+  "images": [
+   "data/img/hd_013dcb290ce31d74.jpg",
+   "data/img/hd_0c7be6cbbcc7e51f.jpg",
+   "data/img/hd_f3988021d7081114.jpg",
+   "data/img/hd_526252d35de12872.jpg",
+   "data/img/hd_f66e33c01720391f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833761
+ },
+ {
+  "id": 947,
+  "price": 8200000,
+  "price_max": 8200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 82",
+  "ward": null,
+  "street": "Bạch Đẳng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "máy lạnh",
+   "vân tay"
+  ],
+  "description": "Q82 Bạch Đẳng - Bình Thạnh (Nhận khách nước ngoài, lẻ tháng)\nTrống sẵn\nP101 Lầu 1: 8tr2\nĐiện: 4000/kWh\nNước: 150k/ng\nđồ Dịch vụ: 150k/ng\nKhoá cửa vân tay, 2 máy lạnh, máy giặt riêng,máy sấy chung, thang bộ\nThời gian trống: Trống sẵn",
+  "images": [
+   "data/img/hd_e0b6a6013f10f73e.jpg",
+   "data/img/hd_1e8a6848d528eacb.jpg",
+   "data/img/hd_e71f7b37ba83cf3c.jpg",
+   "data/img/hd_0a7b3d49621bfac5.jpg",
+   "data/img/hd_6806f1e94f4d0168.jpg",
+   "data/img/hd_1d3fda096b48ba35.jpg",
+   "data/img/hd_3396fdb4065c6eec.jpg",
+   "data/img/hd_5840a95f8690e59a.jpg",
+   "data/img/d3e8dfe745ce124d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833685
+ },
+ {
+  "id": 946,
+  "price": 7400000,
+  "price_max": 7400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Bàu Cát",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "Trống Căn Hộ Bàu Cát 9, Tân Bình\nStudio Full NT Cao Cấp, Ban Công Lớn View, Có Máy Giặt Riêng x\nGiảm Còn 7.400.000\n( Full Nội Thất, Cửa phòng mật khẩu vân tay, nước nóng lạnh NImt, bàn trang điểm gương led, máy chiếu phim,\nSofa có bàn ghế, tách bếp, tủ quần áo, Tủ lạnh, phòng rộng chill, Ban Công Lớn ...vv )\nTiện Ích: Bãi Xe Rộng, Có máy giặt, máy sấy, Free xe, Trước nhà có chỗ để hàng shoppe.... $\nKế Rạp Chiếu Phim Galaxy Cinema Tân Bình, khu ăn uống cafe giới trẻ, dối diện View Sân Pickleball, Gần chợ,\ntrường học các cấp, di chuyền thuận tiện sang các quận, Sân bay...vv",
+  "images": [
+   "data/img/hd_bd0c8a2d00e8fc85.jpg",
+   "data/img/hd_b54dd2d6beebe9e9.jpg",
+   "data/img/hd_47534aababf8e8aa.jpg",
+   "data/img/hd_39825e5c142bd0fe.jpg",
+   "data/img/hd_0dec027a80de1412.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833634
+ },
+ {
+  "id": 944,
+  "price": 13000000,
+  "price_max": 13000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 19",
+  "street": "Trống",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 27/12",
+  "available_date": "2026-12-27",
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Trống (hẹn trước khi xem)\n42 Nguyễn Ngọc Phương, P.19, Q.Bình Thạnh\n102: 13.000.000\n1 phòng ngủ có ban công\n(Máy giặt sấy riêng, ban công)\nChính sách\nĐiện: 4200/kWh\nNước: 150k/ng\nđề Dịch vụ: 200k/tháng\nXe : free 2 xe, đề hầm\nDịch vụ vệ sinh phòng, thay ga 1 lần/tuần\nCó nhận khách nước ngoài",
+  "images": [
+   "data/img/hd_ffee59188b68a620.jpg",
+   "data/img/hd_a50466336b7d0e08.jpg",
+   "data/img/hd_dce441db0d043206.jpg",
+   "data/img/hd_e82d5577f2257450.jpg",
+   "data/img/hd_8df98a5ab9f9bfd3.jpg",
+   "data/img/hd_a10edb03a955eba6.jpg",
+   "data/img/hd_fe8bf05048301e54.jpg",
+   "data/img/hd_95f53b741e6ba235.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833560
+ },
+ {
+  "id": 943,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Lê Quang Định",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "LÊ QUANG ĐỊNH QUẬN BÌNH THẠNH\nGiá 7.5 triệu\nPhòng 204 + 104 ( cửa sổ trời)\nLầu 2 +1 Thang Máy: 13/12 và 9/12\nMáy giặt Riêng, Sân phơi Full nội thất\nMiễn phí xe, hẻm xe hơi\nCó nhận khách ngắn hạn",
+  "images": [
+   "data/img/hd_3a8258e1c54cfb53.jpg",
+   "data/img/hd_b878ac327a330d7f.jpg",
+   "data/img/hd_b07c1e661ba0abb6.jpg",
+   "data/img/hd_da5aba1beb878b7f.jpg",
+   "data/img/hd_216bcef01822656e.jpg",
+   "data/img/hd_e253b05a91bd7093.jpg",
+   "data/img/hd_fcedf5751129b07e.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_58ecc652276ff968.mp4",
+    "poster": "data/vid/v_58ecc652276ff968.jpg"
+   }
+  ],
+  "updated": 1796833478
+ },
+ {
+  "id": 942,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 26",
+  "street": "Số 8",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "bếp",
+   "giờ giấc tự do"
+  ],
+  "description": "1 PHÒNG NGỦ TÁCH BẾP MỚI CẢI TẠO\nGiảm còn 7tr5 đến 15/12\nsMã phòng : P10I ( lầu 1 thang bộ )\nFull Nội Thất như hình\nsKhông giới hạn số người ở\nGiờ giấc tự do - Hẻm lớn xe hơi\nFree 2 xe\nÍ~ Điện 4k , Nước 100k, PDV 200k\nCHỐT ĐÚNG GIÁ THƯỞNG NÓNG 1.000k\nĐịa chỉ : Số 8,đường Chu Văn An,P.26, BÌNH THẠNH",
+  "images": [
+   "data/img/hd_e8c6c04bf5d71ed2.jpg",
+   "data/img/hd_35cf299104107697.jpg",
+   "data/img/hd_db0dc599805c2585.jpg",
+   "data/img/hd_0097de4dbf4f8e75.jpg",
+   "data/img/hd_44919d9346050c87.jpg",
+   "data/img/hd_f997bc077c90c65f.jpg",
+   "data/img/hd_9ed04eeb83f656c7.jpg",
+   "data/img/hd_4524d500eb7bab1c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833406
+ },
+ {
   "id": 940,
   "price": 14500000,
   "price_max": 14500000,
@@ -35364,40 +35668,6 @@
   ],
   "videos": [],
   "updated": 1795422360,
-  "src": "kho"
- },
- {
-  "id": 5280,
-  "price": 7500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Đinh Bộ Lĩnh",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công",
-   "full nội thất",
-   "bếp",
-   "bảo vệ"
-  ],
-  "description": "1 PN tách bếp, ban công rộng\nFull nội thất mới\nNhà xe rộng rãi, hẻm an ninh, PCCC đầy đủ\nĐiện 4k, nước 100k, DV 200k\nCọc 1-1,5 tháng",
-  "images": [
-   "data/img/kv_5f9eaf4a5f3aab34.jpg",
-   "data/img/kv_b2f788e3132f762f.jpg",
-   "data/img/kv_da52420a81ad0b55.jpg"
-  ],
-  "videos": [],
-  "updated": 1795422240,
   "src": "kho"
  },
  {
