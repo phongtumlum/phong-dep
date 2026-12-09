@@ -1,5 +1,57 @@
 [
  {
+  "id": 969,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": "nhà nguyên căn",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Titr fix manh\n2PN riêng biệt\nThang máy\nFull nội thất\nBạch Đằng Bình Thạnh\nTin nhắn chưa đọc\n9tr nguyên căn\n1 trệt 1 lầu\n2PN 2WC\nĐịnh Bộ Lĩnh Bình Thạnh\n1/1ở\nÊ P201— Nguyễn Cửu\nVân®",
+  "images": [
+   "data/img/hd_c055c1ff4bf6c7b4.jpg",
+   "data/img/hd_bbe7c5da171de8de.jpg",
+   "data/img/hd_690505b43ac9eff3.jpg",
+   "data/img/hd_9464656fcbe8768e.jpg",
+   "data/img/hd_c8b6b8ac9f93006d.jpg",
+   "data/img/hd_00a8fa541f6f3231.jpg",
+   "data/img/hd_32aacae704fef309.jpg",
+   "data/img/hd_4f9f1df992b76bda.jpg",
+   "data/img/9b6b910bc0c560b3.jpg",
+   "data/img/f8d7ff80b3a4d080.jpg",
+   "data/img/aaa98877e5ea9906.jpg",
+   "data/img/0a5bede09eb90256.jpg",
+   "data/img/ab917470d0bf5aba.jpg",
+   "data/img/e95a6b2010b9a507.jpg",
+   "data/img/ebe702a13aaf7a47.jpg",
+   "data/img/d5ea65649f640bd9.jpg",
+   "data/img/f058c861ef6333c3.jpg",
+   "data/img/7dd577bfe595ef37.jpg",
+   "data/img/29ced749e6be4476.jpg",
+   "data/img/9545c457abee3835.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_02e898534a9017f2.mp4",
+    "poster": "data/vid/v_02e898534a9017f2.jpg"
+   }
+  ],
+  "updated": 1796858970
+ },
+ {
   "id": 966,
   "price": 4800000,
   "price_max": 4800000,
