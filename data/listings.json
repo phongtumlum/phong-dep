@@ -1,5 +1,212 @@
 [
  {
+  "id": 901,
+  "price": 4600000,
+  "price_max": 4600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Phan Văn Trị\nPhòng lầu 3 giá 4tr6",
+  "images": [
+   "data/img/hd_afbe77a0768ceb62.jpg",
+   "data/img/hd_3d63bb395f56a9e8.jpg",
+   "data/img/hd_83048dfedfc60268.jpg",
+   "data/img/hd_4627b1c1ca1bd9aa.jpg",
+   "data/img/hd_d74a33522fac53ae.jpg",
+   "data/img/hd_cfea7a3934d3a328.jpg",
+   "data/img/hd_6f38f53babb7e9d9.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_08b39b24de9596c3.mp4",
+    "poster": "data/vid/v_08b39b24de9596c3.jpg"
+   }
+  ],
+  "updated": 1796829493
+ },
+ {
+  "id": 900,
+  "price": 5400000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Xí",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "5tr4 5tr5\nThang máy, hầm xe\nFull nội thất\nNguyễn Xí\n5tr4 cửa số\nFull nội thất\nFree xe",
+  "images": [
+   "data/img/hd_db8955cbf5b6faac.jpg",
+   "data/img/hd_c94dc21ef61f96ba.jpg",
+   "data/img/hd_69f5c4cb1da3b004.jpg",
+   "data/img/hd_84663af8f9ccb428.jpg",
+   "data/img/hd_b84f01961ee8a533.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829447
+ },
+ {
+  "id": 899,
+  "price": 4800000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Lợi",
+  "street": "Nguyễn Xí",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "chỗ để xe"
+  ],
+  "description": "Mã 202 trống sẵn 4tr8\n3: Nguyễn Xí , Phường bình lợi trung , Bình Thạnh\nĐiện: 4.000/Kwh\nNước 100.000/ Người\nDịch Vụ: 200.000/ phòng\n[Có thang máy- giặt , sấy chung\nXe 100k 1 chiếc\nNội thất đầy đủ, máy lạnh , tủ lạnh\nnước nóng năng lượng mặt trời.\n5tr trệt\nThang máy, hầm xe\nFull nội thất",
+  "images": [
+   "data/img/hd_466c5a6b957f2041.jpg",
+   "data/img/hd_47ecabf320d69bb7.jpg",
+   "data/img/hd_95bc9cad311a6220.jpg",
+   "data/img/hd_d08a2b5200662763.jpg",
+   "data/img/hd_9157e07725e7aece.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829396
+ },
+ {
+  "id": 898,
+  "price": 3800000,
+  "price_max": 3800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "vân tay"
+  ],
+  "description": "Nơ Trang Long, P Gia Định\nPhòng 301 lầu 3\nTrống sẵn\nHợp đồng 1 năm giá 3tr8,\nRa vào khóa vân tay , giờ giấc tự do, không chung chủ\nnội thất cơ bản(tủ đồ, nệm, máy lạnh, kệ bếp, tủ bếp)\nIlaiên 4K/kwh\nnước 100/1ng\nIliphí dv 150/1ng",
+  "images": [
+   "data/img/hd_5e1f613e69bcaf8a.jpg",
+   "data/img/hd_283c7f26a0ce2e3e.jpg",
+   "data/img/hd_128ce050a4d1de35.jpg",
+   "data/img/hd_f4535d6f00dd43fa.jpg",
+   "data/img/hd_bbd112817fd212dd.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829350
+ },
+ {
+  "id": 897,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thuy Trăm",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Đặng Thuy Trăm Bình Thạnh\n5tr quá đẹp",
+  "images": [
+   "data/img/hd_03c04ada348f9daf.jpg",
+   "data/img/hd_8f61e5764e6c9c1b.jpg",
+   "data/img/hd_4714fa9e1d6122b3.jpg",
+   "data/img/hd_19f454026c13e7fc.jpg",
+   "data/img/68fca4c5eb65e8c3.jpg",
+   "data/img/cb8dc0c50a91383a.jpg",
+   "data/img/edda1c13fcf11ae2.jpg",
+   "data/img/6cf08b57ed529799.jpg",
+   "data/img/f9a092155eb1f048.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829279
+ },
+ {
+  "id": 896,
+  "price": 4500000,
+  "price_max": 4500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "chỗ để xe"
+  ],
+  "description": "4tr5\nFull nội thất\nFree xe\nBình Lợi\n4tr5\nThang máy, hầm xe\nFull nội thất",
+  "images": [
+   "data/img/hd_73773115eb59c756.jpg",
+   "data/img/hd_bbc38e9998f0bff8.jpg",
+   "data/img/hd_e26aae8e125c65b3.jpg",
+   "data/img/hd_dc047ff0b0303cff.jpg",
+   "data/img/hd_24f9fa9889d28faa.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829233
+ },
+ {
   "id": 894,
   "price": 5200000,
   "price_max": 6000000,
