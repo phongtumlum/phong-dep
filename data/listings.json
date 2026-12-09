@@ -1,5 +1,83 @@
 [
  {
+  "id": 965,
+  "price": 4700000,
+  "price_max": 4700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 5",
+  "street": null,
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "gác",
+   "full nội thất"
+  ],
+  "description": "Trống sẵn P05 - Duplex full nội thất + máy giặt chung - Lầu 1\nbùi đình tuý\nGiá: 4tr7 cọc 1 tháng\nĐiện: 3k8, nước: 100k, dvu: 150k",
+  "images": [
+   "data/img/hd_fdc2d400b6200764.jpg",
+   "data/img/hd_ef04a6f82d647543.jpg",
+   "data/img/df207d52477d642f.jpg",
+   "data/img/6f355a913a94ddb8.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_46dbade9da9def6d.mp4",
+    "poster": "data/vid/v_46dbade9da9def6d.jpg"
+   }
+  ],
+  "updated": 1796858458
+ },
+ {
+  "id": 963,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "chỗ để xe"
+  ],
+  "description": "Nơ Trang Long Bình Thạnh\n6tr duplex ban công\nThang máy hầm xe",
+  "images": [
+   "data/img/hd_7f38e43de32383a3.jpg",
+   "data/img/hd_9e9a3cd25d3497b0.jpg",
+   "data/img/hd_bf5b7332c2a0f163.jpg",
+   "data/img/hd_73fcade463856aa6.jpg",
+   "data/img/hd_2efa8e576b7ddfd9.jpg",
+   "data/img/hd_4e4ca215048d1166.jpg",
+   "data/img/hd_780da3551255f3e6.jpg",
+   "data/img/hd_fd626a759d38d2d0.jpg",
+   "data/img/aefd84c45221e6f9.jpg",
+   "data/img/2f10a3eb3403b576.jpg",
+   "data/img/23ded9396788f2fb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796858395
+ },
+ {
   "id": 961,
   "price": 6000000,
   "price_max": 6800000,
@@ -39437,36 +39515,6 @@
    "data/img/kv_db008db8c5ca7206.jpg",
    "data/img/kv_ffec4e21f536e899.jpg",
    "data/img/kv_9bc6055edad3de09.jpg"
-  ],
-  "videos": [],
-  "updated": 1795145580,
-  "src": "kho"
- },
- {
-  "id": 5447,
-  "price": 6000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nơ Trang Long",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Mã 101 lầu 2\nĐiện 4k\nNước 100k/ng\nPhí dịch vụ 200k/phòng\nXe free 2xe",
-  "images": [
-   "data/img/kv_7d847f56fa15738b.jpg",
-   "data/img/kv_3a10015c702d3e7f.jpg",
-   "data/img/kv_c055a940ce5eb77f.jpg"
   ],
   "videos": [],
   "updated": 1795145580,
