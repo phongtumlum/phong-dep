@@ -1,5 +1,209 @@
 [
  {
+  "id": 907,
+  "price": 8600000,
+  "price_max": 8600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "8tr6 cửa số\n2PN riêng biệt\nFull nội thất\nNguyễn Văn Đậu\n19:00 x",
+  "images": [
+   "data/img/0fe4da94db8b71b3.jpg",
+   "data/img/hd_d08ecaf23fd7bb83.jpg",
+   "data/img/hd_912b3e3ca86366d9.jpg",
+   "data/img/hd_c7597baa67c0f701.jpg",
+   "data/img/hd_9925418330bd39d8.jpg",
+   "data/img/hd_011feb9e0b5b1a41.jpg",
+   "data/img/hd_e63e36edfeac5361.jpg"
+  ],
+  "videos": [],
+  "updated": 1796830051
+ },
+ {
+  "id": 906,
+  "price": 12000000,
+  "price_max": 12500000,
+  "price_deal": null,
+  "area": 50.0,
+  "district": "Bình Thạnh",
+  "ward": "Phường 24",
+  "street": null,
+  "type": "nhà nguyên căn",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "bếp"
+  ],
+  "description": "20 phan bội châu bình thạnh\nDự án mới đang hoàn thiện\nMáy giặt riêng\n2PN 50m2 12tr5\nNhà nguyên căn, gần Hành Xanh. ĐH Hutech. Hẻm rộng 3m. Phù hợp ở gđ, nhóm bạn. KD Online\nĐC: Bạch Đằng. P.24. Bình Thạnh\nDT: 4,2mx15m. 1 trệt. 1 lầu, sân xe, bancol\n2PN.2WC. P.Khách, bếp,...\nÑGiá:12tr / tháng",
+  "images": [
+   "data/img/hd_425dbac052b63d53.jpg",
+   "data/img/hd_5943236a9b5186d2.jpg",
+   "data/img/hd_0ece9ebde2093c40.jpg",
+   "data/img/hd_03f7111395b3bc1b.jpg",
+   "data/img/hd_444e87cf4ed5613a.jpg",
+   "data/img/hd_c2acf92573c0bc52.jpg",
+   "data/img/hd_b8bdb98be5b14a04.jpg",
+   "data/img/hd_a6f41e15aa9f7931.jpg",
+   "data/img/1755c27b38a557ec.jpg",
+   "data/img/04feb12f2ce58fa9.jpg",
+   "data/img/44699ee2378357a8.jpg",
+   "data/img/f6cffac477a4f893.jpg",
+   "data/img/0dc27595470859fe.jpg",
+   "data/img/669e237f99b83786.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829977
+ },
+ {
+  "id": 905,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": 7700000,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Lợi",
+  "street": "Nguyễn Văn Đậu",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Nguyễn Văn Đậu, P. Bình Lợi Trung\nMã 101A / Tầng 1: ĐANG TRỐNG phòng 2pn, cửa sổ\nIea )*“( 8tr5 giảm cho khách chốt trước 13/12 còn 7tr7 3$\nTin nhắn chưa đọc\nan6Gnn6ön 6n n69nn6nH02a",
+  "images": [
+   "data/img/hd_f9191c403dbf9871.jpg",
+   "data/img/hd_fe92742d580f87f1.jpg",
+   "data/img/hd_54c01cfec95b5033.jpg",
+   "data/img/hd_93734c8b165c0db6.jpg",
+   "data/img/hd_e0094e9feb96e2af.jpg",
+   "data/img/hd_9845dc1e89545263.jpg",
+   "data/img/hd_da3badf02ac55b68.jpg",
+   "data/img/hd_af37d541f235d9b1.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829905
+ },
+ {
+  "id": 904,
+  "price": 9500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 22",
+  "street": "Nguyễn Hữu Cảnh",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Hữu Cảnh. P22 Bình Thạnh.\n2PN 9tr5\n1/16 dc\nĐiện 4k\nNước và dv 200k/ người\n100k/ xe",
+  "images": [
+   "data/img/hd_f9b9c71f23bf6647.jpg",
+   "data/img/hd_6398aa1cee4b405c.jpg",
+   "data/img/hd_6947518572c58b33.jpg",
+   "data/img/hd_02a7a536a7f609aa.jpg",
+   "data/img/hd_d8195e25fd43087f.jpg",
+   "data/img/hd_0a5982981e053999.jpg",
+   "data/img/hd_f19ee759899101f9.jpg",
+   "data/img/hd_713a856ef2dc32fb.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_42924d857a489058.mp4",
+    "poster": "data/vid/v_42924d857a489058.jpg"
+   }
+  ],
+  "updated": 1796829819
+ },
+ {
+  "id": 903,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "62 quốc lộ 13 bình thạnh\n2pn 9tr\nThang máy",
+  "images": [
+   "data/img/hd_1e717cd335078dc5.jpg",
+   "data/img/hd_5785f96594ede034.jpg",
+   "data/img/hd_0aabb44e8c861187.jpg",
+   "data/img/78fd2ba1dbc82c18.jpg",
+   "data/img/hd_d183ec58620d2bb9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796829739
+ },
+ {
+  "id": 902,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Tuý",
+  "type": null,
+  "layout": "2PN / 3PN",
+  "layouts": [
+   "2PN",
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Địa chỉ Bùi Đình Tuý Bình Thạnh\nPhòng trống: 6tr5\nNguyên lầu 1 - 2 phòng đối diện\nĐiện 4.000/ kwh\nNước 100k/ người\nDịch vụ 150k/phòng",
+  "images": [],
+  "videos": [],
+  "updated": 1796829738
+ },
+ {
   "id": 901,
   "price": 4600000,
   "price_max": 4600000,
@@ -46771,38 +46975,6 @@
   "src": "kho"
  },
  {
-  "id": 5217,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Đình Tuý",
-  "type": "duplex/gác",
-  "layout": "Gác (duplex)",
-  "layouts": [
-   "Gác (duplex)"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "cửa sổ",
-   "full nội thất"
-  ],
-  "description": "Full nội thất\nỞ được 2-3 người\nđiện 3.8k/1KW\nNước người\ndịch vụ 220k/1p\nnhà có nước năng lượng mặt trời\ncửa sổ trời lớn",
-  "images": [
-   "data/img/kv_15e53fbafd8ee25e.jpg",
-   "data/img/kv_695d23d4ea6b2d33.jpg",
-   "data/img/kv_d82210280ef96e74.jpg"
-  ],
-  "videos": [],
-  "updated": 1793966280,
-  "src": "kho"
- },
- {
   "id": 5472,
   "price": 6600000,
   "price_max": 7500000,
@@ -52294,36 +52466,6 @@
   "src": "kho"
  },
  {
-  "id": 5220,
-  "price": 6500000,
-  "price_max": 7000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Đình Tuý",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 1/11",
-  "available_date": "2026-11-01",
-  "amenities": [],
-  "description": "Ngày 1/11 trống phòng 208\nĐầu tháng 11 trống phòng 201\nDịch vụ bao gồm: nước 100k/ng, dịch vụ 130k/phòng, xe 150k/xe, điện 4k\nCọc 1.5 tháng",
-  "images": [
-   "data/img/kv_533cba6c06072fe8.jpg",
-   "data/img/kv_eee6d722d61e0647.jpg",
-   "data/img/kv_d673524ec67866fa.jpg"
-  ],
-  "videos": [],
-  "updated": 1793428500,
-  "src": "kho"
- },
- {
   "id": 5484,
   "price": 5000000,
   "price_max": 5200000,
@@ -56406,37 +56548,6 @@
   "src": "kho"
  },
  {
-  "id": 5421,
-  "price": 8300000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Văn Đậu",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống sẵn",
-  "available_date": null,
-  "amenities": [
-   "ban công"
-  ],
-  "description": "Đang trống: P. 404, studio, ban công",
-  "images": [
-   "data/img/kv_26a69c9884d92407.jpg",
-   "data/img/kv_7de3eb8fe4d9f398.jpg",
-   "data/img/kv_ea7f1d54eb5d99c9.jpg"
-  ],
-  "videos": [],
-  "updated": 1793339280,
-  "src": "kho"
- },
- {
   "id": 5548,
   "price": 4500000,
   "price_max": null,
@@ -60071,38 +60182,6 @@
   ],
   "videos": [],
   "updated": 1792602420,
-  "src": "kho"
- },
- {
-  "id": 5214,
-  "price": 6300000,
-  "price_max": 8000000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Bùi Đình Túy",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất"
-  ],
-  "description": "điện: 4k\nnước 100k/người\ndịch vụ 180k/phòng\nxe free\nkhông nước ngoài\nFull nội thất\nmáy giặt riêng\nphòng 302 (lầu 3 thang bộ)",
-  "images": [
-   "data/img/kv_e51cc644106fb873.jpg",
-   "data/img/kv_0133a6fc8267a8e6.jpg",
-   "data/img/kv_d28a1a87ff347103.jpg"
-  ],
-  "videos": [],
-  "updated": 1792602120,
   "src": "kho"
  },
  {
