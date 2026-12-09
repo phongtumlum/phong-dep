@@ -1,5 +1,179 @@
 [
  {
+  "id": 940,
+  "price": 14500000,
+  "price_max": 14500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường Đức Nhuận",
+  "street": "Đào Duy Anh",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 16/1",
+  "available_date": "2027-01-16",
+  "amenities": [
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "Địa chỉ: Đào Duy Anh, Phường Đức Nhuận,Quận Phú Nhuận\nta Loại Phòng: 102 (1 Phòng ngủ)\nBổ] Ngày dọn vào : Dọn vào 16/01/2027\nDịch vụ & tiện ích\nha Dọn phòng †1 lần/tuần\nThay ga giường 1 lần/tuần\nNước sinh hoạt\nChỗ đậu xe máy ngoài trời (1 xe/phòng)\nPhòng giặt tự vận hành (tầng trệt)\nWifi\nÉ) Ra vào cổng & cửa phòng bằng vân tay\nGiá thuê: 14.500.000đ/tháng\nĐặt cọc: 1,5 tháng\ns bién: Gié nha nude - © Nuéc uéng: 50.000d/binh 19L\nRental Price: 14,500,000 VND/month\nÉ) Deposit: 1.5 months",
+  "images": [],
+  "videos": [],
+  "updated": 1796833153
+ },
+ {
+  "id": 939,
+  "price": 12500000,
+  "price_max": 12500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 5",
+  "street": "Nguyễn Thị Minh Khai .",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 9/12",
+  "available_date": "2026-12-09",
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "Tin nhắn đã được thu hồi\nP301\nGiá : 12.500.000\nCẬP NHẬT PHÒNG TRỐNG 09/12/2026\nĐịa chỉ: Nguyễn Thị Minh Khai . Phường 5 . Quận 3\nĐiện: 4k\nNước: 100K/ 1 người\nPhí Dịch Vụ : 200k/ 1 phòng\nCho nuôi pet ( có cam kết )",
+  "images": [
+   "data/img/hd_b57ece1a9f0de61a.jpg",
+   "data/img/hd_5078b03832428eb0.jpg",
+   "data/img/hd_8ab9b008cc5923ca.jpg",
+   "data/img/hd_fe91191f8cc2e015.jpg",
+   "data/img/hd_f59e502961ae6e68.jpg",
+   "data/img/hd_b8682a18ef70d4e9.jpg",
+   "data/img/hd_59754d9bbf1e6d74.jpg",
+   "data/img/hd_c3cce25a97c52268.jpg",
+   "data/img/5a3090505ae97d65.jpg",
+   "data/img/0cf26a7317128bda.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833080
+ },
+ {
+  "id": 938,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": 30.0,
+  "district": "Quận 1",
+  "ward": "Phường Tân Định",
+  "street": "Đinh Công Tráng",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "nuôi thú cưng"
+  ],
+  "description": "Căn hộ Milan House\nĐịa chỉ: Đinh Công Tráng, Phường Tân Định, Quận 1\nToà nhà: 1 trệt - 5 tầng - nhà xe ở trong toà nhà.\nMã phòng : P224 Trống sẵn\nKết cấu: 1 phòng ngủ vách ngăn lấy ánh sáng\nTầng 2\nDiện tích: 30m2\nNội thất đầy đủ như hình\nGiới hạn 2 người ( hoặc gia đình ) và 1 xe\nKhông nuôi pet\nChi phí thuê\nGiá thuê: 12.000.000\nĐặt cọc 1 tháng\nĐiện: 4000 kwh\nNước: 100.000/ 1 người\nPQL: 200.000/ 1 phòng\nDịch vụ: Dọn phòng 2 lần/ 1 tuần, miễn phí wifi, miễn phí gửi xe\nPhí sale ỹ ỹ\nCác bạn dẫn khách báo trước 30p và liên hệ với số điện thoại",
+  "images": [
+   "data/img/hd_7b8c8638f4a6feda.jpg",
+   "data/img/hd_667af848c54e5ad0.jpg",
+   "data/img/hd_09bf3324beff4660.jpg",
+   "data/img/hd_5f239d6a2ce9b3c3.jpg",
+   "data/img/hd_19414423bc10428e.jpg",
+   "data/img/hd_19b99105fe0c79f7.jpg",
+   "data/img/hd_fe92ddf654accd73.jpg",
+   "data/img/hd_b563888b96f7a4fd.jpg"
+  ],
+  "videos": [],
+  "updated": 1796833008
+ },
+ {
+  "id": 937,
+  "price": 9800000,
+  "price_max": 9800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": "Phường 14",
+  "street": "Tqd",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "302 - TQD tại TRẦN QUANG DIỆU, P.14, Q.3 (THANG BỘ)\nĐiện: 4k\nNước: khối\np.dịch vụ: phòng (tối đa 2 bạn)\nxe: chiếc (tối đa 2 xe)\ngiá 9.8tr\nTin nhắn đã được thu hồi",
+  "images": [
+   "data/img/hd_82cfee74e88ff04c.jpg",
+   "data/img/hd_312b254a7258aec2.jpg",
+   "data/img/hd_174199a0935d5b38.jpg",
+   "data/img/hd_043f03210ff6d4ba.jpg",
+   "data/img/hd_d6eaff7c9b4e9715.jpg",
+   "data/img/hd_e52f2efc2db919b9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832953
+ },
+ {
+  "id": 935,
+  "price": 10500000,
+  "price_max": 10500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường Phú Nhuận",
+  "street": "Nguyễn Trọng Tuyển",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "TRỐNG SẴN căn 2 phòng ngủ mới 100% -ban công + cửa sổ trời,\nMã 101 lầu 1 thang bộ,\nĐịa chỉ: Nguyễn Trọng Tuyển,Phường Phú Nhuận. quận phú nhuận\nFull nội thất, máy giặt riêng\nGiá phòng 10tr5 nếu chốt trong tháng 12\nĐiện 4k, Nước 150k/ng, Dịch vụ 200k\nAII",
+  "images": [
+   "data/img/hd_9b49ac4f0e90f8a9.jpg",
+   "data/img/hd_9a117bf06184f666.jpg",
+   "data/img/hd_88cf43a842fb03fb.jpg",
+   "data/img/hd_f0270a280e39c30f.jpg",
+   "data/img/hd_0bd15e39b908492c.jpg",
+   "data/img/hd_3c8c1f735fc965f4.jpg",
+   "data/img/hd_262c2cd58e13e9b3.jpg",
+   "data/img/hd_7d160e28de4315f3.jpg",
+   "data/img/75c2bec4883a9d67.jpg"
+  ],
+  "videos": [],
+  "updated": 1796832807
+ },
+ {
   "id": 934,
   "price": 6700000,
   "price_max": 6700000,
@@ -39085,40 +39259,6 @@
   "src": "kho"
  },
  {
-  "id": 5026,
-  "price": 12000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 30.0,
-  "district": "Quận 1",
-  "ward": null,
-  "street": "Đinh Công Tráng",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "nuôi thú cưng",
-   "bảo vệ",
-   "vân tay"
-  ],
-  "description": "Toà nhà: 1 trệt - 5 tầng - nhà xe trong toà nhà\nDiện tích: 30m2\nNội thất đầy đủ\nGiới hạn 2 người hoặc gia đình và 1 xe\nKhông nuôi pet\nĐặt cọc 1 tháng\nĐiện: 4000 kwh\nNước: 100.000/người\nPQL: 200.000/phòng\nDọn phòng 2 lần/tuần\nMiễn phí wifi\nMiễn phí gửi xe\nGiờ giấc ra vào tự do\nKhoá vân tay an ninh\nCamera 24/24\nThang máy tốc độ cao",
-  "images": [
-   "data/img/kv_8678985be41b03c0.jpg",
-   "data/img/kv_466f184aacab3880.jpg",
-   "data/img/kv_5c4dfa9bed760af2.jpg"
-  ],
-  "videos": [],
-  "updated": 1794984240,
-  "src": "kho"
- },
- {
   "id": 6246,
   "price": 5900000,
   "price_max": 6700000,
@@ -52686,38 +52826,6 @@
   ],
   "videos": [],
   "updated": 1793432460,
-  "src": "kho"
- },
- {
-  "id": 6247,
-  "price": 10500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Phú Nhuận",
-  "ward": null,
-  "street": "Nguyễn Trọng Tuyển",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "ban công",
-   "cửa sổ"
-  ],
-  "description": "Ban công cửa sổ thoáng mát",
-  "images": [
-   "data/img/kv_615fe3de5aea3ad2.jpg",
-   "data/img/kv_6bb894735b664b3e.jpg",
-   "data/img/kv_9d4186c980f5d435.jpg"
-  ],
-  "videos": [],
-  "updated": 1793432160,
   "src": "kho"
  },
  {
