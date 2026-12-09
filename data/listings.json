@@ -1,5 +1,248 @@
 [
  {
+  "id": 925,
+  "price": 6200000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường Dịch Vụ",
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "LÊ VĂN SỸ, Quận PHÚ NHUẬN (THANG BỘ)\nĐiện: 4k\nNước: bạn\np.dịch vụ: phòng (tối đa 2 bạn)\n6tr2",
+  "images": [
+   "data/img/hd_ec8a632bd8fca2d3.jpg",
+   "data/img/hd_dbc853a958f05526.jpg",
+   "data/img/hd_036e31e801c2987d.jpg",
+   "data/img/hd_ad19339b86dc8d26.jpg",
+   "data/img/hd_5083d238abc15d50.jpg",
+   "data/img/hd_51ba4e077aff7a11.jpg",
+   "data/img/hd_f50bbd83e76a8d74.jpg",
+   "data/img/hd_5a94200554631506.jpg",
+   "data/img/f72c389f6053d600.jpg",
+   "data/img/d5cd0a00284c7256.jpg",
+   "data/img/de44bb1510d73823.jpg",
+   "data/img/fae43b9b301b323c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831744
+ },
+ {
+  "id": 924,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Nguyén Van Thu",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "bếp"
+  ],
+  "description": "Nguyén Van Thu Q1\nPhòng 401\nDẠNG 1 PHÒNG NGỦ TÁCH BẾP RIÊNG PHÒNG.\n5.000.000",
+  "images": [
+   "data/img/hd_b5844fb2f0c9d081.jpg",
+   "data/img/hd_b037025f34668178.jpg",
+   "data/img/hd_9bba9c9177534f7b.jpg",
+   "data/img/hd_d98cfe6dc8c6e4aa.jpg",
+   "data/img/hd_cbe1a38fb2496759.jpg",
+   "data/img/hd_1f873622e71da8fa.jpg",
+   "data/img/hd_6624b18226ab6f16.jpg",
+   "data/img/hd_175073d10097e511.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831675
+ },
+ {
+  "id": 922,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": "Tân Hưng",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [],
+  "description": "30/12 trống căn studio lầu lửng nhà Tân Hưng Q5 giá 6tr",
+  "images": [
+   "data/img/hd_7b3f3b1f6b6fa89d.jpg",
+   "data/img/hd_72b30dbca4c43941.jpg",
+   "data/img/hd_9b5bac257d71ef71.jpg",
+   "data/img/hd_2ab686bc104c3d69.jpg",
+   "data/img/hd_f5ab9cb8db7aba4d.jpg",
+   "data/img/hd_4e852185f552304f.jpg",
+   "data/img/hd_da8ecec8df777c8f.jpg",
+   "data/img/hd_0631c2c74de36648.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831600
+ },
+ {
+  "id": 921,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [],
+  "description": "30/12 trống căn studi cửa số lớn lầu 1 thang bộ nhà 215 hùng vương Q5 giá 5tr",
+  "images": [
+   "data/img/hd_3de66169d8e71751.jpg",
+   "data/img/hd_6a1c1d4c3a3fbbe8.jpg",
+   "data/img/hd_e70e25ffaa365b2c.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_9906195566fd5417.mp4",
+    "poster": "data/vid/v_9906195566fd5417.jpg"
+   }
+  ],
+  "updated": 1796831558
+ },
+ {
+  "id": 919,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Cầu Ông",
+  "street": "Cô Giang",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "đầ Cô Giang, Phường Cầu Ông Lãnh, TP. Hồ Chí Minh ( Quận 1 cũ )\n83 Phòng 201 - Tầng 02\nĐiện: 4.000/ Kwh\nNước: 100.000/người\nPhí dịch vụ: 200.000/ tháng\nGiá thuê: 5.800.000/ tháng\nHĐ12 Tháng",
+  "images": [
+   "data/img/hd_2a1d3a8f6fd792c0.jpg",
+   "data/img/hd_a39db304aef2431e.jpg",
+   "data/img/hd_624934452b5d63e1.jpg",
+   "data/img/hd_2d125fe4168851c6.jpg",
+   "data/img/hd_ce20fb4242675f16.jpg",
+   "data/img/hd_022467d4e58c7501.jpg",
+   "data/img/hd_42bb14b77c110147.jpg",
+   "data/img/hd_d724aabdc97e960b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831403
+ },
+ {
+  "id": 918,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": "Phường Bến Thành",
+  "street": "Nguyễn Văn Tráng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "đầ 1⁄4 Nguyễn Văn Tráng, Phường Bến Thành, TP. Hồ Chí Minh ( Quận 1 cũ )\n8S Phòng 101, 301 - Tầng 01, 03\nĐiện: 4.000/ Kwh\nNước: 100.000/người\nPhí dịch vụ: 200.000/ tháng\nGiá thuê: 6.000.000/ tháng\nCó máy giặt riêng\nĐối diện đại học Hoa Sen\nTRỐNG SẴN\nTHƯỞNG NÓNG 500k\nHĐ 6- 12 Tháng\nsox-so $",
+  "images": [
+   "data/img/hd_86a9196558603f61.jpg",
+   "data/img/hd_6f928489d6397c0e.jpg",
+   "data/img/hd_185dfb9f77b0ed22.jpg",
+   "data/img/hd_30feea3d71f6bbbc.jpg",
+   "data/img/hd_87fb17945b3b6eae.jpg",
+   "data/img/hd_bb9f3f11cfa7a1c1.jpg",
+   "data/img/hd_4019e1f50cf3ee2d.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831338
+ },
+ {
+  "id": 916,
+  "price": 6200000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": 10.0,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Hoàng Sa",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "PASS PHÒNG DÙM KHÁCH HỢP ĐỒNG đến 12/08/2027\nDỰ ÁN HOÀNG SA Quận 3 (\nTrống 1/2027)\nÊ' MA 402: 6.200.000 VNĐ (Lầu 3, thang bộ)\n3% NƠI THÁT: Full\nTHƠNG TIN DỊCH VU\nXe: Free (Bãi riêng cách 10m)\nCọc: 1 tháng",
+  "images": [
+   "data/img/hd_90236a5d5b1ba74d.jpg",
+   "data/img/hd_7b2376bcb3826415.jpg",
+   "data/img/hd_fc101c08cabec6f5.jpg",
+   "data/img/hd_bd20c116b6ea4365.jpg",
+   "data/img/hd_92d325656cf6f3cd.jpg",
+   "data/img/hd_36eb04e913e9c14e.jpg"
+  ],
+  "videos": [],
+  "updated": 1796831229
+ },
+ {
   "id": 915,
   "price": 9600000,
   "price_max": 9600000,
@@ -36752,38 +36995,6 @@
   "src": "kho"
  },
  {
-  "id": 5013,
-  "price": 5800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 1",
-  "ward": null,
-  "street": "Cô Giang",
-  "type": "studio",
-  "layout": "Studio",
-  "layouts": [
-   "Studio"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": "Trống 1/12",
-  "available_date": "2026-12-01",
-  "amenities": [
-   "tủ lạnh",
-   "nuôi thú cưng"
-  ],
-  "description": "Loại hình phòng: Studio Bancol\nMã phòng 101 giá 5.800.000 (đổi tủ lạnh lớn), tủ nhỏ giảm còn 5.600.000\nNgày trống: 1/12\nToà nhà thang bộ\nChi phí điện 4K\nNước 100k/ngày\nPhí dịch vụ 200k/tháng\nXe máy: Free 1 xe\nCho nuôi pet: xin chủ",
-  "images": [
-   "data/img/kv_0f472e1ff36d7bea.jpg",
-   "data/img/kv_747ae2cbaf860fac.jpg",
-   "data/img/kv_434101d10ecdf742.jpg"
-  ],
-  "videos": [],
-  "updated": 1795229400,
-  "src": "kho"
- },
- {
   "id": 5202,
   "price": 8500000,
   "price_max": 9900000,
@@ -64816,36 +65027,6 @@
   ],
   "videos": [],
   "updated": 1792047240,
-  "src": "kho"
- },
- {
-  "id": 5012,
-  "price": 5800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 1",
-  "ward": null,
-  "street": "Cô Giang",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 30/10",
-  "available_date": "2026-10-30",
-  "amenities": [],
-  "description": "",
-  "images": [
-   "data/img/kv_c7d891cdf4f658b4.jpg",
-   "data/img/kv_141e5b86c7389a75.jpg",
-   "data/img/kv_eda33b0a052273e6.jpg"
-  ],
-  "videos": [],
-  "updated": 1792047120,
   "src": "kho"
  },
  {
