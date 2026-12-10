@@ -1,5 +1,155 @@
 [
  {
+  "id": 1020,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Lê Văn Sỹ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Lê Văn Sỹ Quận Tân Bình\nCuối tháng trống lại p601 10tr",
+  "images": [
+   "data/img/hd_b191502858acb370.jpg",
+   "data/img/hd_2ebbdadd10acdf9e.jpg",
+   "data/img/hd_47f5bab900c5fec1.jpg",
+   "data/img/hd_af6d3ad998abdd87.jpg",
+   "data/img/hd_5674b80bfe3ed613.jpg",
+   "data/img/hd_825d73a487c29126.jpg",
+   "data/img/hd_8ff13b0e5dfc19bb.jpg",
+   "data/img/hd_c89a6322031f3f61.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919339
+ },
+ {
+  "id": 1019,
+  "price": 13500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": 100.0,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Hồ Văn Huê",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất",
+   "máy lạnh"
+  ],
+  "description": "PEN HOUSE 3 Phòng Ngủ gần 100m2\nHồ Văn Huê Quận Phú Nhuận, 3 phòng ngủ 4 máy lạnh , bancol lớn,full nội thất,máy giặt riêng, bãi ô tô\ncách 20m Trống\ngiá 13.5 triệu .\nDién 4.000d\nNước 100k/ng\nPhí dv 200k/p\nCọc 1-1.5tháng",
+  "images": [
+   "data/img/hd_71bc7b22da8337b0.jpg",
+   "data/img/hd_7b648c1f39319e84.jpg",
+   "data/img/hd_2e08b430c7a25b4d.jpg",
+   "data/img/hd_8da7e451f1fc58ae.jpg",
+   "data/img/hd_09e1583c9907366e.jpg",
+   "data/img/hd_19cd7bb67f62503b.jpg",
+   "data/img/hd_b82aa05cb4a2e0de.jpg",
+   "data/img/hd_3b9c8acdc5311095.jpg",
+   "data/img/c26302f1bfeb8baf.jpg",
+   "data/img/0846cad151b5097c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919259
+ },
+ {
+  "id": 1018,
+  "price": 6360000,
+  "price_max": 10600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Cách Mạng Tháng Tám",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "ỆKHÁCH CÔNG TÁC VỀ NƯỚC CẦN PASS LẠI PHÒNG Ạ\nCách Mạng Tháng Tám, Quận 3\nX{ Phòng 002 - 10.600.000\nHợp đồng : còn 8 tháng\nNgày check in : 2/1/2027\nDẫn khách gọi em trước 1 buổi",
+  "images": [
+   "data/img/hd_5e9ce17b8e438f13.jpg",
+   "data/img/hd_0be89c8669f88095.jpg",
+   "data/img/hd_d0c633cfaef3aba4.jpg",
+   "data/img/hd_af2f2b0f3e140577.jpg",
+   "data/img/hd_0bd9728d1a901454.jpg",
+   "data/img/hd_803e6b578981a566.jpg",
+   "data/img/hd_df967dea0d4e1f4c.jpg",
+   "data/img/0c6674dab57700bb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919190
+ },
+ {
+  "id": 1017,
+  "price": 14000000,
+  "price_max": 14000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Hai Bà Trưng",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [
+   "bếp"
+  ],
+  "description": "Căn 1 phòng ngủ, lầu 2 nhà Hai Bà Trưng,p Võ Thị Sáu, Quận 3.\nBếp rộng, cửa số rộng\n3€ giá 14 tr\nĐiện 4000d/kw\nNước 100k/người\nWifi, phí bảo trì, quản lí, dọn giặt: miễn phí.\nTrống 1/1",
+  "images": [
+   "data/img/hd_8645544d204c141a.jpg",
+   "data/img/hd_5053b8935f5dd36e.jpg",
+   "data/img/hd_dcc148de005a73aa.jpg",
+   "data/img/hd_d356c0a65354ad32.jpg",
+   "data/img/hd_6322793318e72be5.jpg",
+   "data/img/hd_7b98308996ff9ca3.jpg",
+   "data/img/hd_05b061d1b9700208.jpg",
+   "data/img/hd_319585bd07d9f3f8.jpg",
+   "data/img/71922b9c85fe0323.jpg",
+   "data/img/da883ffff26af456.jpg",
+   "data/img/c925632bafe3120e.jpg",
+   "data/img/d5a2cf8222650042.jpg",
+   "data/img/a3e0d4629b11f97b.jpg",
+   "data/img/68dc4c6feb4495cf.jpg",
+   "data/img/8afbc940a366fe31.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919123
+ },
+ {
   "id": 1014,
   "price": 9000000,
   "price_max": 9000000,
@@ -71339,40 +71489,6 @@
   "src": "kho"
  },
  {
-  "id": 5595,
-  "price": 6500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Cách Mạng Tháng Tám",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang bộ",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "bếp",
-   "chỗ để xe"
-  ],
-  "description": "Phòng tiện nghi cho 1-2 người\nSmart TV, bàn làm việc lớn, full nội thất\nKhu vực bếp chung lớn dưới trệt\nMáy giặt sấy chung\nChưa bao gồm điện 4k/kwh\nNước 100k/người/tháng\nPhí quản lý 200k/tháng\nMiễn phí 1 chỗ để xe/phòng\nAvailable p.202 lầu 2, thang bộ",
-  "images": [
-   "data/img/kv_eb0c1de759c5e62c.jpg",
-   "data/img/kv_981de01a9a143c94.jpg",
-   "data/img/kv_c70f3c39b0c7d3fd.jpg"
-  ],
-  "videos": [],
-  "updated": 1791873360,
-  "src": "kho"
- },
- {
   "id": 5092,
   "price": 6300000,
   "price_max": null,
@@ -72749,38 +72865,6 @@
   ],
   "videos": [],
   "updated": 1791703620,
-  "src": "kho"
- },
- {
-  "id": 5629,
-  "price": 14000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Hai Bà Trưng",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 10/10",
-  "available_date": "2026-10-10",
-  "amenities": [
-   "cửa sổ",
-   "bếp"
-  ],
-  "description": "Bếp rộng, cửa sổ rộng\nĐiện 4000d/kw\nNước 100k/người\nWifi, phí bảo trì, quản lí, dọn giặt: miễn phí",
-  "images": [
-   "data/img/kv_6ea05e78b36e5cf0.jpg",
-   "data/img/kv_67c4534b841948c1.jpg",
-   "data/img/kv_b90fd3c398fca701.jpg"
-  ],
-  "videos": [],
-  "updated": 1791703320,
   "src": "kho"
  },
  {
