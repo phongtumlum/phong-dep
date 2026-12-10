@@ -1,5 +1,44 @@
 [
  {
+  "id": 1038,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bùi Đình Tuý",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "ban công"
+  ],
+  "description": "Bùi Đình Tuý - Bình Thạnh\n2PN ban công 8tr\nbiên: 4k\nNước 100k/ng\nDvu 200k/phòng\nFree 2 xe, xe thứ 3 thêm 100k/chiếc\nMáy giặt chung, phơi bancol\nThang bộ lầu 3",
+  "images": [
+   "data/img/hd_36cae4177a3602c1.jpg",
+   "data/img/hd_42b2a547f6a79e5b.jpg",
+   "data/img/hd_7143daa5218149eb.jpg",
+   "data/img/hd_03512e1e37d6885d.jpg",
+   "data/img/hd_842229be2c5705c4.jpg",
+   "data/img/hd_66fc1179a9acc8f8.jpg",
+   "data/img/hd_c50686867b812976.jpg",
+   "data/img/hd_c2358f9f93ce3091.jpg",
+   "data/img/204e7d03280b95d5.jpg",
+   "data/img/9b84f3feed2ba31c.jpg",
+   "data/img/9b064dcaa86bc1fe.jpg"
+  ],
+  "videos": [],
+  "updated": 1796944617
+ },
+ {
   "id": 1036,
   "price": 6500000,
   "price_max": 6500000,
@@ -1177,14 +1216,14 @@
   "amenities": [],
   "description": "Bình Lợi Bình Thạnh\nDự án mới 100%\n2PN 9tr2",
   "images": [
-   "data/img/fb658dc7049ffb78.jpg",
-   "data/img/2c8ccb04ac76a92f.jpg",
-   "data/img/6d55b91b97958077.jpg",
-   "data/img/65ec8b87724c82f2.jpg",
-   "data/img/ee883c2a25907499.jpg",
-   "data/img/033a35402dc8b0d6.jpg",
-   "data/img/2cb7e5816ede7cdd.jpg",
-   "data/img/dc5d1e3c12262960.jpg",
+   "data/img/hd_a5ed9d9d60ec3b02.jpg",
+   "data/img/hd_7cebff5002a8fc92.jpg",
+   "data/img/hd_2a06e491d227b5de.jpg",
+   "data/img/hd_e21c32b743000310.jpg",
+   "data/img/hd_4ea58939b82ba22e.jpg",
+   "data/img/hd_56c6396c90dac038.jpg",
+   "data/img/hd_6ee2f3830f945b2f.jpg",
+   "data/img/hd_de4ea28a9c044499.jpg",
    "data/img/2234d88d93c44fac.jpg",
    "data/img/8e178ea750d361aa.jpg",
    "data/img/01b0762494fafc32.jpg"
