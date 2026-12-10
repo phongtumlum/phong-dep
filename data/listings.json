@@ -1,5 +1,268 @@
 [
  {
+  "id": 990,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Dương Quảng Hàm",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "5tr5 ban công\n2 khu vực ngủ\nThang máy\nFull nội thất\nDương Quảng Hàm\nan@(@nq n@nnGn @nnG@a",
+  "images": [
+   "data/img/hd_dcede9dfe4e9ab9a.jpg",
+   "data/img/hd_cfadbef519d6dd65.jpg",
+   "data/img/hd_15e20a82767fea49.jpg",
+   "data/img/hd_2495e876ed251cde.jpg"
+  ],
+  "videos": [],
+  "updated": 1796916689
+ },
+ {
+  "id": 989,
+  "price": 5200000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phó Đức Chính",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác"
+  ],
+  "description": "Mã phòng GII, G12, G17,G10 - Phó Đức Chính ( có gác cửa sổ giá 5tr2 đến 5tr3 )",
+  "images": [
+   "data/img/hd_f040b75628e3bc12.jpg",
+   "data/img/hd_f76dcf0b1ea954a8.jpg",
+   "data/img/hd_d308fd74ceeb6fe0.jpg",
+   "data/img/hd_ea9fbc9859562ecd.jpg",
+   "data/img/hd_4b5ea3214dc2c75c.jpg",
+   "data/img/hd_3af40d5b1bbb2a1f.jpg",
+   "data/img/hd_ae5a43784cfaad9d.jpg",
+   "data/img/hd_16f396c7dd9260f5.jpg",
+   "data/img/fd286c0a41b8519c.jpg",
+   "data/img/94cae4867a21f521.jpg"
+  ],
+  "videos": [],
+  "updated": 1796916618
+ },
+ {
+  "id": 988,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phó Đức Chính",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "gác"
+  ],
+  "description": "Mã phòng 601 phòng lớn - Phó Đức Chính ( có gác cửa sổ giá 6tr )",
+  "images": [
+   "data/img/hd_174c0306758c11e0.jpg",
+   "data/img/hd_82d8ba943d2b5d91.jpg",
+   "data/img/hd_78e2a1845d23c9e9.jpg",
+   "data/img/hd_fcb8d36f7c96add6.jpg",
+   "data/img/hd_3b8f3bb2e8d0a404.jpg",
+   "data/img/hd_3b0caa97b2376a0b.jpg",
+   "data/img/hd_f05c1e74196ef69f.jpg",
+   "data/img/hd_752a086b776f2f11.jpg",
+   "data/img/299b83839bad10f3.jpg",
+   "data/img/64f74fe267dc9139.jpg",
+   "data/img/9355341f5b0976f1.jpg",
+   "data/img/c9f022cfed9f91f0.jpg",
+   "data/img/244ba129d02426ad.jpg",
+   "data/img/06b45aa6105478b8.jpg",
+   "data/img/71eee945cfe86adb.jpg"
+  ],
+  "videos": [],
+  "updated": 1796916549
+ },
+ {
+  "id": 987,
+  "price": 4500000,
+  "price_max": 6200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Thạnh",
+  "street": "Ung Văn Khiêm",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "gác",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "341 xô viết nghệ tĩnh . Phường Bình Thạnh.\nGiá :4.900.000\nHỗ trợ 3 tháng đầu 4tr5\nNội thất : Máy lạnh , Tủ lạnh, Tủ bếp, Tủ quần áo.\nĐiện :4000/kw\nNước :120k/người\nDịch vụ :200.000/ phòng\nKhông giới hạn người ở\nXe : Free ( chỉ nhận 2 xe . KHÔNG nhận xe điện + SH)\nGiặt + Sấy :free\nTrống sẵn : mã phòng 201 - Ung Văn Khiêm quận Bình Thạnh kế bên đại học Ngoại Thương ( có gác full nội\nthất ban công thoáng giá 6tr2 )",
+  "images": [
+   "data/img/hd_8edc1856e69df608.jpg",
+   "data/img/hd_4fc12246e9add244.jpg",
+   "data/img/hd_ca25b525a704dff9.jpg",
+   "data/img/hd_b5b7415d1779cb35.jpg",
+   "data/img/hd_192f7cddb89a43a1.jpg",
+   "data/img/hd_b75a142d2ccd40d6.jpg",
+   "data/img/hd_3bfbd36a6c313598.jpg",
+   "data/img/142bb7173ec4c639.jpg",
+   "data/img/b6e8e21e46905e7b.jpg",
+   "data/img/f3126842e0a69ab7.jpg",
+   "data/img/a79b345d8ea4c28d.jpg",
+   "data/img/7d3a4643612efb4a.jpg",
+   "data/img/9a4c9b6ad1f1812a.jpg",
+   "data/img/f9b26c613fbc2b51.jpg",
+   "data/img/d7fa503008094494.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_857c7af65c6b9cf1.mp4",
+    "poster": "data/vid/v_857c7af65c6b9cf1.jpg"
+   }
+  ],
+  "updated": 1796916466
+ },
+ {
+  "id": 986,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "6tr5 cửa số\nThang máy\nFull nội thất\nMáy giặt riêng\nNơ Trang Long\n6tr5 cửa số\nThang máy\nFull nội thất\nMáy giặt riêng\nNơ Trang Long\nn nG@n n@@nnG@nn@@a",
+  "images": [
+   "data/img/hd_062d17332b0be4bc.jpg",
+   "data/img/hd_e010bd34ec452067.jpg",
+   "data/img/hd_825f83367db40f77.jpg",
+   "data/img/hd_525521652320949a.jpg",
+   "data/img/hd_35c9971d595e9b7c.jpg",
+   "data/img/hd_f0ffe196cee341bc.jpg",
+   "data/img/hd_8791fc56efad614d.jpg",
+   "data/img/hd_56bda5deb6411453.jpg",
+   "data/img/7fa1a4cb663f1668.jpg",
+   "data/img/98720ea3f5b15925.jpg",
+   "data/img/8ec2b1e09625b5ee.jpg",
+   "data/img/833e8123ade1047a.jpg",
+   "data/img/04d47bfafc37668a.jpg",
+   "data/img/69ee08a282554325.jpg",
+   "data/img/471e535aea404994.jpg",
+   "data/img/0beac6963bad6241.jpg",
+   "data/img/ad55e862fff4613d.jpg",
+   "data/img/fcf5b1d07ce62a12.jpg",
+   "data/img/c38deae92cae34ee.jpg",
+   "data/img/471216e39a44c41f.jpg",
+   "data/img/c33e595f2d52d38f.jpg",
+   "data/img/369fa78169bf9362.jpg",
+   "data/img/a09491d382681c9d.jpg",
+   "data/img/5cfd97c9ec561f1b.jpg",
+   "data/img/b55e8d9f301c4658.jpg",
+   "data/img/da81736a6e1b4dbf.jpg",
+   "data/img/3b3926c8e052f1b6.jpg",
+   "data/img/6ae65878d9cc1dc1.jpg",
+   "data/img/44741cde380b9e71.jpg",
+   "data/img/f11a2688d9da3c09.jpg",
+   "data/img/ced8783ea9a217d9.jpg",
+   "data/img/3c541b2205ba5592.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_d818e08c8710f359.mp4",
+    "poster": "data/vid/v_d818e08c8710f359.jpg"
+   }
+  ],
+  "updated": 1796916381
+ },
+ {
+  "id": 985,
+  "price": 5100000,
+  "price_max": 5100000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "5tr1 ban công\nThang máy\nFull nội thất\nT13 Võ Duy Ninh Bình\nThạnh",
+  "images": [
+   "data/img/hd_c019ad1e78cd5231.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_be6425c330f63742.mp4",
+    "poster": "data/vid/v_be6425c330f63742.jpg"
+   }
+  ],
+  "updated": 1796916350
+ },
+ {
   "id": 984,
   "price": 5300000,
   "price_max": 6500000,
@@ -53495,41 +53758,6 @@
   "src": "kho"
  },
  {
-  "id": 5544,
-  "price": 4500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": 20.0,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Ung Văn Khiêm",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "giờ giấc tự do"
-  ],
-  "description": "Không giới hạn người và xe\ntrang bị nội thất cơ bản: máy lạnh, kệ bếp, tủ lạnh\ntự do giờ giấc, không chung chủ\nChi phí\nĐiện 4k\nNước 100k/người\nDịch vụ 200k/phòng (giặt chung)\nXe gửi bãi cách nhà 20m",
-  "images": [
-   "data/img/kv_1f22cee7b3be1cf9.jpg",
-   "data/img/kv_9d4720e7abe5ba43.jpg",
-   "data/img/kv_6bf7ae7260b91ccd.jpg"
-  ],
-  "videos": [],
-  "updated": 1793618820,
-  "src": "kho"
- },
- {
   "id": 5176,
   "price": 5300000,
   "price_max": null,
@@ -55628,38 +55856,6 @@
   ],
   "videos": [],
   "updated": 1793506560,
-  "src": "kho"
- },
- {
-  "id": 5549,
-  "price": 4500000,
-  "price_max": 4800000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Ung Văn Khiêm",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "tủ lạnh"
-  ],
-  "description": "Tủ lạnh + 200k",
-  "images": [
-   "data/img/kv_a70d2861de5d03fa.jpg",
-   "data/img/kv_98fa020ebca1ad70.jpg",
-   "data/img/kv_f16f6b7e106cb51d.jpg"
-  ],
-  "videos": [],
-  "updated": 1793441400,
   "src": "kho"
  },
  {
@@ -60343,38 +60539,6 @@
   ],
   "videos": [],
   "updated": 1793339460,
-  "src": "kho"
- },
- {
-  "id": 5548,
-  "price": 4500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Ung Văn Khiêm",
-  "type": "căn hộ",
-  "layout": "1PN",
-  "layouts": [
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 31/10",
-  "available_date": "2026-10-31",
-  "amenities": [
-   "máy lạnh",
-   "bếp"
-  ],
-  "description": "Hợp đồng đến 30/08/27\nPhòng P201 trống từ 31/10\nNội thất: máy lạnh, kệ bếp\nThông tin chung xem trên tin nhắn gim",
-  "images": [
-   "data/img/kv_bb1a6f010bde1447.jpg",
-   "data/img/kv_789bc3546bfe8ddd.jpg",
-   "data/img/kv_821dfed73309bf17.jpg"
-  ],
-  "videos": [],
-  "updated": 1793339160,
   "src": "kho"
  },
  {
