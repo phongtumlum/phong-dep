@@ -1,5 +1,283 @@
 [
  {
+  "id": 984,
+  "price": 5300000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": "Chung cư",
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "gác",
+   "full nội thất",
+   "tủ lạnh",
+   "chỗ để xe",
+   "nuôi thú cưng"
+  ],
+  "description": "Bình Lợi Bình Thạnh\nDự án mới 100%\n1PN ban công 6tr5,\nĐia chỉ: 685 Xô Viết Nghệ Tĩnh, Bình Thạnh\nCăn hộ phong cách chung cư\nFull nội thất (Giặt sấy riêng)\nCó Thang máy - Hầm xe\n6tr5\nCẬP NHẬT DỰ ÁN: 367 Đinh Bộ Lĩnh, Bình Thạnh\n5tr3 duplex ban công\nĐiện: 4k, Nước: 100k/người, Dịch vụ: 200k/phòng, Xe free\nNội thất full có máy giặt riêng (tủ lạnh +200k)\nThang bộ, nuôi pet có cam kết\nTối đa 3 người 2 xe\nBình Lợi - Bình Thạnh\nBan công máy giặt riêng\nThang máy, nhà xe rộng.\nĐiện 4k\nNước 100k/1ng\nDv 250k/1phong\nXe free\nGiá 5tr5",
+  "images": [
+   "data/img/hd_9460639522cd7b1a.jpg",
+   "data/img/hd_566a7ee123bad5a0.jpg",
+   "data/img/hd_d0f3dcbca7b8d20f.jpg",
+   "data/img/hd_2eac891faae382bb.jpg",
+   "data/img/hd_4a413246d0d63ba0.jpg",
+   "data/img/hd_e09ee1d34030b059.jpg",
+   "data/img/hd_bf881215e9d90c42.jpg",
+   "data/img/hd_af26689c6e0418b2.jpg",
+   "data/img/ccd73513a6a85557.jpg",
+   "data/img/689d1f96411d155d.jpg",
+   "data/img/44c013688d376789.jpg",
+   "data/img/4e3133111c453ee4.jpg",
+   "data/img/b5064d672adc83d9.jpg",
+   "data/img/f5795e1270d9c258.jpg",
+   "data/img/1bacd2de6344dd56.jpg",
+   "data/img/c6f9dc3771230dce.jpg",
+   "data/img/1dcd01f99a0368b7.jpg",
+   "data/img/b57f7c37fffb6de7.jpg",
+   "data/img/f695d7eb33c85e6c.jpg",
+   "data/img/bd92e49b168ead20.jpg",
+   "data/img/9f189a0c4ee37f84.jpg",
+   "data/img/392a2d89e5336a32.jpg",
+   "data/img/9a0d103c2437365a.jpg",
+   "data/img/e2cb295f788939dc.jpg",
+   "data/img/e9408511686ee940.jpg",
+   "data/img/9515faaaccbd699b.jpg",
+   "data/img/b531dc547c5a8bca.jpg",
+   "data/img/a4751a59f565d401.jpg",
+   "data/img/cb843e34d86debfd.jpg",
+   "data/img/8217779085a1a7db.jpg",
+   "data/img/f2574d9cf027fc59.jpg",
+   "data/img/02fefce9aa9bf788.jpg",
+   "data/img/23ba8d9df6fc139b.jpg",
+   "data/img/5dc0174864889c73.jpg",
+   "data/img/00d89f96d6eb2882.jpg",
+   "data/img/2fba73fd202ebb84.jpg"
+  ],
+  "videos": [],
+  "updated": 1796916048
+ },
+ {
+  "id": 983,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Đăng Lưu",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Phan Đăng Lưu Phú Nhuân\nBan công 6tr8\nThang máy",
+  "images": [
+   "data/img/hd_44877aa9f1ce201c.jpg",
+   "data/img/hd_4b5a77c37c8580e3.jpg",
+   "data/img/hd_0203bdddffe1ad7f.jpg",
+   "data/img/hd_51085ed0ad820382.jpg",
+   "data/img/hd_5e0c218b7d2840d4.jpg",
+   "data/img/hd_7e2ad88760f8f44d.jpg",
+   "data/img/hd_0f51d0f1694cfd84.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_5c5fc9f730803b0b.mp4",
+    "poster": "data/vid/v_5c5fc9f730803b0b.jpg"
+   }
+  ],
+  "updated": 1796915967
+ },
+ {
+  "id": 982,
+  "price": 6800000,
+  "price_max": 6800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 7",
+  "street": "Chu Văn An",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng",
+   "bảo vệ"
+  ],
+  "description": "246 Dương Quảng Hàm\nĐịa chỉ: Chu Văn An, P7, Bình Thạnh\nGiá: 6tr8 1/1 ở đc\nCọc 1.5 tháng\nĐiện 4k/kw\nNước 100k/người\nPhí dịch vụ: 200k/phòng\nFree 1 xe\nKo nuôi pet\nCó giặt sấy, hẻm oto, yên tĩnh, an ninh",
+  "images": [
+   "data/img/hd_dcede9dfe4e9ab9a.jpg",
+   "data/img/hd_cfadbef519d6dd65.jpg",
+   "data/img/hd_15e20a82767fea49.jpg",
+   "data/img/hd_2495e876ed251cde.jpg",
+   "data/img/0c5a127c85628c43.jpg",
+   "data/img/258ca9c2375fc753.jpg",
+   "data/img/3dfa0c8795985915.jpg",
+   "data/img/007b3015e8a5f197.jpg",
+   "data/img/4283f0bbb24946f3.jpg",
+   "data/img/ae9c7e6b2b0651e9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796915897
+ },
+ {
+  "id": 981,
+  "price": 5500000,
+  "price_max": 5900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "chỗ để xe",
+   "bảo vệ"
+  ],
+  "description": "Bình Lợi Bình Thạnh\n5tr6\nThang máy hầm xe bảo vệ\nBình Lợi Bình Thạnh\n5tr9\nThang máy hầm xe bảo vệ\n5tr5 ban công\n2 khu vực ngủ\nThang máy\nFull nội thất",
+  "images": [
+   "data/img/hd_1cb68b990531b474.jpg",
+   "data/img/hd_6e39a16616bab9a7.jpg",
+   "data/img/hd_ac988cc3db36ecb6.jpg",
+   "data/img/hd_ca4c73efb3431cd6.jpg",
+   "data/img/hd_8b33ebbd4ed9a759.jpg",
+   "data/img/hd_a172b9f054d2e395.jpg",
+   "data/img/hd_8057086e9397966e.jpg",
+   "data/img/hd_76b450997d7a10cf.jpg",
+   "data/img/ff633d8cc32cfae6.jpg",
+   "data/img/59f798683f8cf5e3.jpg",
+   "data/img/6915aee165f47c5e.jpg",
+   "data/img/d35e38dcb6d96453.jpg",
+   "data/img/a709c4ec33a3ffff.jpg",
+   "data/img/c58540168e044419.jpg",
+   "data/img/0ed901ad9c46a390.jpg",
+   "data/img/e16ec6f42ab44835.jpg",
+   "data/img/2bdba98b6a409be9.jpg",
+   "data/img/ff99fbc6d59a1ce0.jpg",
+   "data/img/dad8216ca1f072df.jpg",
+   "data/img/303e67fa27433abf.jpg",
+   "data/img/a6f3d846ca9070e6.jpg",
+   "data/img/35e9de5558649663.jpg",
+   "data/img/24c1058e4e44d3ff.jpg",
+   "data/img/66e6350d3651c3b2.jpg",
+   "data/img/f80e28b6cd63be1a.jpg",
+   "data/img/875174a8d0ed964c.jpg",
+   "data/img/a59d3725b135b9f4.jpg",
+   "data/img/f34091b3876dd991.jpg",
+   "data/img/c2363c77cc21e5d2.jpg",
+   "data/img/04cdd00ac5e6c07a.jpg",
+   "data/img/db1786a5f56c6229.jpg",
+   "data/img/c4f67b14d50c2554.jpg",
+   "data/img/abc6937f577a82aa.jpg",
+   "data/img/eb334953afe809f3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796915827
+ },
+ {
+  "id": 980,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "135 nguyễn hữu cảnh\n6tr5",
+  "images": [
+   "data/img/hd_5568c6a2cffa68c5.jpg",
+   "data/img/hd_374abda27341b783.jpg",
+   "data/img/hd_5685a2ad65cefc53.jpg",
+   "data/img/hd_06e958f043843d44.jpg",
+   "data/img/hd_e1ab75b6be82781b.jpg",
+   "data/img/hd_2e9eff22dad81fba.jpg",
+   "data/img/hd_9f0a7f91d885b48b.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_dd29a082e321557a.mp4",
+    "poster": "data/vid/v_dd29a082e321557a.jpg"
+   }
+  ],
+  "updated": 1796915746
+ },
+ {
+  "id": 978,
+  "price": 7200000,
+  "price_max": 7200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bạch Đằng",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng"
+  ],
+  "description": "Bạch Đằng Bình Thạnh\n7tr2\nMáy giặt riêng",
+  "images": [
+   "data/img/hd_65f83bf273ad34b5.jpg",
+   "data/img/hd_635eac7c08845b5e.jpg",
+   "data/img/hd_23cfa041e1fa1475.jpg",
+   "data/img/hd_e0c0ba1b29a9b7a0.jpg"
+  ],
+  "videos": [],
+  "updated": 1796915712
+ },
+ {
   "id": 977,
   "price": 3000000,
   "price_max": 4200000,
