@@ -1,5 +1,43 @@
 [
  {
+  "id": 1036,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Võ Duy Ninh",
+  "type": null,
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "6tr5 cửa số\nThang máy\nFull nội thất\nCó máy giặt sấy\nVõ Duy Ninh Bình Thạnh\n22:39 x",
+  "images": [
+   "data/img/hd_8b6ca66ee3fc4ddd.jpg",
+   "data/img/hd_862434c329182daa.jpg",
+   "data/img/hd_0215c2fe871a2e28.jpg",
+   "data/img/hd_32f182cecb666611.jpg",
+   "data/img/hd_e1c4c5e353a40779.jpg",
+   "data/img/hd_29d314d6bfb3dfcf.jpg",
+   "data/img/hd_e4383ea066e2667b.jpg",
+   "data/img/hd_07cdba3956cc12ad.jpg",
+   "data/img/a75dc43bd840bd5c.jpg",
+   "data/img/2ef78b9f13edafc3.jpg",
+   "data/img/9ab20eaf9b5f9345.jpg"
+  ],
+  "videos": [],
+  "updated": 1796944332
+ },
+ {
   "id": 1034,
   "price": 15000000,
   "price_max": 15000000,
