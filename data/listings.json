@@ -1,5 +1,87 @@
 [
  {
+  "id": 996,
+  "price": 4200000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Hiếc",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Số 9 Bình Lợi - Bình Thạnh\nBan công máy giặt riêng\nThang máy, nhà xe rộng.\nĐiện 4k\nNước 100k/1ng\nDv 250k/1phong\nXe free\nGiá 5tr5\n352 NGUYÊN XÍ - BÌNH THẠNH\n4tr2 full đồ\nTiện ích\nNhà có thang máy\nNhà xe cực rộng\nMáy giặt, sấy chung tại tầng trệt\nChi phí\nDién: 4.000d/kWh\nNước: 100.000đ/người\nDịch vụ: 150.000đ/phòng\nXe: 100.000đ/chiếc",
+  "images": [
+   "data/img/hd_4b8678c344802193.jpg",
+   "data/img/hd_fae8587e104f931b.jpg",
+   "data/img/hd_93a590e479021a41.jpg",
+   "data/img/hd_0e7683c2c0df5223.jpg",
+   "data/img/hd_17081ef30b9c2a37.jpg",
+   "data/img/hd_21c721f5b75a68f8.jpg",
+   "data/img/hd_837b5ad30f2c1c02.jpg",
+   "data/img/6d62bec6f195ec97.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917015
+ },
+ {
+  "id": 994,
+  "price": 4600000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Gò Vấp",
+  "ward": "Phường 5",
+  "street": "Xô Viết Nghệ Tĩnh",
+  "type": null,
+  "layout": "Studio",
+  "layouts": [
+   "Studio"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [],
+  "description": "549 XVNT BÌNH THẠNH\n4tr6\n1⁄1ở äc\n213 nguyễn gia trí bình thạnh\n5tr8\nT1/1 trống\n3 416 DƯƠNG QUẢNG HÀM, P5, GÒ VẤP\n4tr6\nThang máy",
+  "images": [
+   "data/img/hd_942f5c591ce4c051.jpg",
+   "data/img/hd_3092effc7a5dbdb5.jpg",
+   "data/img/hd_c66e1cdef5401e50.jpg",
+   "data/img/hd_0aae285a907decaa.jpg",
+   "data/img/hd_fce5869fcce1bfb6.jpg",
+   "data/img/hd_5568c6a2cffa68c5.jpg",
+   "data/img/hd_374abda27341b783.jpg",
+   "data/img/83a4be39609ba492.jpg",
+   "data/img/7d18810c3a2c2375.jpg",
+   "data/img/f626a184b593fa03.jpg",
+   "data/img/ed4628096abebc28.jpg",
+   "data/img/1b88beb9475eba10.jpg",
+   "data/img/2a8ff5f5b164e2d9.jpg",
+   "data/img/7c40f8322e786325.jpg",
+   "data/img/b2acd8024c686b3e.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_a2e7c599117d55e6.mp4",
+    "poster": "data/vid/v_a2e7c599117d55e6.jpg"
+   }
+  ],
+  "updated": 1796916918
+ },
+ {
   "id": 990,
   "price": 5500000,
   "price_max": 5500000,
