@@ -1,5 +1,253 @@
 [
  {
+  "id": 1004,
+  "price": 16000000,
+  "price_max": 16000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 28/1",
+  "available_date": "2027-01-28",
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Khánh - Apex Saigon Living\n16tr ban công\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nĐiện Biên Phủ\n28/1 trống\nCó nhận ngắn hạn qua Tết",
+  "images": [
+   "data/img/hd_8ced2c786ee52d1c.jpg",
+   "data/img/hd_129fcee41fa6f4ab.jpg",
+   "data/img/hd_d39fc74f730026ab.jpg",
+   "data/img/hd_0950211de3b1fcd6.jpg",
+   "data/img/hd_72d6e54b913c0f06.jpg",
+   "data/img/hd_005929b86f45e129.jpg",
+   "data/img/hd_93df675a85b694d7.jpg",
+   "data/img/hd_9d4318aa1f11eb77.jpg",
+   "data/img/3b5e1ee5c44f1e0a.jpg",
+   "data/img/8dcb306b78ea23f3.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917849
+ },
+ {
+  "id": 1003,
+  "price": 7500000,
+  "price_max": 7500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "ftr 7tr5 ban công\n1PN tách bếp\nFull nội thất\nPhòng mới\nPhạm Văn Đồng",
+  "images": [
+   "data/img/hd_fdd1654fbc2b1636.jpg",
+   "data/img/hd_98676ab11fa8cf95.jpg",
+   "data/img/hd_8f991a8c65aa2513.jpg",
+   "data/img/hd_df6d01cfb50cfc2d.jpg",
+   "data/img/hd_f8bb7b2ce47ca45f.jpg",
+   "data/img/hd_27306bd415c9e14b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917794
+ },
+ {
+  "id": 1002,
+  "price": 10900000,
+  "price_max": 10900000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Đặng Thùy Trâm",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Khánh - Apex Saigon Living\n10tr9 ban công\n1PN tách bếp\nThang máy\nFull nội thất\nMáy giặt riêng\nĐặng Thùy Trâm",
+  "images": [
+   "data/img/hd_8a5c3889d332eb1a.jpg",
+   "data/img/hd_f9cfa855434e9bc8.jpg",
+   "data/img/hd_a64d66701131cc19.jpg",
+   "data/img/hd_ff72bacc78788c3d.jpg",
+   "data/img/hd_3daf84ff17ca0464.jpg",
+   "data/img/hd_69f8de500f13bcf8.jpg",
+   "data/img/hd_d63b45a3485a900c.jpg",
+   "data/img/hd_94f3bc4720b26d32.jpg",
+   "data/img/06246a1760719f77.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917719
+ },
+ {
+  "id": 1001,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "12tr cửa sổ\n1PN tách bếp\nFull nội thất\nMáy giặt riêng\nĐiện Biên Phủ\n30/12 trống",
+  "images": [
+   "data/img/hd_d2d809b39c5ac906.jpg",
+   "data/img/hd_3b406055fa07f103.jpg",
+   "data/img/hd_283c138c7f5b5eb2.jpg",
+   "data/img/hd_496a21dc7ef5fd9f.jpg",
+   "data/img/hd_b7500cf68a598970.jpg",
+   "data/img/hd_961c9b2a05c604c7.jpg",
+   "data/img/hd_09488ea099fd1fab.jpg",
+   "data/img/hd_6b25a1b5278438b7.jpg",
+   "data/img/aceea31cfb9017c4.jpg",
+   "data/img/5f36574549cca08d.jpg",
+   "data/img/7c39fb91b7a06425.jpg",
+   "data/img/ef20c4072bef4750.jpg",
+   "data/img/a421c668966a7a35.jpg",
+   "data/img/09a865fc3f139345.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917650
+ },
+ {
+  "id": 1000,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Thích Bửu Đăng",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "10tr ban công\n1PN tách bếp\nFull nội thất\nThích Bửu Đăng",
+  "images": [
+   "data/img/hd_66e8d305e4962114.jpg",
+   "data/img/hd_267e716b819474f4.jpg",
+   "data/img/hd_4bfb64c38c8cc814.jpg",
+   "data/img/hd_9c1a17627cb679be.jpg",
+   "data/img/hd_4262e01c635f783d.jpg",
+   "data/img/hd_a82889085f762319.jpg",
+   "data/img/hd_0dd8a073a23bc452.jpg",
+   "data/img/hd_998307470647dbf6.jpg",
+   "data/img/8b93beb8d74abcd2.jpg",
+   "data/img/29f5ae4aba0b1241.jpg",
+   "data/img/2c86825d4312e633.jpg",
+   "data/img/c811fad3a9dbd050.jpg",
+   "data/img/2bd79cb0a65d1fea.jpg",
+   "data/img/86919ede062303c9.jpg",
+   "data/img/4159c9b3bd87a7b3.jpg",
+   "data/img/44644fe9f800188c.jpg",
+   "data/img/59485d2fd7366d06.jpg",
+   "data/img/5c6d8680dbc9f234.jpg",
+   "data/img/a0f104f54c39d031.jpg",
+   "data/img/8bf2ebeb25ee0a8f.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917580
+ },
+ {
+  "id": 999,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nơ Trang Long",
+  "type": "căn hộ",
+  "layout": "1PN",
+  "layouts": [
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "6tr5 cửa sổ\n1PN tách bếp\nFull nội thất\nNơ Trang Long",
+  "images": [
+   "data/img/hd_8ca246bf82be9f37.jpg",
+   "data/img/hd_ed4d8434c668bd32.jpg",
+   "data/img/hd_9b6f415ecc15607a.jpg",
+   "data/img/hd_884007327ff7d7c1.jpg",
+   "data/img/hd_59d4438ef70ecf7c.jpg",
+   "data/img/hd_7b9da694146368e2.jpg",
+   "data/img/hd_01d5d4e7f0c0566b.jpg",
+   "data/img/hd_710eac72b90672ea.jpg",
+   "data/img/1bc091ced180e7c6.jpg",
+   "data/img/f3aa228544b1e948.jpg",
+   "data/img/23bcac83690f7f71.jpg",
+   "data/img/a2e65b7f84344e32.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917512
+ },
+ {
   "id": 997,
   "price": 9200000,
   "price_max": 9200000,
@@ -9658,44 +9906,6 @@
   "src": "kho"
  },
  {
-  "id": 6381,
-  "price": 12000000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Điện Biên Phủ",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "full nội thất",
-   "máy lạnh",
-   "tủ lạnh",
-   "bếp",
-   "giờ giấc tự do",
-   "bảo vệ",
-   "vân tay"
-  ],
-  "description": "Full nội thất gồm: máy lạnh, tủ quần áo, giường, nệm, bộ bàn + ghế học, 1 bộ bàn ghế ăn, tủ lạnh, máy giặt riêng, máy nước nóng, kệ bếp trên dưới, cây nước nóng, wifi riêng tầng, khoá vân tay...\nCó Bảo vệ 24/24. An ninh tốt, miễn phí quản lý, bảo trì....\nKhu vực trung tâm quận, thuận tiện di chuyển các quận khác.\nGiờ giấc tự do, không chung chủ\nĐiện 4k, nước 100k/người, DV 200k\nCọc 1.5th",
-  "images": [
-   "data/img/kv_a4f639bad0ce0555.jpg",
-   "data/img/kv_9d38415e534e92c9.jpg",
-   "data/img/kv_7df357072f77aef5.jpg"
-  ],
-  "videos": [],
-  "updated": 1796726100,
-  "src": "kho"
- },
- {
   "id": 6388,
   "price": 6500000,
   "price_max": null,
@@ -19036,34 +19246,6 @@
   ],
   "videos": [],
   "updated": 1796289240,
-  "src": "kho"
- },
- {
-  "id": 6325,
-  "price": 11900000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Điện Biên Phủ",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Giá thuê 11.000 - 13.000\nCho thuê ngắn hạn tăng giá",
-  "images": [
-   "data/img/kv_8463a37ebe62cae0.jpg",
-   "data/img/kv_592a8c7e2600cc80.jpg"
-  ],
-  "videos": [],
-  "updated": 1796288940,
   "src": "kho"
  },
  {
