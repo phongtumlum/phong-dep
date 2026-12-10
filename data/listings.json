@@ -1,5 +1,235 @@
 [
  {
+  "id": 1026,
+  "price": 12000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Điện Biên Phủ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "Dia chỉ : Điện Biên Phủ,BÌNH THẠNH\n12.000.000\nChính sách dịch vụ và quy định của tòa nhà\nĐiện: 4k/kwh\nNước: 150k/ng\nDịch Vụ: 200k/phòng\nSố người ở tối đa: 3 người\nXe: 100k/ xe\nThú cưng: Được nuôi mèo( cọc 1.5 tháng, có cam kết)\nNội Thất Bao Gồm\nGiường nệm\ntủ quần áo\nkệ bếp , bếp tử\nBàn ghế\nMáy giặt\nMáy lạnh\nTủ Lạnh\nmáy nóng lạnh\nChính sách cọc và thanh toán tiền nhà\nBổ sung sau 3 Ngày\nThời gian giữ phòng tối đa là 7 ngay kể từ ngày phát sinh cọc.\nKhách hàng vào thanh toán đủ tiền cọc và tiền nhà từ khi ở tới cuối tháng\nTrường hợp khách bỏ cọc thì trừ số ngày giữ phòng sau đó chia đôi",
+  "images": [
+   "data/img/hd_d2d809b39c5ac906.jpg",
+   "data/img/hd_3b406055fa07f103.jpg",
+   "data/img/hd_283c138c7f5b5eb2.jpg",
+   "data/img/hd_b7500cf68a598970.jpg",
+   "data/img/hd_09488ea099fd1fab.jpg",
+   "data/img/hd_82e065f4473b9666.jpg",
+   "data/img/hd_fd875dff702c2a44.jpg",
+   "data/img/hd_b04b2ba22ea6b8c9.jpg",
+   "data/img/987e7ce0b2a38ee9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919972
+ },
+ {
+  "id": 1025,
+  "price": 5000000,
+  "price_max": 5000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Văn Đậu",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Văn Đậu, Bình Thạnh .\nPhòng trống sẵn: G01\nGiá : 5.000.000\nDién : 4.000d\nNước : 100.000đ/ Người/ Tháng\nDịch vụ: 200.000/ Tháng\nFree : 2 xe",
+  "images": [
+   "data/img/hd_5cdf8bf95627d050.jpg",
+   "data/img/hd_84288272afe38d97.jpg",
+   "data/img/hd_f226a661f8bf1b0c.jpg",
+   "data/img/hd_f28aa5a7e61aa3af.jpg",
+   "data/img/hd_1563636a70a193d9.jpg",
+   "data/img/hd_c58c2ea52eada2b9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919919
+ },
+ {
+  "id": 1024,
+  "price": 10000000,
+  "price_max": 10000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 2",
+  "street": "Yên Thế",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Yên Thế, p2 quận Tân Bình\n10.000.000\nTòa nhà thang bộ, ra vào vân tay, camera an ninh 24/24\nNội Thất: y hình\nChính sách dịch vụ và quy định của tòa nhà\nĐiện: 4.000.đ/kwh\nNước: 100k/người\nDịch vụ: 200k/phòng\nXe: FREE 2 xe\ncó nhận xe điện, khách nước ngoài, khách nuôi pet, có xuất VAT",
+  "images": [
+   "data/img/hd_a0e19a9ce2b7ea72.jpg",
+   "data/img/hd_f4042ffad7c3edaa.jpg",
+   "data/img/hd_c3afdc8a128181a2.jpg",
+   "data/img/hd_8ba8e451f727c65a.jpg",
+   "data/img/hd_b3cfc4485871e5a8.jpg",
+   "data/img/hd_ba82e53208062b52.jpg",
+   "data/img/hd_91e65c74c9e8186a.jpg",
+   "data/img/hd_1f1743de57c794ae.jpg",
+   "data/img/7f972d7bbc123f7e.jpg",
+   "data/img/63edcb8ee485ed17.jpg",
+   "data/img/fc0080f9b372535a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_13e2ae3259954d83.mp4",
+    "poster": "data/vid/v_13e2ae3259954d83.jpg"
+   }
+  ],
+  "updated": 1796919831
+ },
+ {
+  "id": 1023,
+  "price": 4000000,
+  "price_max": 12000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Nguyễn Cửu Vân",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Nguyễn Cửu Vân, Bình Thạnh\n101 - Studio ban công\nGiá: 12tr ( có thương lượng)\nĐang trống\nĐiện 4000k/kwh\nNước 100k/ng\nDịch vụ 200k/phòng\nXe free 1 chiếc, chiếc thứ 2 100k/chiếc\nCọc 1,5 tháng\nPhí 50/80",
+  "images": [
+   "data/img/hd_856df9f3f00f20c8.jpg",
+   "data/img/hd_6376c94324ed6a48.jpg",
+   "data/img/hd_5077dfc02c0b28c9.jpg",
+   "data/img/hd_f06730de5949161e.jpg",
+   "data/img/hd_3bfeb91cf4c36ebf.jpg",
+   "data/img/hd_9a41e1f8d9af9c9d.jpg",
+   "data/img/hd_994aafa4d93e73de.jpg",
+   "data/img/hd_60747c8b6df9c66b.jpg",
+   "data/img/dbb2b8642a2da5ce.jpg",
+   "data/img/c8987ae347be7c3b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919757
+ },
+ {
+  "id": 1022,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 20",
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Phòng ban công: Mã phòng : P.20†1 ( lầu 2 thang bộ )\nNhà nơ trang long bình thạnh\nGiá: 7tr thương lượng\nĐiện: 4k/kwh\nsNước: 100k/người/tháng\nDịch vụ: 200k/phòng/tháng\nsFree 2 xe\nA Full nội thất\nKhông xe điện",
+  "images": [
+   "data/img/hd_8ae0f454b3dd7abe.jpg",
+   "data/img/hd_008bc6a905e7b218.jpg",
+   "data/img/hd_ac3328e590c435f0.jpg",
+   "data/img/hd_087d398210d26464.jpg",
+   "data/img/hd_6b2a49663171b036.jpg",
+   "data/img/hd_2dc7629bd49d2a82.jpg",
+   "data/img/hd_e31758dac0ee16ec.jpg",
+   "data/img/hd_85c0bc5aae8f35cd.jpg",
+   "data/img/1294f1a7f4fa836c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919681
+ },
+ {
+  "id": 1021,
+  "price": 13500000,
+  "price_max": 13500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường 6",
+  "street": "Hoàng Văn Thụ",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "full nội thất"
+  ],
+  "description": "Mã P06 Phòng Ngủ một khách Trống sẵn cao cấp - Hoàng Văn Thụ Tân Bình 30/10 trống\nGiá: 13.5tr\nNước 150k/ người\nĐiện: 4k\nPhí QI: 200k cho 2 người\nXe: 100k\nThang máy, full nội thất cao cấp như hình anhe.\nAe lấp nhé",
+  "images": [
+   "data/img/hd_0218179c7cf48412.jpg",
+   "data/img/hd_3aa67d2420a09c63.jpg",
+   "data/img/hd_4c1d95de2527a7c8.jpg",
+   "data/img/hd_4e82271aaf87b008.jpg",
+   "data/img/hd_1fe80e0387297f95.jpg",
+   "data/img/hd_88195512401bb74e.jpg",
+   "data/img/hd_051033b879626305.jpg",
+   "data/img/hd_30cba48dfea0e0a3.jpg",
+   "data/img/ef2cc9d7e420d838.jpg"
+  ],
+  "videos": [],
+  "updated": 1796919605
+ },
+ {
   "id": 1020,
   "price": 10000000,
   "price_max": 10000000,
@@ -3151,40 +3381,6 @@
   ],
   "videos": [],
   "updated": 1796878920,
-  "src": "kho"
- },
- {
-  "id": 5422,
-  "price": 5000000,
-  "price_max": 6500000,
-  "price_deal": null,
-  "area": null,
-  "district": "Bình Thạnh",
-  "ward": null,
-  "street": "Nguyễn Văn Đậu",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất",
-   "chỗ để xe",
-   "nuôi thú cưng"
-  ],
-  "description": "Cọc 1 tháng\nFull nội thất\nKhông có chỗ để xe\nNước ngoài\nCho nuôi mèo",
-  "images": [
-   "data/img/kv_b14b81005b6cc023.jpg",
-   "data/img/kv_ed05a597f0a6fc7e.jpg",
-   "data/img/kv_ce9e5a5446815f10.jpg"
-  ],
-  "videos": [],
-  "updated": 1796878860,
   "src": "kho"
  },
  {
@@ -55819,37 +56015,6 @@
   ],
   "videos": [],
   "updated": 1793511480,
-  "src": "kho"
- },
- {
-  "id": 5309,
-  "price": 13500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Hoàng Văn Thụ",
-  "type": "căn hộ",
-  "layout": "2PN",
-  "layouts": [
-   "2PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "full nội thất"
-  ],
-  "description": "Nước 150k/người\nĐiện 4k\nPhí quản lý 200k cho 2 người\nXe 100k\nThang máy\nFull nội thất cao cấp",
-  "images": [
-   "data/img/kv_e9ce7c6f20e6eee8.jpg",
-   "data/img/kv_d36d3813345ceb52.jpg",
-   "data/img/kv_7dd47910eb719447.jpg"
-  ],
-  "videos": [],
-  "updated": 1793511360,
   "src": "kho"
  },
  {
