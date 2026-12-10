@@ -1,5 +1,76 @@
 [
  {
+  "id": 1029,
+  "price": 2000000,
+  "price_max": 2000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Nguyễn Đình Chiều",
+  "type": "căn hộ",
+  "layout": "3PN",
+  "layouts": [
+   "3PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "3PN - 3WC Nguyễn Đình Chiều Q3 gần Q10, Q5\nGIẢM 2tr TRONG THÁNG 12/2026\nban công\nMã căn hộ: T03209",
+  "images": [
+   "data/img/hd_84e89c85316df248.jpg",
+   "data/img/hd_0b0497ad64f6215a.jpg",
+   "data/img/hd_bcfa2923e4146fd9.jpg",
+   "data/img/hd_7dd1d703f8a6b345.jpg",
+   "data/img/hd_4702b92ea346e730.jpg",
+   "data/img/hd_410cdf26141d27c7.jpg",
+   "data/img/hd_41ad5379f04fec9d.jpg",
+   "data/img/hd_ad2486665d3b091d.jpg",
+   "data/img/afc2b9c4fd26cb34.jpg",
+   "data/img/261fea403d16703b.jpg"
+  ],
+  "videos": [],
+  "updated": 1796920195
+ },
+ {
+  "id": 1028,
+  "price": 14000000,
+  "price_max": 14000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 4",
+  "ward": null,
+  "street": "Tôn Đản",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [],
+  "description": "14tr 2PN - 1WC Tôn Đản Q4 gần Q5, Q1\nthang máy\nTrống sẵn\nMã căn hộ: T04074201",
+  "images": [
+   "data/img/hd_4cd8dba60c876df7.jpg",
+   "data/img/hd_b8bd93c479b3e8c3.jpg",
+   "data/img/hd_94c1b2d3987ce9f1.jpg",
+   "data/img/hd_8e13d14d905d7c81.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_1b05ed82d920f05d.mp4",
+    "poster": "data/vid/v_1b05ed82d920f05d.jpg"
+   }
+  ],
+  "updated": 1796920151
+ },
+ {
   "id": 1026,
   "price": 12000000,
   "price_max": 12000000,
