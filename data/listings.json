@@ -1,5 +1,289 @@
 [
  {
+  "id": 1048,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Ngyễn Văn Cử",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "P.201 nhà 02 Nguyễn Văn Cừ Quận 1",
+  "images": [],
+  "videos": [],
+  "updated": 1796945529
+ },
+ {
+  "id": 1047,
+  "price": 4800000,
+  "price_max": 4800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Tủ Lạnh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "tủ lạnh"
+  ],
+  "description": "be cm + Kô Bép 4.800.000 Mr. Thịnh\nBèn Ghỗ + Máy Nước Nóng l",
+  "images": [],
+  "videos": [],
+  "updated": 1796945528
+ },
+ {
+  "id": 1045,
+  "price": 5700000,
+  "price_max": 5700000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 1",
+  "ward": null,
+  "street": "Mạc Đỉnh Chi",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Mạc Đỉnh Chi, Dakao, Quận 1\n201: 5.700.000 ( studio ban công )\nĐiện 4k, nước 100k/ng, dv200k/p ( ở từ 3ng 300k), sấy 50k/ng, xe free",
+  "images": [
+   "data/img/hd_e54691a32818b655.jpg",
+   "data/img/hd_23b2a5aaea69be26.jpg",
+   "data/img/hd_600a0415e67fb93a.jpg",
+   "data/img/hd_606eb488a3541f53.jpg",
+   "data/img/hd_eb3e07165f07deff.jpg",
+   "data/img/hd_8bbfe301c203fe8c.jpg",
+   "data/img/hd_88b7e38ed0e08f47.jpg",
+   "data/img/hd_322e0d9f76f78a13.jpg",
+   "data/img/cd568490ceedaf8d.jpg",
+   "data/img/af89a46ca29f8bf7.jpg",
+   "data/img/6cf07811c4afbb9b.jpg",
+   "data/img/9482757d3b747456.jpg"
+  ],
+  "videos": [],
+  "updated": 1796945460
+ },
+ {
+  "id": 1044,
+  "price": 5800000,
+  "price_max": 5800000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Kỳ Đồng",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Địa Chỉ: Kỳ Đồng - Q3\nPhòng trệt ( coa cửa sổ và cửa sau có sân riêng nhỏ sau ) : 5tr8/ tháng - Full NT ( máy giặt riêng new thùng )",
+  "images": [
+   "data/img/hd_3e20c981eaa629e6.jpg",
+   "data/img/hd_45e3551664708b42.jpg",
+   "data/img/hd_cea248370356d5bf.jpg",
+   "data/img/hd_be4ae0840cbc1f9a.jpg",
+   "data/img/hd_9aad7743bd816488.jpg",
+   "data/img/hd_325eb42d7a5acfc0.jpg",
+   "data/img/hd_eb5bd6b1016167cb.jpg",
+   "data/img/hd_e42736a9152d1245.jpg"
+  ],
+  "videos": [],
+  "updated": 1796945386
+ },
+ {
+  "id": 1043,
+  "price": 5500000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": 100.0,
+  "district": "Quận 1",
+  "ward": "Phường Đakao",
+  "street": "Sau Căn Mặt Tiền",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "full nội thất",
+   "chỗ để xe",
+   "giờ giấc tự do",
+   "nuôi thú cưng",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Mạc Đĩnh Chi, P.ĐaKao, Quận 1\nMã phòng: 1.1, giếng trời, đầy đủ nội thất\nGiá: 5.5tr/ 1 người, 6tr/ 2 người\nVỊ trí sau căn mặt tiền, cách công viên Lê Văn Tám 100m\nĐiện 4k/kw, nước 100k/ người, wifi 100k/phòng, phí dịch vụ ( giặt đồ, rác, để xe) 100k\nGiờ giấc tự do, ra vào khoá vân tay, camera an ninh yên tĩnh. Có khu sân vườn rộng rãi, khu phơi đồ riêng\nNhận ở tối đa 2 người, được nuôi Pet nhỏ\nKhách xem nhà liên hệ trước 30p",
+  "images": [
+   "data/img/hd_924b50134a6a6347.jpg",
+   "data/img/hd_b65ce7378e92050e.jpg",
+   "data/img/hd_97bc75f224808793.jpg",
+   "data/img/hd_78628c427527b681.jpg",
+   "data/img/hd_24cb3a5a60f992c1.jpg",
+   "data/img/hd_f1884a61f038e40e.jpg",
+   "data/img/hd_f0d15101ff57574e.jpg",
+   "data/img/hd_865664026b719bc9.jpg"
+  ],
+  "videos": [],
+  "updated": 1796945312
+ },
+ {
+  "id": 1041,
+  "price": 4200000,
+  "price_max": 4200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 3",
+  "ward": null,
+  "street": "Trần Văn Đang",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt chung",
+   "gác",
+   "máy lạnh",
+   "bếp"
+  ],
+  "description": "Trần Văn Đang, P†1, Q3\n203 TVD - Phòng duplex cửa số trời --> 4tr200\nPhòng Trống Sẵn\nNội thất: máy lạnh, tủ bếp, máy giặt chung\nĐiện: 4000 đ/kwh\nNước: 100k/người\nDịch vụ : 150.000/phòng\nXe: 100k/chiếc\nyy HD 6t-12t",
+  "images": [
+   "data/img/2eb2842c76150b7f.jpg",
+   "data/img/hd_96d048cef223b4cd.jpg",
+   "data/img/hd_c48b57583e8c88ab.jpg",
+   "data/img/hd_465a7ec34bc9ee11.jpg",
+   "data/img/hd_6360f9d48f284606.jpg",
+   "data/img/hd_4da7ae4d97c49bc2.jpg",
+   "data/img/hd_a8a7d99e0062b87c.jpg"
+  ],
+  "videos": [],
+  "updated": 1796945178
+ },
+ {
+  "id": 1040,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Hoa Cúc",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "full nội thất"
+  ],
+  "description": "Hoa Cúc, Quận Phú Nhuận Cầu Kiệu đối diện Co.op mart Phan Xích Long\nP302 1 phòng ngủ (1pn)\nGiá chốt: 6tr\nFull nội thất, máy giặt riêng\nĐiện 4k, nước 100k/người, pdv 200k/phòng, free 1 xe\nThưởng nóng 1.000.000đ (hđ 12th)",
+  "images": [
+   "data/img/hd_785044996baeb1e9.jpg",
+   "data/img/hd_af84c37b06708ed5.jpg",
+   "data/img/hd_00c5c9949e71753b.jpg",
+   "data/img/hd_ba65d788b7d45077.jpg",
+   "data/img/hd_83019843c89b6948.jpg",
+   "data/img/hd_641a1dd1bd4b42a3.jpg",
+   "data/img/hd_9a8c2659edc1d5b1.jpg",
+   "data/img/c49bc278f14015e1.jpg",
+   "data/img/7ac0f36ceb92979a.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_7e7318e69114f509.mp4",
+    "poster": "data/vid/v_7e7318e69114f509.jpg"
+   }
+  ],
+  "updated": 1796945080
+ },
+ {
+  "id": 1039,
+  "price": 5200000,
+  "price_max": 5200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": null,
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Thưởng nóng 500.000\n20/41 cô bắc phú nhuận\np101\ngiá thuê : 5tr2\nđiện 4k nước 100 dịch vụ 150\nfree 1 xe",
+  "images": [
+   "data/img/hd_3f25eda3c9ba360d.jpg",
+   "data/img/hd_40c87ffb2a04a68c.jpg",
+   "data/img/hd_b3fa76f522c37928.jpg",
+   "data/img/hd_3298b070b2ccf43a.jpg",
+   "data/img/hd_68d62e78337b001c.jpg",
+   "data/img/hd_cca9dee89eb167c0.jpg",
+   "data/img/hd_1186e43304889427.jpg"
+  ],
+  "videos": [],
+  "updated": 1796945021
+ },
+ {
   "id": 1038,
   "price": 8000000,
   "price_max": 8000000,
@@ -51479,40 +51763,6 @@
   ],
   "videos": [],
   "updated": 1794202860,
-  "src": "kho"
- },
- {
-  "id": 5644,
-  "price": 5800000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 3",
-  "ward": null,
-  "street": "Kỳ Đồng",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 1/12",
-  "available_date": "2026-12-01",
-  "amenities": [
-   "máy giặt riêng",
-   "cửa sổ",
-   "full nội thất"
-  ],
-  "description": "Có cửa sổ và cửa sau có sân riêng nhỏ sau\nFull nội thất\nMáy giặt riêng mới thùng\nTrống 1/12/2026",
-  "images": [
-   "data/img/kv_fc07d540a6140430.jpg",
-   "data/img/kv_19398edc72b0a9f2.jpg",
-   "data/img/kv_3eec6ffa1400b8f4.jpg"
-  ],
-  "videos": [],
-  "updated": 1794202620,
   "src": "kho"
  },
  {
