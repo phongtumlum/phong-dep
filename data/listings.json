@@ -1224,9 +1224,14 @@
    "data/img/hd_17081ef30b9c2a37.jpg",
    "data/img/hd_21c721f5b75a68f8.jpg",
    "data/img/hd_837b5ad30f2c1c02.jpg",
-   "data/img/6d62bec6f195ec97.jpg"
+   "data/img/hd_ea851fa1754aa803.jpg"
   ],
-  "videos": [],
+  "videos": [
+   {
+    "src": "data/vid/v_12602b939e458d40.mp4",
+    "poster": "data/vid/v_12602b939e458d40.jpg"
+   }
+  ],
   "updated": 1796917015
  },
  {
