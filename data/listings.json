@@ -1,5 +1,41 @@
 [
  {
+  "id": 997,
+  "price": 9200000,
+  "price_max": 9200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Bình Lợi",
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Bình Lợi Bình Thạnh\nDự án mới 100%\n2PN 9tr2",
+  "images": [
+   "data/img/fb658dc7049ffb78.jpg",
+   "data/img/2c8ccb04ac76a92f.jpg",
+   "data/img/6d55b91b97958077.jpg",
+   "data/img/65ec8b87724c82f2.jpg",
+   "data/img/ee883c2a25907499.jpg",
+   "data/img/033a35402dc8b0d6.jpg",
+   "data/img/2cb7e5816ede7cdd.jpg",
+   "data/img/dc5d1e3c12262960.jpg",
+   "data/img/2234d88d93c44fac.jpg",
+   "data/img/8e178ea750d361aa.jpg",
+   "data/img/01b0762494fafc32.jpg"
+  ],
+  "videos": [],
+  "updated": 1796917252
+ },
+ {
   "id": 996,
   "price": 4200000,
   "price_max": 5500000,
