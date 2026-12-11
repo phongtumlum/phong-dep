@@ -1,5 +1,69 @@
 [
  {
+  "id": 1064,
+  "price": 6000000,
+  "price_max": 6000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường 4",
+  "street": "Trống",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 15/12",
+  "available_date": "2026-12-15",
+  "amenities": [
+   "ban công"
+  ],
+  "description": "Thích Quảng Đức, P4, Phú Nhuận\n101 : 6.000.000 ( Studio ban công )\nĐiện 4k, nước 100k/ng, dv200k/p ( ở từ 3ng 300k), sấy 50k/ng, xe free",
+  "images": [
+   "data/img/hd_d0be261a76c48120.jpg",
+   "data/img/hd_12a17a1891c71bcb.jpg",
+   "data/img/hd_d15d915ba61f662a.jpg",
+   "data/img/hd_b9d5a196064ff213.jpg",
+   "data/img/hd_7d1b1e11eee98d70.jpg",
+   "data/img/hd_fee018b0bf720fb4.jpg",
+   "data/img/hd_d88400a3870407b9.jpg"
+  ],
+  "videos": [],
+  "updated": 1797003171
+ },
+ {
+  "id": 1063,
+  "price": 2000000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Lý Thưởng Kiệt",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 30/1",
+  "available_date": "2027-01-30",
+  "amenities": [],
+  "description": "Phòng 202. 5.5tr .30/1 trống .Địa chỉ Lý Thưởng Kiệt Q10.\nĐiện: 4k/số,\nNước: 100k/ng\nPhí dịch vụ: 150k/phòng\nCọc: 1 tháng (HĐ 6-12 tháng)\nCọc Tối thiểu 2TR, bổ sung trong 3 ngày, giữ tối đa 7 ngày",
+  "images": [
+   "data/img/hd_223ce9d8dba3dea6.jpg",
+   "data/img/hd_17433badba78d860.jpg",
+   "data/img/hd_5801d29828b631d9.jpg"
+  ],
+  "videos": [],
+  "updated": 1797003148
+ },
+ {
   "id": 1062,
   "price": 13000000,
   "price_max": 13000000,
