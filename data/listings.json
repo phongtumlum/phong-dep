@@ -1,5 +1,88 @@
 [
  {
+  "id": 1062,
+  "price": 13000000,
+  "price_max": 13000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phạm Văn Đồng",
+  "type": "chung cư",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": "Chung cư",
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Titr cửa sổ\n2PN riêng biệt\nFull nội thất\nMáy giặt riêng\nPhạm Văn Đồng\nCư 2PN\n482 Nơ Trang Long - Bình Thạnh\nDạng 2PN Cực đẹp\nGiá 13Tr\nĐiện nước giá nhà nước",
+  "images": [
+   "data/img/hd_994857599b389441.jpg",
+   "data/img/hd_e874aff72566850d.jpg",
+   "data/img/hd_3a15d4dc1506c658.jpg",
+   "data/img/hd_412ef12ee3d1b93d.jpg",
+   "data/img/hd_b4d73974098a6e1e.jpg",
+   "data/img/hd_aa84b09f9b6f45c6.jpg",
+   "data/img/hd_531fc561eef098f1.jpg",
+   "data/img/e60f78ff34e99dfe.jpg",
+   "data/img/ec627d332df2928e.jpg",
+   "data/img/8d57938d59390c03.jpg",
+   "data/img/50c71a877042e940.jpg",
+   "data/img/6fe8e11b268d37d8.jpg",
+   "data/img/600c497d153bb8dc.jpg",
+   "data/img/f115bb909df99f23.jpg",
+   "data/img/2fc9fa3011b0a59b.jpg",
+   "data/img/b25fc287604e2f91.jpg",
+   "data/img/61ddefd815a64dec.jpg"
+  ],
+  "videos": [],
+  "updated": 1797002965
+ },
+ {
+  "id": 1060,
+  "price": 8300000,
+  "price_max": 8300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": null,
+  "type": "căn hộ",
+  "layout": "2PN",
+  "layouts": [
+   "2PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 10/2",
+  "available_date": "2027-02-10",
+  "amenities": [
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "giờ giấc tự do",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Tin nhắn chưa đọc\nP.102 CĂN 2 phòng ngủ kín + tách bếp+ 1wc ( Tầng 1)\n385 phan xích long, phú nhuận\nGiá : 8tr3( full nội thất)\n( phòng trống đầu tháng 2/2027 cọc sớm miễn phí tiền nhà đến ngày 10/2/2027)\nPhí dịch vụ: 200k/p\nĐiện: 4k\nNước: 100k/ người.\nFREE xe ( không xe điện, không bếp gas)\nÈ>NỘI THẤT: full NT máy giặt rieng, may say, máy lạnh, tủ lạnh, giường nệm, nơi phơi đồ\nGiờ giấc tự do, khoá vân tay ra vào, không chung chủ.\nŸ' khu ăn uống, công viên Xanh, các trường đại học\nGần sân bay, bv lớn, chợ bà chiều, tiện đi quận 1, bình thạnh, phú nhuận. Khu an ninh tri thức, quán ăn uống\ncà phê sát bên.",
+  "images": [
+   "data/img/hd_0fe3c6f969762451.jpg",
+   "data/img/hd_c4b4c9d298c651c0.jpg",
+   "data/img/hd_fb0d302d7c55e281.jpg",
+   "data/img/hd_d9f987baad8b97fe.jpg"
+  ],
+  "videos": [],
+  "updated": 1797002876
+ },
+ {
   "id": 1058,
   "price": 7500000,
   "price_max": 7500000,
