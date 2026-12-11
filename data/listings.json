@@ -1,5 +1,398 @@
 [
  {
+  "id": 1086,
+  "price": 6500000,
+  "price_max": 6500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Chu Trinh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "[BÌNH THANH] - Phan Chu Trinh Bình Thạnh\nGIẢM GIÁ MẠNH: 6TR5",
+  "images": [],
+  "videos": [],
+  "updated": 1797031923
+ },
+ {
+  "id": 1085,
+  "price": 5400000,
+  "price_max": 5400000,
+  "price_deal": null,
+  "area": 28.0,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Phan Văn Trị",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "cửa sổ",
+   "full nội thất"
+  ],
+  "description": "Trống sẵn 1p lầu 2 diện tích 28m2 cửa sổ full nội thất\nGiá 5.400.000đ\nPhan Văn Trị Bình Thạnh phía chợ Bà Chiều\nĐiện 4k\nNước 120.00đ/người\nDịch vụ 180.000đ/phòng\nKhu giặt phơi đầy đủ\nXe free 2c",
+  "images": [
+   "data/img/hd_afbe77a0768ceb62.jpg",
+   "data/img/hd_3d63bb395f56a9e8.jpg",
+   "data/img/hd_83048dfedfc60268.jpg",
+   "data/img/hd_4627b1c1ca1bd9aa.jpg",
+   "data/img/hd_d74a33522fac53ae.jpg",
+   "data/img/hd_cfea7a3934d3a328.jpg",
+   "data/img/hd_6f38f53babb7e9d9.jpg",
+   "data/img/hd_c86cb5e619574d65.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_08b39b24de9596c3.mp4",
+    "poster": "data/vid/v_08b39b24de9596c3.jpg"
+   }
+  ],
+  "updated": 1797031837
+ },
+ {
+  "id": 1083,
+  "price": 6600000,
+  "price_max": 6600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": null,
+  "street": "Hoàng Hoa Thám",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "tủ lạnh"
+  ],
+  "description": "Hoàng Hoa Thám, Gia định Bình Thạnh\n201: 1pn ban công 6tr6 ( ko tủ lạnh )\nđiện 4k, nước 100k/ng, dv 200k/p ( ở từ 3ng/300k), sấy 50k/ng, free xe",
+  "images": [
+   "data/img/43ee751308d455e7.jpg",
+   "data/img/hd_95f664039095b73b.jpg",
+   "data/img/hd_89e0eea47eaf19d7.jpg",
+   "data/img/hd_103c52ef45ce0a25.jpg",
+   "data/img/hd_f1b12767cec3d9cb.jpg",
+   "data/img/hd_c4bca1d4a5ac70a0.jpg",
+   "data/img/hd_27bcc6be19d8209c.jpg",
+   "data/img/hd_aab6cc69c10bebeb.jpg",
+   "data/img/8d70393257cbf631.jpg",
+   "data/img/b4158bf604e6cf8e.jpg",
+   "data/img/bee0bb7faf0d7ce3.jpg"
+  ],
+  "videos": [],
+  "updated": 1797031767
+ },
+ {
+  "id": 1082,
+  "price": 5500000,
+  "price_max": 5500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường Bình Lợi",
+  "street": "Bình Lợi",
+  "type": "studio",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/12",
+  "available_date": "2026-12-01",
+  "amenities": [
+   "máy giặt chung",
+   "ban công",
+   "full nội thất",
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp"
+  ],
+  "description": "Cập nhập theo thông tin trước hình ảnh kèm phía dứo!.\nNhà Bình Lợi , Phường Bình Lợi Trung Bình Thạnh\nPhòng 04: Trống 1/12\nStudio full nội thất, Ban công riêng.\nNội thất : máy lạnh, tủ lạnh, tủ đồ, kệ bếp dưới , giường, máy giặt chung.\n( có sơn lại phòng tông màu trắng)\nGiá 5tr5\nCọc 1TH\nFree xe ( nhận 2xe) xe thứ 3 +100k\nphí : điện 3,8k, nước 100k/1ng , dv 200k/1p\nLiên hệ dẫn khách gọi trước 30p.",
+  "images": [
+   "data/img/hd_c62c2ef20a0d3fd1.jpg",
+   "data/img/hd_dda4002a3dbb1a4e.jpg",
+   "data/img/hd_6a981f40087b3255.jpg",
+   "data/img/hd_31910b1e02c99fee.jpg",
+   "data/img/hd_3ef1c214f0e3bd05.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_2d4d20a59b57b940.mp4",
+    "poster": "data/vid/v_2d4d20a59b57b940.jpg"
+   }
+  ],
+  "updated": 1797031674
+ },
+ {
+  "id": 1081,
+  "price": 5500000,
+  "price_max": 9500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": "Phường Tân Sơn",
+  "street": "Yên Thé",
+  "type": "duplex/gác",
+  "layout": "Gác (duplex)",
+  "layouts": [
+   "Gác (duplex)"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "gác"
+  ],
+  "description": "HD NHÀ YÊN THÉ, P.TÂN SƠN HOÀ, TP.HCM GHI CHÚ\nYên Thế Tân Bình\n5.500.000 - 9.500.000\nDuplex - 1Pn",
+  "images": [
+   "data/img/hd_3a448a7e335db9bc.jpg",
+   "data/img/hd_6d5c4b76ef05d180.jpg",
+   "data/img/hd_466ad7e7959f02c0.jpg",
+   "data/img/hd_16a9ddbb3a651311.jpg",
+   "data/img/hd_05361cc4b0d97867.jpg",
+   "data/img/hd_b074d4fec2a0e0ba.jpg",
+   "data/img/hd_cbdbd466f1a1bc43.jpg",
+   "data/img/hd_dcf8cc6b6cb5672a.jpg",
+   "data/img/08b6ef7bc228b03c.jpg",
+   "data/img/0a727926321309d1.jpg",
+   "data/img/2685c9f3247e8db9.jpg",
+   "data/img/d103e111306da08c.jpg"
+  ],
+  "videos": [],
+  "updated": 1797031605
+ },
+ {
+  "id": 1080,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Bình Thạnh",
+  "ward": "Phường 5",
+  "street": "Nguyễn Trung Trực",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống 30/12",
+  "available_date": "2026-12-30",
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "nuôi thú cưng"
+  ],
+  "description": "x Cập nhật phòng trống\nĐịa chỉ: Nguyễn Trung Trực, phường 5, Bình Thạnh - Thang máy\nPhòng 20!†: 8 triệu ( 30/12 trống)\nnội thất: máy lạnh, tủ lạnh, nệm, bếp điện từ\nDién: 4,200d/kwh\nNước: 150,000/người\nphí quản lý: 200.000/phòng\nxe: 100,000/xe\nDịch vụ dọn phòng: 1 lần/ tuần( free)\ncho nuôi mèo., cọc 1.5 tháng\nCọc: 1-1.5 tháng",
+  "images": [
+   "data/img/hd_a842fdd2f6dc5896.jpg",
+   "data/img/hd_670a832d08a02749.jpg",
+   "data/img/hd_917250de9343021a.jpg",
+   "data/img/hd_0f9abc8e2029654b.jpg",
+   "data/img/hd_281e85840e9fdef7.jpg",
+   "data/img/hd_bbdfa67c1f3ccc1b.jpg",
+   "data/img/hd_48dc838b975427be.jpg",
+   "data/img/hd_7793f13ee91a4358.jpg",
+   "data/img/3b9aa2129fb98e9e.jpg",
+   "data/img/8a1e07a0556f9db8.jpg",
+   "data/img/ac27fc9942684b80.jpg",
+   "data/img/3de46628074dd3e5.jpg",
+   "data/img/6565e7f31e4ddffd.jpg",
+   "data/img/86848bbcd244932c.jpg",
+   "data/img/058c895132bc3d2a.jpg"
+  ],
+  "videos": [],
+  "updated": 1797031537
+ },
+ {
+  "id": 1079,
+  "price": 5300000,
+  "price_max": 5300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Trần Mai Ninh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Trần Mai Ninh, Tân Bình\nMã phòng 101\nGiá 5tr300",
+  "images": [
+   "data/img/hd_c087d8156ee49260.jpg",
+   "data/img/hd_ed083787ccb1701e.jpg",
+   "data/img/hd_c7091526e891929a.jpg",
+   "data/img/hd_22f1c83b022a50a0.jpg",
+   "data/img/hd_782bd62d9312b2f2.jpg",
+   "data/img/hd_8eb5d929a0df99ca.jpg",
+   "data/img/hd_7d79b0639cf0af89.jpg",
+   "data/img/hd_67d4ac03d631a126.jpg",
+   "data/img/fb2a3e095364271e.jpg",
+   "data/img/7b735a147fd5d87b.jpg",
+   "data/img/fb9e3d5443f7a8c6.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_9401070ecd83dd7c.mp4",
+    "poster": "data/vid/v_9401070ecd83dd7c.jpg"
+   }
+  ],
+  "updated": 1797031453
+ },
+ {
+  "id": 1078,
+  "price": 4300000,
+  "price_max": 4300000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Trần Mai Ninh",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Trần Mai Ninh, Tân Bình\nMã phòng 304\nGiá 4tr300",
+  "images": [
+   "data/img/hd_dd72d8820c249cd0.jpg",
+   "data/img/hd_d9d9c00f5f2ffd1a.jpg",
+   "data/img/hd_1bbbf2c241ce464c.jpg",
+   "data/img/hd_103d7a4cf2126530.jpg",
+   "data/img/hd_d4ccde539324f6e3.jpg",
+   "data/img/hd_735d87103d2687e7.jpg",
+   "data/img/hd_cae9e834c9307dc2.jpg",
+   "data/img/1b1a966f5874649c.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_69f5d564be62db9f.mp4",
+    "poster": "data/vid/v_69f5d564be62db9f.jpg"
+   }
+  ],
+  "updated": 1797031361
+ },
+ {
+  "id": 1077,
+  "price": 4600000,
+  "price_max": 4600000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Âu Cơ",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Âu Cơ, Tân Bình\nMã phòng 205\nGiá 4tr600",
+  "images": [
+   "data/img/hd_1c2ad4c4f115fe2c.jpg",
+   "data/img/hd_811cd89e1a4afbc0.jpg",
+   "data/img/hd_11911b5de4a7c59f.jpg",
+   "data/img/hd_eb6920e97e9eebe7.jpg",
+   "data/img/hd_f8969231486dc214.jpg",
+   "data/img/hd_839ab687c0bc2041.jpg",
+   "data/img/hd_faf7422d3e303407.jpg",
+   "data/img/hd_bfedc02d2ac36d40.jpg",
+   "data/img/7149cf7349c7441b.jpg",
+   "data/img/07166b3035517f0e.jpg",
+   "data/img/e660ae6ba5a9f016.jpg",
+   "data/img/63fc4860ee5007ca.jpg"
+  ],
+  "videos": [],
+  "updated": 1797031294
+ },
+ {
+  "id": 1076,
+  "price": 4200000,
+  "price_max": 4200000,
+  "price_deal": null,
+  "area": null,
+  "district": "Tân Bình",
+  "ward": null,
+  "street": "Nguyễn Hồng Đào",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [],
+  "description": "Nguyễn Hồng Đào, Tân Bình\nMã phòng 102\nGiá 4tr200",
+  "images": [
+   "data/img/hd_767d7e6446f5cfd2.jpg",
+   "data/img/hd_34720008de9ab407.jpg",
+   "data/img/hd_19d356b1e2fd9c86.jpg",
+   "data/img/hd_d971b7ff73cbe1d9.jpg",
+   "data/img/hd_97693fe36e4bdb0f.jpg",
+   "data/img/hd_be3f173df5880be9.jpg",
+   "data/img/hd_bacd7283ed387f2f.jpg",
+   "data/img/54145222eb389dc7.jpg"
+  ],
+  "videos": [
+   {
+    "src": "data/vid/v_74fe28b15ce13f08.mp4",
+    "poster": "data/vid/v_74fe28b15ce13f08.jpg"
+   }
+  ],
+  "updated": 1797031187
+ },
+ {
   "id": 1074,
   "price": 5000000,
   "price_max": 5000000,
@@ -65979,36 +66372,6 @@
   ],
   "videos": [],
   "updated": 1793246340,
-  "src": "kho"
- },
- {
-  "id": 5527,
-  "price": 4500000,
-  "price_max": null,
-  "price_deal": null,
-  "area": null,
-  "district": "Tân Bình",
-  "ward": null,
-  "street": "Trần Mai Ninh",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": null,
-  "available": "Trống 30/10",
-  "available_date": "2026-10-30",
-  "amenities": [],
-  "description": "",
-  "images": [
-   "data/img/kv_443e3e88e024e47f.jpg",
-   "data/img/kv_94215714a0bdf667.jpg",
-   "data/img/kv_84ca78eb7ae4f115.jpg"
-  ],
-  "videos": [],
-  "updated": 1793246160,
   "src": "kho"
  },
  {
