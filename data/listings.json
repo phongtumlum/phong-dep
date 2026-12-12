@@ -1,5 +1,269 @@
 [
  {
+  "id": 1109,
+  "price": 8500000,
+  "price_max": 8500000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Nguyễn Tri Phương",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": "Trống sẵn",
+  "available_date": null,
+  "amenities": [
+   "máy giặt riêng",
+   "chỗ để xe",
+   "vân tay"
+  ],
+  "description": "Nguyễn Tri Phương Quận 10\nn \"n Cập nhật hình ảnh và video phòng 202 và cho mọi người gửi khách nha\n202: 8.500.000 phòng trống sẵn\nCọc 1.5th\nÂÊ Phí: điện 4k, nước 150k/người, DV 250k/phòng (dọn vệ sinh 1I/tuần, wifi riêng)\nFree bãi xe và thang máy tận phòng\nRa vào vân tay và thẻ từ\nMáy giặt riêng trong phòng, phơi sân thượng\ncấm pet . cấm xe điện . cấm bnb\nCó nhận người nước ngoài",
+  "images": [
+   "data/img/hd_9f198f28393eeb10.jpg",
+   "data/img/hd_99ba8479cde36683.jpg",
+   "data/img/hd_1951c5ffd467efb2.jpg",
+   "data/img/hd_69d4b47a587a3fb0.jpg",
+   "data/img/hd_261605d761cd42d4.jpg",
+   "data/img/hd_312871955d8d9c44.jpg",
+   "data/img/hd_e1652bd28eb13991.jpg",
+   "data/img/hd_a2ee57893a513ec2.jpg",
+   "data/img/8cdd3b4d97a52b45.jpg",
+   "data/img/b272379379dfa819.jpg",
+   "data/img/f4c95ec7c1c172c6.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090912
+ },
+ {
+  "id": 1108,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 5",
+  "ward": "Phường 8",
+  "street": "An Dương Vương",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang máy",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "máy lạnh",
+   "tủ lạnh",
+   "bếp",
+   "chỗ để xe",
+   "nuôi thú cưng",
+   "bảo vệ",
+   "vân tay"
+  ],
+  "description": "Cập nhật thông tin mới nhất 12/12/26\nĐịa Chỉ : An Dương Vương, P8, Quận Hẻm ô tô tận nhà.\n9.000.000\ncheckin linh Động xem phòng hẹn trước\n3€ Tiện ích\nToà nhà thang máy+ thang bộ 4 lầu\nCửa cổng vân tay, thẻ từ, camera, bãi xe rộng, vệ sinh hành lang, trong phòng 1I/ tuần, có máy giặt và máy sấy\nchung\ns Nội thất bao gồm: Giường Nệm, kệ bếp, bàn ghế, tủ áo, bàn trang điềm, tủ lạnh, máy lạnh, Tivi, cửa phòng thẻ\ntừ\nChính sách dịch vụ và quy định của tòa nhà\nĐiện : 4000/kwh\nNước: 150k/người\nWifi, Quản lý : 250k/ phòng\nFree 1xe\nKhông nuôi Pet\nKhông xe điện\nChính sách cọc và thanh toán tiền nhà\nCọc 1.5 tháng\nGiữ phòng 5 ngày\nko pet ko bnb\nLưu Ý : khách thuê dài hạn chỉ bàn giao phòng nội thất cơ bản . Ko bàn giao chăn ga gối và dụng cụ bếp\nAIl",
+  "images": [
+   "data/img/hd_63282c5a136cf6e3.jpg",
+   "data/img/hd_1959e5b3a5b56be9.jpg",
+   "data/img/hd_21d18f46eeaae5bf.jpg",
+   "data/img/hd_f74f1091ca8fdd9a.jpg",
+   "data/img/hd_b55bd5b51193252f.jpg",
+   "data/img/hd_6495184b427f6633.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090849
+ },
+ {
+  "id": 1107,
+  "price": 6400000,
+  "price_max": 6400000,
+  "price_deal": null,
+  "area": 25.0,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Cách",
+  "type": "căn hộ",
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "cửa sổ"
+  ],
+  "description": "Cuối tháng trống 1PN Quận 10\nCách mạng tháng Quận 10. Đi hẻm Hồ Bá Kiện gần hơn. ( gần đó có bãi gửi xe hơi)\n25m2. Cửa sổ to thoáng. Nội thất cơ bản đủ. Giá thuê 6,4tr. Xem liên hệ trước. Khách cũ có thể hỗ trợ dọn đi để\ncheckin sớm ( gọi TL)",
+  "images": [
+   "data/img/hd_64dc69621c863a04.jpg",
+   "data/img/hd_21a36479247674ae.jpg",
+   "data/img/hd_a2065e463b074807.jpg",
+   "data/img/hd_f8395ba9fbcd56ac.jpg",
+   "data/img/hd_183be818fb22df97.jpg",
+   "data/img/hd_b08191e6f0db8a63.jpg",
+   "data/img/hd_065b532dd6a31fc5.jpg",
+   "data/img/hd_24bb91e44ba07796.jpg",
+   "data/img/bc5dfb14838f313b.jpg",
+   "data/img/7d267d8c34db2540.jpg",
+   "data/img/16aa2453d5946f33.jpg",
+   "data/img/e8baa85acc79d671.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090782
+ },
+ {
+  "id": 1106,
+  "price": 7000000,
+  "price_max": 7000000,
+  "price_deal": 6500000,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nguyễn",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "cửa sổ",
+   "full nội thất",
+   "bếp"
+  ],
+  "description": "Trống phòng 301 tách bếp, cửa sổ, ban công chung\n7tr full nội thất => Giảm còn 6tr5\nThang bộ\nChỉ nhận 1 xe\nNước 100/1n\nĐiện 4k\nPhí địch vụ 200/ phòng\nNguyễn kiệm, Phú nhuận",
+  "images": [
+   "data/img/hd_48338bf5ada1f500.jpg",
+   "data/img/hd_3a73c5f0d89d545d.jpg",
+   "data/img/hd_0fd668f01f176d24.jpg",
+   "data/img/hd_3d8d12df364bbeab.jpg",
+   "data/img/hd_32a767b760cbacc8.jpg",
+   "data/img/hd_c575c834d3bfa5fb.jpg",
+   "data/img/hd_e3db1cb7cd6f2b3a.jpg",
+   "data/img/hd_bc5bb38a435b61d4.jpg",
+   "data/img/036dd8b1748cda01.jpg",
+   "data/img/7b7482428936d5db.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090708
+ },
+ {
+  "id": 1105,
+  "price": 9000000,
+  "price_max": 9000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": null,
+  "street": "Nguyễn Kiệm",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": "Thang bộ",
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "ban công",
+   "full nội thất"
+  ],
+  "description": "Nguyễn Kiệm Phú Nhuận\n9tr full nội thất, ban công\nP.101 Lau 1 thang bộ\nĐiện 4k\nNước 100k/ng\nPdv : 200k/phòng",
+  "images": [],
+  "videos": [],
+  "updated": 1797090707
+ },
+ {
+  "id": 1104,
+  "price": 8000000,
+  "price_max": 8000000,
+  "price_deal": null,
+  "area": null,
+  "district": "Quận 10",
+  "ward": null,
+  "street": "Tô Hiến Thành",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": "Trống 1/1",
+  "available_date": "2027-01-01",
+  "amenities": [],
+  "description": "f›261 Tô Hiến Thành Q10 @AII\ncập nhật ae ơi Ø £@\nP201: 8.000.000 (1/1 trống)\nCó nhận khách nước ngoài",
+  "images": [
+   "data/img/hd_d4e6fc625e4ad940.jpg",
+   "data/img/hd_c0f5ba213702aaec.jpg",
+   "data/img/hd_06b85de210537d50.jpg",
+   "data/img/hd_403eca1b227447f7.jpg",
+   "data/img/hd_8e57068e12081722.jpg",
+   "data/img/hd_9d58e16a1e2d187d.jpg",
+   "data/img/hd_813ddbd92d80a8d7.jpg",
+   "data/img/hd_81f33ec6a5555741.jpg",
+   "data/img/3db4655b68c2a7a7.jpg",
+   "data/img/44db58d6927d8654.jpg",
+   "data/img/5c86c3e5ecd33925.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090641
+ },
+ {
+  "id": 1103,
+  "price": 7400000,
+  "price_max": 7400000,
+  "price_deal": null,
+  "area": null,
+  "district": "Phú Nhuận",
+  "ward": "Phường T",
+  "street": "Trần Huy Liệu. Phường T1 . Quận P",
+  "type": null,
+  "layout": "Studio / 1PN",
+  "layouts": [
+   "Studio",
+   "1PN"
+  ],
+  "kind": null,
+  "elevator": null,
+  "available": null,
+  "available_date": null,
+  "amenities": [
+   "nuôi thú cưng"
+  ],
+  "description": "CẬP NHẬT PHÒNG TRỐNG T1/2027\nĐịa chỉ: Trần Huy Liệu. Phường T1 . Quận Phú Nhuận\nGiá thuê 7.400.000 - P301\nĐiện: 4k\nNước: 100K/ 1 người\nXe: 100k/ 1 xe\nPhí Dịch Vụ : 200k/ 1 phòng\nCho nuôi pet ( có cam kết )",
+  "images": [
+   "data/img/hd_ac0c5a3386eda80f.jpg",
+   "data/img/hd_7488f9600c391794.jpg",
+   "data/img/hd_64ba6cdb7c03788b.jpg",
+   "data/img/hd_559b2d0d8720c84e.jpg",
+   "data/img/hd_a6907ddaf166f6b4.jpg",
+   "data/img/hd_97756ca457291c58.jpg",
+   "data/img/hd_73703f949804ef1d.jpg",
+   "data/img/hd_63feb60d61a7fdd2.jpg",
+   "data/img/041208a2136d994c.jpg"
+  ],
+  "videos": [],
+  "updated": 1797090569
+ },
+ {
   "id": 1102,
   "price": 5400000,
   "price_max": 5400000,
@@ -9542,39 +9806,6 @@
    "data/img/kv_78effdecc17f4587.jpg",
    "data/img/kv_cefd807466799a1a.jpg",
    "data/img/kv_3a2933b9d8396618.jpg"
-  ],
-  "videos": [],
-  "updated": 1796875560,
-  "src": "kho"
- },
- {
-  "id": 6090,
-  "price": 8000000,
-  "price_max": 8300000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Tô Hiến Thành",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [
-   "máy giặt riêng",
-   "ban công"
-  ],
-  "description": "Ban công\nĐiện 4k/ký\nNước 100k/người\nPhí quản lý 200k/phòng\nXe số 120k/chiếc\nXe ga 150k/chiếc\nThang máy\nMáy giặt riêng",
-  "images": [
-   "data/img/kv_59325b1f924382c0.jpg",
-   "data/img/kv_8d684755ce2ef6ee.jpg",
-   "data/img/kv_51e273f47e2cb519.jpg"
   ],
   "videos": [],
   "updated": 1796875560,
@@ -63056,36 +63287,6 @@
   ],
   "videos": [],
   "updated": 1793418000,
-  "src": "kho"
- },
- {
-  "id": 6080,
-  "price": 8000000,
-  "price_max": 8200000,
-  "price_deal": null,
-  "area": null,
-  "district": "Quận 10",
-  "ward": null,
-  "street": "Tô Hiến Thành",
-  "type": null,
-  "layout": "Studio / 1PN",
-  "layouts": [
-   "Studio",
-   "1PN"
-  ],
-  "kind": "Căn hộ dịch vụ",
-  "elevator": "Thang máy",
-  "available": null,
-  "available_date": null,
-  "amenities": [],
-  "description": "Điện 4k/ký\nNước 100k/người\nPhí quản lý 200k/phòng\nXe FREE\nCó thang máy",
-  "images": [
-   "data/img/kv_29069f9a09c1cd09.jpg",
-   "data/img/kv_891a82c568f6aa97.jpg",
-   "data/img/kv_edd78666db38a355.jpg"
-  ],
-  "videos": [],
-  "updated": 1793417700,
   "src": "kho"
  },
  {
